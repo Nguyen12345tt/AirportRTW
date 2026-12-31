@@ -912,6 +912,18 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		00347BEAA13A13B413FEE91F /* rtw8852bt.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8852bt.c; sourceTree = "<group>"; };
+		003C35BD776515DC8C0BFCDA /* rtw_tx_rate_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw_tx_rate_test.cpp; sourceTree = "<group>"; };
+		0054EEF69B344CA469E6E16B /* validate_kext_imports.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = validate_kext_imports.py; sourceTree = "<group>"; };
+		00B7773D5743747FBCC232CE /* Rtw89LinuxBridge.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = Rtw89LinuxBridge.hpp; sourceTree = "<group>"; };
+		00F25284D6680EDFC127BA3A /* crypto_adjust_config_dependencies.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = crypto_adjust_config_dependencies.h; sourceTree = "<group>"; };
+		00FB699354885DDDC34B91E4 /* reg.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = reg.h; sourceTree = "<group>"; };
+		01113F97936782B246767254 /* skbuff.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = skbuff.h; sourceTree = "<group>"; };
+		017DF6367F54B646B95FA7E8 /* debug.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = debug.c; path = "rtw/hal_rtw89/driver/debug.c"; sourceTree = SOURCE_ROOT; };
+		0182BBB0C9CAFB3D8F71E69F /* RTWCore88.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWCore88.hpp; sourceTree = "<group>"; };
+		01935F6CFD2C50362EA5817C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = "AirportRTW/WCL/Info.plist"; sourceTree = SOURCE_ROOT; };
+		01A21E0DC816D224D7B8587A /* stdio.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = stdio.h; sourceTree = "<group>"; };
+		01D93EB2F80A1C9F3A026308 /* rtw8852c_fw-2.bin */ = {isa = PBXFileReference; lastKnownFileType = archive.macbinary; path = "rtw8852c_fw-2.bin"; sourceTree = "<group>"; };
 		024A07AC23FCBC3C009FBA6C /* RTWCore.kext */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RTWCore.kext; sourceTree = BUILT_PRODUCTS_DIR; };
 		024A07AF23FCBC3C009FBA6C /* RTWEthernetController.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = RTWEthernetController.hpp; sourceTree = "<group>"; };
 		024A07B123FCBC3C009FBA6C /* RTWEthernetController.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = RTWEthernetController.cpp; sourceTree = "<group>"; };
@@ -962,16 +974,633 @@
 		024A07F323FCBC6C009FBA6C /* rmd160.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rmd160.c; sourceTree = "<group>"; };
 		024A07F423FCBC6C009FBA6C /* idgen.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = idgen.c; sourceTree = "<group>"; };
 		024A082123FCBC6C009FBA6C /* compat.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = compat.h; sourceTree = "<group>"; };
+		0289E3DD89343508B44D1594 /* wpa_debug.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = wpa_debug.h; sourceTree = "<group>"; };
+		028D8A07D0BD78BC44CAC77A /* rtw_awdl_clock_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw_awdl_clock_test.cpp; sourceTree = "<group>"; };
+		029E63339B6D2554AD97DFC0 /* etherdevice.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = etherdevice.h; sourceTree = "<group>"; };
+		02A31EC1796E186220FD05AD /* led-class.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "led-class.h"; sourceTree = "<group>"; };
+		02F41955EABADF7778048657 /* rtw_awdl_native_action_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw_awdl_native_action_test.cpp; sourceTree = "<group>"; };
+		033C51EA16A802A84B0F885A /* NATIVE_IDENTITY_REPORTING_TEST.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = NATIVE_IDENTITY_REPORTING_TEST.md; sourceTree = "<group>"; };
+		037ED3885C9A3A479FF891B9 /* rtw_awdl_bridge_radio_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_bridge_radio_test.py; sourceTree = "<group>"; };
+		03FA85F0AE0017B405B4FBBE /* LICENCE.rtlwifi_firmware.txt */ = {isa = PBXFileReference; lastKnownFileType = text; name = LICENCE.rtlwifi_firmware.txt; path = "rtw/hal_rtw88/firmware/LICENCE.rtlwifi_firmware.txt"; sourceTree = SOURCE_ROOT; };
+		04C9CC3D29B0905F36FD8C3D /* iphone-election-transition.bin */ = {isa = PBXFileReference; lastKnownFileType = archive.macbinary; path = "iphone-election-transition.bin"; sourceTree = "<group>"; };
+		05A6B875F456EA451853E65F /* rtw_awdl_peer_role_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_peer_role_test.py; sourceTree = "<group>"; };
+		06973E7694936BA71C78AAEF /* firmware.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = firmware.h; sourceTree = "<group>"; };
+		06F12B69C88A87DC7466BB0B /* build_info.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = build_info.h; sourceTree = "<group>"; };
+		078C4977CB69907D9A7D02EF /* ip.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ip.h; sourceTree = "<group>"; };
+		07B5BB249744E37FC2B8C48B /* RTWCore88.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = RTWCore88.cpp; path = "rtw/hal_rtw88/RTWCore88.cpp"; sourceTree = SOURCE_ROOT; };
+		089A011B5EC8E9E04245A4BE /* rtw_sae_mbedtls_config.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw_sae_mbedtls_config.h; sourceTree = "<group>"; };
+		09ACBB0FA6041764D80D461A /* bcd.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = bcd.h; sourceTree = "<group>"; };
+		09BDF59971719BEB0369E512 /* constant_time_impl.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = constant_time_impl.h; sourceTree = "<group>"; };
+		0A394FC7CED978E384996F7D /* IO80211WorkQueue.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IO80211WorkQueue.h; sourceTree = "<group>"; };
+		0A51651ECEEFEF9B94F71F3D /* rtw8852a_table.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8852a_table.h; sourceTree = "<group>"; };
+		0AAD0F06E6EF8414C4FACC40 /* rtw_awdl_native_peers_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_native_peers_test.py; sourceTree = "<group>"; };
+		0AAF78245D51A2A29D4F2D8A /* RTWAwdlHardwareSupport.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlHardwareSupport.hpp; sourceTree = "<group>"; };
+		0B0021B2CA2A1F64F96801C0 /* rtw8822b.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8822b.c; sourceTree = "<group>"; };
+		0BE3CBEE3ECE7288664048DC /* bitfield.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = bitfield.h; sourceTree = "<group>"; };
+		0C247F2BC2A7FAB93319D50C /* README.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		0C3F5EF9981BB54FD86011D4 /* build_rtw88_kexts.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = build_rtw88_kexts.py; sourceTree = "<group>"; };
+		0DB006BAAA43925E854196D3 /* AWDL_NATIVE_RX_METADATA.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = AWDL_NATIVE_RX_METADATA.md; sourceTree = "<group>"; };
+		0E3CC1DBB062A88D096A1C84 /* config_adjust_psa_superset_legacy.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = config_adjust_psa_superset_legacy.h; sourceTree = "<group>"; };
+		0E97B66DD56A099A71E1C755 /* wire_rtw89_xcode.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = wire_rtw89_xcode.py; sourceTree = "<group>"; };
+		0EDF235DDFE19A0DAC6CE7D5 /* constant_time.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = constant_time.c; sourceTree = "<group>"; };
+		1066368EE581668435B22AD0 /* RTWAwdlReceive.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlReceive.hpp; sourceTree = "<group>"; };
+		10B1169BF85A4BFDBB350996 /* Rtw88LinkPolicy.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = Rtw88LinkPolicy.hpp; sourceTree = "<group>"; };
+		10C6C1364DE169F68B324624 /* RTWAwdlPacketFlow.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlPacketFlow.hpp; sourceTree = "<group>"; };
+		10E95E4F29DB8FA49773230D /* rtw_awdl_peer_context_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_peer_context_test.py; sourceTree = "<group>"; };
+		117528D15FD4571BF86C4A79 /* spinlock.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = spinlock.h; sourceTree = "<group>"; };
+		11A80CAE359C70AC35DA16EF /* phy.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = phy.c; sourceTree = "<group>"; };
+		1251A0147DA6216346BF12D7 /* kernel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = kernel.h; sourceTree = "<group>"; };
+		127C59E8035D789EFD9FD82C /* RTWAwdlNativeAction.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlNativeAction.hpp; sourceTree = "<group>"; };
+		1381542B442BA0BA5C6E6A6E /* NATIVE_WIFI_PORT.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = NATIVE_WIFI_PORT.md; sourceTree = "<group>"; };
+		144845A81237F03405FAFEC1 /* pci.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = pci.c; path = "rtw/hal_rtw89/driver/pci.c"; sourceTree = SOURCE_ROOT; };
+		14A6297689E20227AF94EDAF /* mbedtls_config.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = mbedtls_config.h; sourceTree = "<group>"; };
+		14CAB345DC22DD4B8B6A7491 /* sha512.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sha512.h; sourceTree = "<group>"; };
+		152B5231D829E5B96A79896F /* rtw8852bte.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8852bte.c; sourceTree = "<group>"; };
+		1588A1CA0BA77A55EE1AC080 /* COPYING */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = COPYING; sourceTree = "<group>"; };
+		159E81B20618B2B809605508 /* run.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = run.py; sourceTree = "<group>"; };
+		1609A38552302A3D45D6666F /* AirportRTWSkywalkInterface.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = AirportRTWSkywalkInterface.cpp; path = "AirportRTW/WCL/AirportRTWSkywalkInterface.cpp"; sourceTree = SOURCE_ROOT; };
+		16176CBA374EB2665FAFA6EE /* bignum.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = bignum.c; sourceTree = "<group>"; };
+		162844F903CE2BDFA0F3FB27 /* rtw8723d.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8723d.c; sourceTree = "<group>"; };
+		166E00B777CA56AC5B66CC0D /* config_adjust_ssl.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = config_adjust_ssl.h; sourceTree = "<group>"; };
+		171079459BCCCB1BCB70F546 /* rtw_awdl_sync_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw_awdl_sync_test.cpp; sourceTree = "<group>"; };
+		185FD85B374D111D87A3EB3D /* iokit_shim.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = iokit_shim.h; sourceTree = "<group>"; };
+		18B61D1F95D30CC6197D62A5 /* iopoll.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = iopoll.h; sourceTree = "<group>"; };
+		18D607554565137C79EFF59F /* rtw8822c_table.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8822c_table.h; sourceTree = "<group>"; };
+		19295F9CAD8777C556A2E821 /* build.sh */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.sh; path = build.sh; sourceTree = "<group>"; };
+		193C324D82A0117B211F94E9 /* error.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = error.h; sourceTree = "<group>"; };
+		19CD1A10BFBC6E63B8306793 /* bignum_core.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = bignum_core.c; sourceTree = "<group>"; };
+		19F6E8B309724D5438B2A913 /* rtw_awdl_startup_probe_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw_awdl_startup_probe_test.cpp; sourceTree = "<group>"; };
+		1A3214E93BE65EE9E3B1E062 /* RTWMac80211Registry.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTWMac80211Registry.h; sourceTree = "<group>"; };
+		1ACF323B6849C8BDB820811C /* RTWAwdlData.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlData.hpp; sourceTree = "<group>"; };
+		1ADE067D0196C3A33BEF4848 /* if_ether.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = if_ether.h; sourceTree = "<group>"; };
+		1B3318FB182330B71FDE681F /* AirportRTWAwdlDatapath.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = AirportRTWAwdlDatapath.cpp; path = "AirportRTW/WCL/AirportRTWAwdlDatapath.cpp"; sourceTree = SOURCE_ROOT; };
+		1BEE76A7D5BFB5DBA334E778 /* rtw8852a_table.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = rtw8852a_table.c; path = "rtw/hal_rtw89/driver/rtw8852a_table.c"; sourceTree = SOURCE_ROOT; };
+		1CFDD304CEF60CFD74C64D51 /* phy.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = phy.h; sourceTree = "<group>"; };
+		1DAA8EFEBB494AF1187D7676 /* rtw8821c.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8821c.c; sourceTree = "<group>"; };
+		1DB4C4DAD7A80B503F550521 /* includes.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = includes.h; sourceTree = "<group>"; };
+		1DE4FC01743D98C44946E625 /* rtw_workqueue_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_workqueue_test.py; sourceTree = "<group>"; };
+		1F051357153B6979DD1FDD9B /* rtw8851b.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8851b.h; sourceTree = "<group>"; };
+		1F750959617F15831F362D00 /* rtw_backend_build_failure_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_backend_build_failure_test.py; sourceTree = "<group>"; };
+		1FED4AA3D09E2462414E40CF /* jiffies.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = jiffies.h; sourceTree = "<group>"; };
+		208E9BEBD93A3F3574DA3D26 /* core.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = core.c; path = "rtw/hal_rtw89/driver/core.c"; sourceTree = SOURCE_ROOT; };
+		211D363ACF06102DD75003D0 /* validate_sae_backend.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = validate_sae_backend.py; sourceTree = "<group>"; };
+		21EB6AF4548BE7CC12110423 /* uuid.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = uuid.h; sourceTree = "<group>"; };
+		2245FF983EC014C3B8661B15 /* acpi.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = acpi.c; path = "rtw/hal_rtw89/driver/acpi.c"; sourceTree = SOURCE_ROOT; };
+		22716BED55AD5E6632A9A0C1 /* wow.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = wow.h; sourceTree = "<group>"; };
+		22CD8B3B0860D285C66345D4 /* RTWAwdlInterfaceState.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlInterfaceState.hpp; sourceTree = "<group>"; };
+		234C4EEB37379995C2F7CA27 /* rtw8852a_rfk.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8852a_rfk.h; sourceTree = "<group>"; };
+		2372837B52C7E988FEE94EEE /* README */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = README; sourceTree = "<group>"; };
+		237CFF0BFBAA2F518A6CEB6D /* dma-mapping.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "dma-mapping.h"; sourceTree = "<group>"; };
+		24CFB46117FBC4FB55B21B85 /* rtw_awdl_primary_authorization_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_primary_authorization_test.py; sourceTree = "<group>"; };
+		25978EB5B504231C0DC0F679 /* debug.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = debug.h; sourceTree = "<group>"; };
+		264813076E14EEA993CE53D7 /* trace.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = trace.h; sourceTree = "<group>"; };
+		26618760FAE00B5FC3025FED /* rtw_awdl_packet_flow_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw_awdl_packet_flow_test.cpp; sourceTree = "<group>"; };
+		27271F3CA38EB51E365F09B8 /* rtw_identity_getter_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_identity_getter_test.py; sourceTree = "<group>"; };
+		2728EB489435D558C4248690 /* rtw8852bt_rfk.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8852bt_rfk.c; sourceTree = "<group>"; };
+		278690D297F9AD9569E42CB7 /* IO80211AWDLProtocol.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IO80211AWDLProtocol.h; sourceTree = "<group>"; };
+		27ABA1A87C90D0D29B3D058F /* sar.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = sar.c; path = "rtw/hal_rtw89/driver/sar.c"; sourceTree = SOURCE_ROOT; };
+		282F2205C874789CC7B2CD81 /* rtw_rate_snapshot_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_rate_snapshot_test.py; sourceTree = "<group>"; };
+		28679315A86C393F1071229B /* ps.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ps.h; sourceTree = "<group>"; };
+		2894E6E42B81A539B926F386 /* AirportRTWAwdlBackend.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = AirportRTWAwdlBackend.hpp; sourceTree = "<group>"; };
+		28D4E559D24543E8A990F38D /* rtw8852bt_rfk.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8852bt_rfk.h; sourceTree = "<group>"; };
+		29CBF81C16DBD663CBBC8E7B /* IO80211InfraInterface.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IO80211InfraInterface.h; sourceTree = "<group>"; };
+		2A1D05E88797BDB3AFF9C142 /* bignum_core_invasive.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = bignum_core_invasive.h; sourceTree = "<group>"; };
+		2AA587A24BD3D614B15BEB0C /* Rtw88Hardware.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = Rtw88Hardware.c; sourceTree = "<group>"; };
+		2B44BF37CC1F9A858F0DF32C /* RTWAwdlElection.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlElection.hpp; sourceTree = "<group>"; };
+		2B9227B07751D74B981D5EF3 /* dragonfly.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = dragonfly.c; sourceTree = "<group>"; };
+		2BEEFA2029D13AE0278F4F3B /* host.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = host.h; sourceTree = "<group>"; };
+		2CCEC9ABC10DD31C265EC6E4 /* iokit_shim.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = iokit_shim.h; sourceTree = "<group>"; };
+		2D4616D05B5038B4A5BBF1BA /* sar.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sar.h; sourceTree = "<group>"; };
+		2DF2DD0867F6221D39CA8E02 /* TEST-INSTRUCTIONS.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = "TEST-INSTRUCTIONS.txt"; sourceTree = "<group>"; };
+		2E1E6C249B1DB577AD968E45 /* rtw8922a.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8922a.h; sourceTree = "<group>"; };
+		2E4F356B99467465EDB3099C /* rtw_sae_crypto.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw_sae_crypto.c; sourceTree = "<group>"; };
+		2E9937A7DFD4539FEBC5F427 /* rtw8814a.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8814a.c; sourceTree = "<group>"; };
+		2EC3170E790E802475CB113C /* rtw88_bluetooth_coex_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw88_bluetooth_coex_test.py; sourceTree = "<group>"; };
+		2F8C71FEFA9AB1A66B7DFB73 /* IO80211InfraProtocol.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IO80211InfraProtocol.h; sourceTree = "<group>"; };
+		309FF98BD3CFB0DF5FA47954 /* etherdevice.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = etherdevice.h; sourceTree = "<group>"; };
+		30BE0E5F5F137A31C0952AA0 /* bignum_mod_raw_invasive.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = bignum_mod_raw_invasive.h; sourceTree = "<group>"; };
+		3119FC9DE3282E26B274886C /* AirportRTWAwdlRuntime.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = AirportRTWAwdlRuntime.hpp; sourceTree = "<group>"; };
+		31AB2FDADFEE90EE655B4ACC /* rtw8851b_table.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8851b_table.c; sourceTree = "<group>"; };
+		32A0E561F42680C4081E4AC6 /* rtw8852b_rfk.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8852b_rfk.h; sourceTree = "<group>"; };
+		32E935459FD784B7500F3C10 /* build_config.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = build_config.h; sourceTree = "<group>"; };
+		33B81BC92DDD265B39C4B85F /* rtw8723x.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8723x.h; sourceTree = "<group>"; };
+		33DD11B14E09C161BB099395 /* rtw8822b_table.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8822b_table.c; sourceTree = "<group>"; };
+		348614375A48349993CF72D5 /* timer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = timer.h; sourceTree = "<group>"; };
+		34A88A5240D206D2CF1A6C22 /* rtw8814a_table.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8814a_table.h; sourceTree = "<group>"; };
+		353B97D968BD8ABE212E2C62 /* mutex.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = mutex.h; sourceTree = "<group>"; };
 		35CBE6BA251CB89700435CBC /* AirportRTW.kext */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AirportRTW.kext; sourceTree = BUILT_PRODUCTS_DIR; };
 		35CBE724251CB8BF00435CBC /* AirportRTW.kext */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AirportRTW.kext; sourceTree = BUILT_PRODUCTS_DIR; };
 		35CBE78F251CB8CA00435CBC /* AirportRTW.kext */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AirportRTW.kext; sourceTree = BUILT_PRODUCTS_DIR; };
+		35E8A5CED126A45133ACF16E /* macos_probe.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = macos_probe.h; sourceTree = "<group>"; };
+		360E4B61D10DE0454B044505 /* rtw_legacy_rsn_pmf_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_legacy_rsn_pmf_test.py; sourceTree = "<group>"; };
+		36945556B12C57A61E294743 /* ser.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = ser.c; path = "rtw/hal_rtw89/driver/ser.c"; sourceTree = SOURCE_ROOT; };
+		370194522C7E11AE21094E51 /* AWDL_PEER_LIFETIME.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = AWDL_PEER_LIFETIME.md; sourceTree = "<group>"; };
+		382B4AAD582FE3E1F3A9F5AF /* if_rtw89var.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = if_rtw89var.h; sourceTree = "<group>"; };
+		383E03EF34897F1824BEC8B4 /* rtw8812a_table.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8812a_table.h; sourceTree = "<group>"; };
+		39008650AD8786759F3E4DB8 /* rtw_awdl_startup_probe_integration_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_startup_probe_integration_test.py; sourceTree = "<group>"; };
+		3904CA069C43E272F08B1129 /* ITLWM_COMPARISON.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = ITLWM_COMPARISON.md; sourceTree = "<group>"; };
+		398CF5409FC29C752A7FCD4D /* rtw88xxa.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw88xxa.h; sourceTree = "<group>"; };
+		3A1B0C214207E1B583D55C6A /* regd.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = regd.h; sourceTree = "<group>"; };
+		3A2BF7A9C51652CC61A6B0A1 /* vmalloc.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = vmalloc.h; sourceTree = "<group>"; };
+		3A9E170F26AF5BFDD90FEC44 /* sha384.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sha384.h; sourceTree = "<group>"; };
+		3AD4CB9332E48BB48BAC0780 /* rtw8851b_table.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8851b_table.h; sourceTree = "<group>"; };
+		3AE1D13ED7ABD02EEEBF8B74 /* RTW89_BLUETOOTH_COEXISTENCE.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = RTW89_BLUETOOTH_COEXISTENCE.md; sourceTree = "<group>"; };
+		3BDC5154B6F397FE4F7B4527 /* rtw88_sleep_wake_power_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw88_sleep_wake_power_test.py; sourceTree = "<group>"; };
+		3C04F11C6BBAD480B1E797D9 /* mac.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = mac.h; sourceTree = "<group>"; };
+		3C3BE1A657458D9F5D30DDFE /* coex.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = coex.h; sourceTree = "<group>"; };
+		3C4AEB3300D3376DE267DB86 /* rtw8822c_fw.bin */ = {isa = PBXFileReference; lastKnownFileType = archive.macbinary; path = rtw8822c_fw.bin; sourceTree = "<group>"; };
+		3C9C8B4B115EC686B2BCE44C /* led-class.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "led-class.h"; sourceTree = "<group>"; };
+		3CCAFAF63974B8AC723305C4 /* acpi.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = acpi.h; sourceTree = "<group>"; };
+		3CD6A16D7AD768EF997CE9E2 /* ISSUE_7_RATE_REPORTING.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = ISSUE_7_RATE_REPORTING.md; sourceTree = "<group>"; };
+		3CE589FEB1C6933694F39C6C /* rtw_sae_wpabuf.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw_sae_wpabuf.c; sourceTree = "<group>"; };
+		3D5416E1F7782FACED6BE642 /* if_arp.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = if_arp.h; sourceTree = "<group>"; };
+		3DB821C9C38AE5197B546D71 /* ecp_internal_alt.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ecp_internal_alt.h; sourceTree = "<group>"; };
+		3DBF5C1025071514A9C822D9 /* coex.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = coex.c; sourceTree = "<group>"; };
+		3DC2432489AE95CF24243115 /* rtw8922ae.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8922ae.c; sourceTree = "<group>"; };
+		3EB360974A45A7CACD20BE7B /* rtw8852bt_rfk_table.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8852bt_rfk_table.c; sourceTree = "<group>"; };
+		3F83AC50EEDFF0F7E9E3A65D /* efuse.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = efuse.h; sourceTree = "<group>"; };
+		400E940684AB5D1283A2DE6E /* rtw8821c_table.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8821c_table.h; sourceTree = "<group>"; };
+		40275E8DBCE30759D89A44C6 /* card.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = card.h; sourceTree = "<group>"; };
+		4038CAF6799609D447E47089 /* rtw_awdl_runtime_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_runtime_test.py; sourceTree = "<group>"; };
+		40B87B414BB004D2C9282D0A /* common.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = common.h; sourceTree = "<group>"; };
+		40C39C2F06CA708E2DB0C752 /* rtw8851b_rfk.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8851b_rfk.c; sourceTree = "<group>"; };
+		415126AC9B02715679EA30CC /* wow.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = wow.c; path = "rtw/hal_rtw89/driver/wow.c"; sourceTree = SOURCE_ROOT; };
+		41EE4976B13EBE683E584CCD /* ecp_invasive.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ecp_invasive.h; sourceTree = "<group>"; };
+		42396F00D9F19E0A324FA97C /* rtw8821c.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8821c.h; sourceTree = "<group>"; };
+		42B5858F93522736AAE4CA8C /* if_arp.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = if_arp.h; sourceTree = "<group>"; };
+		42CCCC8CD4A146E4F2B53677 /* rx.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rx.h; sourceTree = "<group>"; };
+		42E3B9BDF4C63AE30CC1ED8F /* bignum_mod.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = bignum_mod.h; sourceTree = "<group>"; };
+		42E89EEB773DE90256D907F1 /* AirportRTWAwdlWindowDriver.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = AirportRTWAwdlWindowDriver.hpp; sourceTree = "<group>"; };
+		435C1A4C51BA4136CE031D93 /* usb.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = usb.h; sourceTree = "<group>"; };
+		439ABBAE7B1A91F11760E944 /* LICENSE */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		43F7EC63F62BC1F052FF8FEF /* acpi.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = acpi.h; sourceTree = "<group>"; };
+		4441B995C85E1C970FA5BCA1 /* regd.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = regd.c; path = "rtw/hal_rtw89/driver/regd.c"; sourceTree = SOURCE_ROOT; };
+		44FC223F7F8A26FCCC67703C /* vmalloc.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = vmalloc.h; sourceTree = "<group>"; };
+		45009E3AFC596ED64BBDAAE5 /* rtw_awdl_frame_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw_awdl_frame_test.cpp; sourceTree = "<group>"; };
+		45399A9A135D1B18009071BD /* AWDL_NATIVE_PEER_TRANSACTIONS.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = AWDL_NATIVE_PEER_TRANSACTIONS.md; sourceTree = "<group>"; };
+		45843B25B12739CCC4480B05 /* bitops.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = bitops.h; sourceTree = "<group>"; };
+		45A43980DDCD8C331046B166 /* rtw_awdl_probe_build_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_probe_build_test.py; sourceTree = "<group>"; };
+		45EEE0E920036CEC48889962 /* rtw8822c.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8822c.h; sourceTree = "<group>"; };
+		462E9E5D0DD5ACF712F55521 /* rtw8852b_rfk.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8852b_rfk.c; sourceTree = "<group>"; };
+		47ADF3F8BBEBE53EE3B01A23 /* AirportRTWNativeController.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; name = AirportRTWNativeController.hpp; path = "AirportRTW/WCL/AirportRTWNativeController.hpp"; sourceTree = SOURCE_ROOT; };
+		481674D103EC0DEEDA968F1A /* rtw8822be.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8822be.c; sourceTree = "<group>"; };
+		4948EA222E021553A624A574 /* Bug.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = Bug.md; sourceTree = "<group>"; };
+		495C4C9F8E883D139D9614C6 /* RealtekHalFactory.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RealtekHalFactory.hpp; sourceTree = "<group>"; };
+		49BB731AEE641358FB73E328 /* rtw_wiphy_work_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_wiphy_work_test.py; sourceTree = "<group>"; };
+		49E80942D64900D1CB879859 /* bn_mul.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = bn_mul.h; sourceTree = "<group>"; };
+		4A2DE34C84685F7AF72EDE59 /* bignum_mod.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = bignum_mod.c; sourceTree = "<group>"; };
+		4AA5114EA2528746D0FFE0D6 /* UPSTREAM.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = UPSTREAM.md; sourceTree = "<group>"; };
+		4B9CC0ACD3032C6E1EC6FA49 /* hex.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = hex.h; sourceTree = "<group>"; };
+		4BE9F1BA7C0A562122EB1D4C /* mac_be.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = mac_be.c; path = "rtw/hal_rtw89/driver/mac_be.c"; sourceTree = SOURCE_ROOT; };
+		4CF472C9D17F09D90E10B9BA /* rtw_awdl_linux_action_tx_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw_awdl_linux_action_tx_test.cpp; sourceTree = "<group>"; };
+		4D8A05DACF6ACDE7D6A2F7FA /* validate_rtw88_backend.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = validate_rtw88_backend.py; sourceTree = "<group>"; };
+		4D993C86777EE39A82C34298 /* sar.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = sar.c; sourceTree = "<group>"; };
+		4DBCC9A12CF36014765647DD /* bitops.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = bitops.h; sourceTree = "<group>"; };
+		4E9DCF4EF7126B498E04AB1C /* delay.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = delay.h; sourceTree = "<group>"; };
+		4EBFEC2154754317C1C4EF9B /* rtw_awdl_election_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw_awdl_election_test.cpp; sourceTree = "<group>"; };
+		4EC0ED9B7BD16297DE6098F6 /* IOSkywalkEthernetInterface.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IOSkywalkEthernetInterface.h; sourceTree = "<group>"; };
+		4EC218A429C0D44F88933AAA /* ieee80211_sae.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = ieee80211_sae.c; path = "rtw80211/openbsd/net80211/ieee80211_sae.c"; sourceTree = SOURCE_ROOT; };
+		4EFBB14494F1852413224E66 /* pci.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = pci.h; sourceTree = "<group>"; };
+		4F629B9F52467EC3AF19BDBA /* wow.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = wow.h; sourceTree = "<group>"; };
+		4F853F139F3570AB0A5B7627 /* COPYING */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = COPYING; sourceTree = "<group>"; };
 		5088ECB8252883BF0068A63D /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		5088ECB9252883C60068A63D /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
-		5088ECBC252884870068A63D /* libkmod.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libkmod.a; path = MacKernelSDK/Library/x86_64/libkmod.a; sourceTree = "<group>"; };
+		5088ECBC252884870068A63D /* libkmod.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libkmod.a; path = "MacKernelSDK/Library/x86_64/libkmod.a"; sourceTree = "<group>"; };
+		50FACEA667104E9FB9E769A6 /* chan.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = chan.c; path = "rtw/hal_rtw89/driver/chan.c"; sourceTree = SOURCE_ROOT; };
+		511E0B690B4B222E8418B477 /* AirportRTWNativeInterface.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; name = AirportRTWNativeInterface.hpp; path = "AirportRTW/WCL/AirportRTWNativeInterface.hpp"; sourceTree = SOURCE_ROOT; };
+		513B01ED8A2C1AEE86D805EC /* sdio_ids.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sdio_ids.h; sourceTree = "<group>"; };
+		51451079022D53B521F115F9 /* debug.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = debug.h; sourceTree = "<group>"; };
+		514D997666D1622B8390ED78 /* mutex.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = mutex.h; sourceTree = "<group>"; };
+		518EBBBB110F85B4A3D04302 /* rtw8723d.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8723d.h; sourceTree = "<group>"; };
+		51AC23AD4E5E82F9EDF92336 /* config_adjust_legacy_from_psa.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = config_adjust_legacy_from_psa.h; sourceTree = "<group>"; };
+		51D8FF594FE2B2E31C39884A /* unaligned.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = unaligned.h; sourceTree = "<group>"; };
+		530CE8D5E8B224BEF399DA0D /* rtw88_thread_call.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw88_thread_call.h; sourceTree = "<group>"; };
+		532A4840CEEDDC0BA97CE34A /* Rtw88LinuxBridge.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = Rtw88LinuxBridge.cpp; path = "rtw/hal_rtw88/Rtw88LinuxBridge.cpp"; sourceTree = SOURCE_ROOT; };
+		533CC2B3D4237F4113522D32 /* firmware.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = firmware.h; sourceTree = "<group>"; };
+		534C078D6038DF0013BAF2C9 /* Rtw88Namespace.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Rtw88Namespace.h; sourceTree = "<group>"; };
+		53DD0CF398EDA455C970BB00 /* main.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = main.h; sourceTree = "<group>"; };
+		54323F790BED423104AB6094 /* hex.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = hex.h; sourceTree = "<group>"; };
+		545F79E2770830E13D7151B1 /* rtw8852b_common.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8852b_common.c; sourceTree = "<group>"; };
+		557ABFE2AEC2EFF9F54D65A4 /* chan.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = chan.h; sourceTree = "<group>"; };
+		563879B1B577C35A2C772BB3 /* rtw89_compat.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = rtw89_compat.c; path = "rtw/hal_rtw89/compat/rtw89_compat.c"; sourceTree = SOURCE_ROOT; };
+		5687D3259F79293752E0C085 /* rtw8922a_fw-4.bin */ = {isa = PBXFileReference; lastKnownFileType = archive.macbinary; path = "rtw8922a_fw-4.bin"; sourceTree = "<group>"; };
+		584E8B975D81A6681C671C06 /* RTWWiphyWork.c.inc */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWWiphyWork.c.inc; sourceTree = "<group>"; };
+		58746050CE2FA9A07F8D619B /* ecp.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = ecp.c; sourceTree = "<group>"; };
+		593A7E59AD956D9AD0F6BFFF /* rtw_managed_call_test.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw_managed_call_test.c; sourceTree = "<group>"; };
+		598C04A4D5B66C2BDB8276D7 /* rtw8851b_rfk.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8851b_rfk.h; sourceTree = "<group>"; };
+		59A83E64B01E5670DDB4E817 /* sort.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sort.h; sourceTree = "<group>"; };
+		5A7451DDAB151A9269D4334F /* rtw_awdl_interface_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_interface_test.py; sourceTree = "<group>"; };
+		5AB74537FF3BDC5476484EDD /* stdlib.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = stdlib.h; sourceTree = "<group>"; };
+		5ACE413079055425449C88C8 /* IO80211InfraProtocol.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IO80211InfraProtocol.h; sourceTree = "<group>"; };
+		5B1D9C4BA8E7B98C536D2FCA /* device.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = device.h; sourceTree = "<group>"; };
+		5B3282A23F33F1A3974ED009 /* bignum_mod_raw.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = bignum_mod_raw.c; sourceTree = "<group>"; };
+		5BA6648EBCA367B02E1B5871 /* rtw_country_notification_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_country_notification_test.py; sourceTree = "<group>"; };
+		5C7C93D3126292A29D738848 /* rtw_awdl_filter_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_filter_test.py; sourceTree = "<group>"; };
+		5C99F808029871F4AA9D3A33 /* rtw8852c_rfk.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8852c_rfk.h; sourceTree = "<group>"; };
+		5E4408E35D5B9CB94DA1DAD9 /* AirportRTWAwdlProbe.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = AirportRTWAwdlProbe.hpp; sourceTree = "<group>"; };
+		5F94EF668F04B772A90AB8E5 /* fw_blobs.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = fw_blobs.h; sourceTree = "<group>"; };
+		5F9CD6778AF1FECDEA06B20F /* rtw_sae_hostap.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw_sae_hostap.c; sourceTree = "<group>"; };
+		6034A394D64EB660B6E842ED /* rtw8822b_fw.bin */ = {isa = PBXFileReference; lastKnownFileType = archive.macbinary; path = rtw8822b_fw.bin; sourceTree = "<group>"; };
+		6078977BCED23629F6D5157C /* rtw8852b.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8852b.c; sourceTree = "<group>"; };
+		610159EF344F0CD62C514B1E /* jiffies.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = jiffies.h; sourceTree = "<group>"; };
+		61783EE61C5E5A00A119E682 /* sort.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sort.h; sourceTree = "<group>"; };
+		617901F601685CD2E5010C09 /* AirportRTWAwdlController.cpp.inc */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = AirportRTWAwdlController.cpp.inc; sourceTree = "<group>"; };
+		6194DA444A5B92E70BDEB2F9 /* dragonfly.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = dragonfly.h; sourceTree = "<group>"; };
+		624F7D98E76C1B0C87A9B3AC /* rx.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rx.c; sourceTree = "<group>"; };
+		62AAEC8CD0165A65F459FDD7 /* mac80211.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = mac80211.c; path = "rtw/hal_rtw89/driver/mac80211.c"; sourceTree = SOURCE_ROOT; };
+		62CF0DF46838CFF76F33AB6F /* AirportRTWAwdlControl.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = AirportRTWAwdlControl.hpp; sourceTree = "<group>"; };
+		62D252B03E0124A5A5BDA4C0 /* AirportRTWAwdlDatapath.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = AirportRTWAwdlDatapath.hpp; sourceTree = "<group>"; };
+		6329B8C608238BEC1DF03AC7 /* RTWAwdlSync.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlSync.hpp; sourceTree = "<group>"; };
+		63618A3C6EC4A9D938A4D50A /* sae.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sae.h; sourceTree = "<group>"; };
+		65948BC61D87ADDA3A115757 /* Rtw89RxLayout.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = Rtw89RxLayout.hpp; sourceTree = "<group>"; };
+		659B53F3D512149F982DB131 /* threading.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = threading.h; sourceTree = "<group>"; };
+		65E15B5CF28A734875F94D58 /* types.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = types.h; sourceTree = "<group>"; };
+		65E48D12232BFA112866A0C8 /* AirportRTW.kext */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AirportRTW.kext; sourceTree = BUILT_PRODUCTS_DIR; };
+		65FFF7A9220C6982A6A5B698 /* rtw_locale_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_locale_test.py; sourceTree = "<group>"; };
+		66128DD18477BB8FF38283D2 /* if_rtw88var.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = if_rtw88var.h; sourceTree = "<group>"; };
+		6616E7270D07F5BF30E8D672 /* rtw8852bt_rfk_table.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8852bt_rfk_table.h; sourceTree = "<group>"; };
+		669C63B84F2477ABD56409A5 /* rtw8852a_rfk_table.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = rtw8852a_rfk_table.c; path = "rtw/hal_rtw89/driver/rtw8852a_rfk_table.c"; sourceTree = SOURCE_ROOT; };
+		66B8D41920412F88DE6A8780 /* devcoredump.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = devcoredump.h; sourceTree = "<group>"; };
+		687ECBB114DF677187984236 /* atomic.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = atomic.h; sourceTree = "<group>"; };
+		68AE0376E01746E650836FAA /* UPSTREAM.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = UPSTREAM.json; sourceTree = "<group>"; };
+		68BA9F119C91DCC258B84467 /* RTWAwdlLinuxActionTx.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlLinuxActionTx.hpp; sourceTree = "<group>"; };
+		69780EDA59921AFE2887C205 /* devcoredump.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = devcoredump.h; sourceTree = "<group>"; };
+		6991D896A38C18F05A48983B /* rtw8852c.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8852c.c; sourceTree = "<group>"; };
+		69D9BAD6D6C8C1D08A6FD64F /* bignum_core.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = bignum_core.h; sourceTree = "<group>"; };
+		6A86DF4813A103A938E6B09F /* rtw_awdl_window_scheduler_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw_awdl_window_scheduler_test.cpp; sourceTree = "<group>"; };
+		6A990372D49888191B989778 /* AirportRTWDiagnostics.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AirportRTWDiagnostics.h; sourceTree = "<group>"; };
+		6AD6FC852924BCFEABFD66DE /* IO80211SkywalkInterface.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IO80211SkywalkInterface.h; sourceTree = "<group>"; };
+		6D708A4407A4D9DA4F8E3DC0 /* README.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		6D91DB5C815795DA8B5E9770 /* ecp_curves.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = ecp_curves.c; sourceTree = "<group>"; };
+		6DB822C14E12B3B0FA53CE8B /* rtw_awdl_datapath_scenarios.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = rtw_awdl_datapath_scenarios.hpp; sourceTree = "<group>"; };
+		6DFABA43416EAC9156F150D5 /* rtw8851b_rfk_table.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8851b_rfk_table.c; sourceTree = "<group>"; };
+		6EF07002D6B35D15FD12190A /* alignment.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = alignment.h; sourceTree = "<group>"; };
+		6F19B5B5D071D024B80F9D9D /* IO80211ControllerV2.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IO80211ControllerV2.h; sourceTree = "<group>"; };
+		7286132DB59A896ED04CE42D /* FaultReporter.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FaultReporter.h; sourceTree = "<group>"; };
+		73AD601D25E3F1CE6A936819 /* Rtw89PciTransport.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = Rtw89PciTransport.hpp; sourceTree = "<group>"; };
+		73BA20AE42ABF8F3111FEB4E /* WCL.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; name = WCL.hpp; path = "AirportRTW/WCL/WCL.hpp"; sourceTree = SOURCE_ROOT; };
+		73DF032DBB6C74B57A8C7305 /* IOSkywalkNetworkInterface.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IOSkywalkNetworkInterface.h; sourceTree = "<group>"; };
+		7425906D1A389E0194467140 /* private_access.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = private_access.h; sourceTree = "<group>"; };
+		74ECE0005D9004589D79E328 /* rtw89_compat.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw89_compat.c; sourceTree = "<group>"; };
+		7562AD4DBB393E22B2BF5DAE /* rtw89_rate_snapshot_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw89_rate_snapshot_test.py; sourceTree = "<group>"; };
+		756E3B58549E85C3D6094BED /* crypto_adjust_auto_enabled.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = crypto_adjust_auto_enabled.h; sourceTree = "<group>"; };
+		7597E10A81D4D51FA52DBDE9 /* AirportRTW-Sonoma-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "AirportRTW-Sonoma-Info.plist"; sourceTree = "<group>"; };
+		761E730FDD1BE11DBA91C1B4 /* crypto_legacy.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = crypto_legacy.h; sourceTree = "<group>"; };
+		768EB2D32DB6C168EB462691 /* main.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = main.c; sourceTree = "<group>"; };
+		781164A829BDA1B77BB83568 /* Senmiko.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = Senmiko.c; path = "rtw/hal_rtw89/driver/Senmiko.c"; sourceTree = SOURCE_ROOT; };
+		781DF836A18C93A4BF326329 /* Rtw88PciTransport.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = Rtw88PciTransport.hpp; sourceTree = "<group>"; };
+		784BAFEF79F80188FC44DCD0 /* AWDL_DATA_TRANSMIT.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = AWDL_DATA_TRANSMIT.md; sourceTree = "<group>"; };
+		786620B24F72D36D5393E0D7 /* crypto_adjust_config_key_pair_types.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = crypto_adjust_config_key_pair_types.h; sourceTree = "<group>"; };
+		78EC94F5C24CC2A7F9C8B683 /* rtw89_compat.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw89_compat.h; sourceTree = "<group>"; };
+		792A344D6A3C74D970605484 /* rtw_awdl_discovery_guard_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_discovery_guard_test.py; sourceTree = "<group>"; };
+		7993D4150903141BD647BCFD /* IOSkywalkEthernetInterface.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IOSkywalkEthernetInterface.h; sourceTree = "<group>"; };
+		799C8979400A0911794F4C36 /* rtw_country_snapshot_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_country_snapshot_test.py; sourceTree = "<group>"; };
+		7A21B89AD9D0D477AA27CB1A /* build_rtw89_c_archive.sh */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.sh; path = build_rtw89_c_archive.sh; sourceTree = "<group>"; };
+		7A249D433B68DB532AA6F202 /* wcl_protocol_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = wcl_protocol_test.cpp; sourceTree = "<group>"; };
+		7B1BCDBC86DA933F80AE4779 /* unload.sh */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.sh; path = unload.sh; sourceTree = "<group>"; };
+		7B6E55BE122B9799CB01A7FA /* leds.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = leds.h; sourceTree = "<group>"; };
+		7BCAA9874267DA50962E325C /* mac.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = mac.c; path = "rtw/hal_rtw89/driver/mac.c"; sourceTree = SOURCE_ROOT; };
+		7C331AC94BC6E0A0D09F9F36 /* rtw89_os_country_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw89_os_country_test.py; sourceTree = "<group>"; };
+		7CD93C7603289160BBA61831 /* sdio_func.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sdio_func.h; sourceTree = "<group>"; };
+		7CD996E6D007D059E9D12765 /* AWDL_DATA_RECEIVE.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = AWDL_DATA_RECEIVE.md; sourceTree = "<group>"; };
+		7E0BE992D9CB2A398C5BEBD9 /* RTWAwdlDataReceive.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlDataReceive.hpp; sourceTree = "<group>"; };
+		7EF80BB5E7782AA9A5CF764D /* regd.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = regd.c; sourceTree = "<group>"; };
+		7F09E19B0191F0C3207B4A31 /* .gitattributes */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = ".gitattributes"; sourceTree = "<group>"; };
+		7F348CD19F43E2F6BA5088A9 /* rtw88_thread_call.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw88_thread_call.c; sourceTree = "<group>"; };
+		7F9298F0B722F66B646FB8B7 /* rtw89_link_policy_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw89_link_policy_test.cpp; sourceTree = "<group>"; };
+		81301160623D2C3293AA425D /* AWDL_NATIVE_BACKEND.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = AWDL_NATIVE_BACKEND.md; sourceTree = "<group>"; };
+		815728D790EC4864FA947353 /* rtw88_firmware.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = rtw88_firmware.c; path = "rtw/hal_rtw89/compat/rtw88_firmware.c"; sourceTree = SOURCE_ROOT; };
+		81632BF798E8CCEBEEBAE982 /* Sequoia-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Sequoia-Info.plist"; path = "AirportRTW/WCL/Sequoia-Info.plist"; sourceTree = SOURCE_ROOT; };
+		8180D29FFF2F89F6C4E549CD /* pci.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pci.c; sourceTree = "<group>"; };
+		82180EA9A9268949E7041E73 /* skbuff.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = skbuff.h; sourceTree = "<group>"; };
+		823087AACB998A759524FA69 /* rtw8852be.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8852be.c; sourceTree = "<group>"; };
+		830CDB463DEEA35B565C441B /* rtw_awdl_runtime_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw_awdl_runtime_test.cpp; sourceTree = "<group>"; };
+		8332540BEB0EF0EA9BE58701 /* RTWAwdlWindowScheduler.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlWindowScheduler.hpp; sourceTree = "<group>"; };
+		83362EC276C288FBBFB3AD16 /* AWDL_FEASIBILITY.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = AWDL_FEASIBILITY.md; sourceTree = "<group>"; };
+		8355641F3C92643AC7AA0986 /* udp.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = udp.h; sourceTree = "<group>"; };
+		84175FFFEF3089088BB64B18 /* usb.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = usb.h; sourceTree = "<group>"; };
+		84281395426DBBE6D601AB96 /* completion.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = completion.h; sourceTree = "<group>"; };
+		84E8731C6666A5DAB48C6B78 /* spinlock.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = spinlock.h; sourceTree = "<group>"; };
+		8531DF556292CB3057E9E49F /* rtw_awdl_data_receive_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw_awdl_data_receive_test.cpp; sourceTree = "<group>"; };
+		8571CEF3F6BBBFF31D6E29BE /* rtw8852c_table.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8852c_table.h; sourceTree = "<group>"; };
+		85FF347A455BC8A402B5A908 /* rculist.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rculist.h; sourceTree = "<group>"; };
+		8631410BBE10D1A93D1FC67A /* bf.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = bf.c; sourceTree = "<group>"; };
+		879922DC691CEB07CA4532D2 /* ip.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ip.h; sourceTree = "<group>"; };
+		879A8A6D84871DD75BF04C19 /* platform_util.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = platform_util.h; sourceTree = "<group>"; };
+		87AB20F4B449796C36D8C18F /* includes.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = includes.h; sourceTree = "<group>"; };
+		88B3BCCE5E85AC99206AC785 /* rtw88_hal_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw88_hal_test.cpp; sourceTree = "<group>"; };
+		896DC0E19A48E898EC2D6A24 /* rtw8723de.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8723de.c; sourceTree = "<group>"; };
+		89FEC72F6B47121D01547BE3 /* bignum_internal.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = bignum_internal.h; sourceTree = "<group>"; };
+		8A366B6609AC5C00860FD5C2 /* collect-native-awdl.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = "collect-native-awdl.py"; sourceTree = "<group>"; };
+		8A97EE7CF9859D2CBF17B4DB /* rtw_awdl_roc_ps_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_roc_ps_test.py; sourceTree = "<group>"; };
+		8B35732E63C63338A0FC0E6B /* cam.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = cam.h; sourceTree = "<group>"; };
+		8B40F837071767ECF816497E /* rtw_awdl_tx_gate_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw_awdl_tx_gate_test.cpp; sourceTree = "<group>"; };
+		8B7D78B8879F91DC1FD1FD73 /* package_awdl_startup_probe.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = package_awdl_startup_probe.py; sourceTree = "<group>"; };
+		8D0B0EE695C29B6B55DC8AC3 /* mac80211.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = mac80211.h; sourceTree = "<group>"; };
+		8E0DB466117A6AC7C4D9BA5B /* random.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = random.h; sourceTree = "<group>"; };
+		8E35D66F91F9A1F78FDD4733 /* TEST-INSTRUCTIONS.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = "TEST-INSTRUCTIONS.txt"; sourceTree = "<group>"; };
+		8E5969BD0C31AB8C91FF838C /* module.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = module.h; sourceTree = "<group>"; };
+		8EA870FBE30C884C1B416CFC /* load.sh */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.sh; path = load.sh; sourceTree = "<group>"; };
+		8EEDCBC01A5C31B40124E5E7 /* rtw88_country_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw88_country_test.py; sourceTree = "<group>"; };
+		8F04BF6A557DEFC2671CBE31 /* types.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = types.h; sourceTree = "<group>"; };
+		8F23390E434DB3609B5D33FF /* efuse.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = efuse.c; path = "rtw/hal_rtw89/driver/efuse.c"; sourceTree = SOURCE_ROOT; };
+		8FA84EFC6B2BD78DDFD888F1 /* slab.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = slab.h; sourceTree = "<group>"; };
+		8FAB4E5DB5F79F637B6A1D80 /* WCL.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = WCL.cpp; path = "AirportRTW/WCL/WCL.cpp"; sourceTree = SOURCE_ROOT; };
+		8FB91042075DE0C1F49356EA /* sae_crypto_test.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = sae_crypto_test.c; sourceTree = "<group>"; };
+		90517006566AAB436E13D8AB /* RTWAwdlRxPolicy.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlRxPolicy.hpp; sourceTree = "<group>"; };
+		90E1F2A6E4FA16B3D2FCBF00 /* RELEASE_BUILDS.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = RELEASE_BUILDS.md; sourceTree = "<group>"; };
+		9107A03C26939CD2BDAD389E /* UPSTREAM.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = UPSTREAM.json; sourceTree = "<group>"; };
+		92366B5D556148AF6BE23609 /* util.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = util.c; sourceTree = "<group>"; };
+		92577CAC1B551C2AA8B91EBD /* rtw8723x.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8723x.c; sourceTree = "<group>"; };
+		928AAB8CFA7E132D95A2B7FD /* IOSkywalkInterface.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IOSkywalkInterface.h; sourceTree = "<group>"; };
+		93A2940A5B2EB76ED7D2FB25 /* sec.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sec.h; sourceTree = "<group>"; };
+		93B93EB0758BF8B5FE0ACA08 /* collect-awdl.command */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.sh; path = "collect-awdl.command"; sourceTree = "<group>"; };
+		93C43CC5C9512D91978F9310 /* fw.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = fw.c; sourceTree = "<group>"; };
+		946D5ABD983A491FA58F206B /* timer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = timer.h; sourceTree = "<group>"; };
+		94C8C68E20AF985CBEAC06D4 /* if_ether.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = if_ether.h; sourceTree = "<group>"; };
+		95A6F42177A5937EB7DC894A /* platform_util.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = platform_util.c; sourceTree = "<group>"; };
+		967035697081479B25E41259 /* ISSUE_7_JOIN_DIAGNOSTICS.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = ISSUE_7_JOIN_DIAGNOSTICS.md; sourceTree = "<group>"; };
+		96869FE4AE7CED8F3950C863 /* rtw_sae.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw_sae.h; sourceTree = "<group>"; };
+		972CA9F1E9F7B314FA891123 /* usb.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = usb.h; sourceTree = "<group>"; };
+		978ABD7043CBE62BFFB89D7F /* fw.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = fw.c; path = "rtw/hal_rtw89/driver/fw.c"; sourceTree = SOURCE_ROOT; };
+		97D978791C8EFB5182395712 /* rtw_awdl_radio_policy_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_radio_policy_test.py; sourceTree = "<group>"; };
+		9851255CA4236C249E5FE354 /* atomic.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = atomic.h; sourceTree = "<group>"; };
+		9852FC26A2E64CBE4E832008 /* util.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = util.h; sourceTree = "<group>"; };
+		991E4D0ABEC2859197A76E2B /* AirportRTWAwdlPeerControl.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = AirportRTWAwdlPeerControl.hpp; sourceTree = "<group>"; };
+		993E332D4A17A1BD7379500D /* rtw_awdl_linux_interface_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw_awdl_linux_interface_test.cpp; sourceTree = "<group>"; };
+		998A9A64DE3D17338A62AB73 /* rtw88_compat.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw88_compat.h; sourceTree = "<group>"; };
+		9AD944F627DA0A70150E9C04 /* rtw8814ae.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8814ae.c; sourceTree = "<group>"; };
+		9AFABC44A4D26C120E24254C /* rtw8852a.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8852a.h; sourceTree = "<group>"; };
+		9B3BB794A892DE9F6407B1D2 /* platform.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = platform.h; sourceTree = "<group>"; };
+		9C3291138FE2D2D2F5BE8417 /* RTWAwdlRadio.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlRadio.hpp; sourceTree = "<group>"; };
+		9C6B9CF54359F06AF69EAA24 /* rtw_locale_cache_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_locale_cache_test.py; sourceTree = "<group>"; };
+		9D1309A905DEAE9A93B2C6CD /* reg.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = reg.h; sourceTree = "<group>"; };
+		9D343453EFD4E0099CA68E0B /* RTWAwdlClock.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlClock.hpp; sourceTree = "<group>"; };
+		9D6293E74769FFA90E8FB1CC /* util.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = util.c; path = "rtw/hal_rtw89/driver/util.c"; sourceTree = SOURCE_ROOT; };
+		9DF95A7F7763B3641D27D116 /* rtw_awdl_window_driver_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_window_driver_test.py; sourceTree = "<group>"; };
+		9F53AE5DCEBDB854A8F3C451 /* AWDL_CALLBACK_LIFETIME.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = AWDL_CALLBACK_LIFETIME.md; sourceTree = "<group>"; };
+		A00D76D21BEFBA1E5B0C24FB /* IO80211ControllerV2.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IO80211ControllerV2.h; sourceTree = "<group>"; };
+		A07056E0C0B90F40211BE15B /* AWDL_NATIVE_CONTROL_ABI.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = AWDL_NATIVE_CONTROL_ABI.md; sourceTree = "<group>"; };
+		A1895B4F35F787A10CBDFA99 /* coex.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = coex.c; path = "rtw/hal_rtw89/driver/coex.c"; sourceTree = SOURCE_ROOT; };
+		A1FDAE1086D0C0E67D066E59 /* wpabuf.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = wpabuf.c; sourceTree = "<group>"; };
+		A20EF0B6C95CAD405DE34E49 /* gen_fw_blobs.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = gen_fw_blobs.py; sourceTree = "<group>"; };
+		A281F386EBBF0B67142AE018 /* RTW88_PORT.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = RTW88_PORT.md; sourceTree = "<group>"; };
+		A2CD7099D486FCB2914D2F7C /* RTWAwdlNativeEvents.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlNativeEvents.hpp; sourceTree = "<group>"; };
+		A2FDB1A7340863F5DA3F3C7C /* iphone-v9-psf.bin */ = {isa = PBXFileReference; lastKnownFileType = archive.macbinary; path = "iphone-v9-psf.bin"; sourceTree = "<group>"; };
+		A3B0AEFC852BE8B8E4F2517B /* Rtw89LinuxBridge.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = Rtw89LinuxBridge.cpp; path = "rtw/hal_rtw89/Rtw89LinuxBridge.cpp"; sourceTree = SOURCE_ROOT; };
+		A40F48ACECABD5976AA978D7 /* collect-coex.command */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.sh; path = "collect-coex.command"; sourceTree = "<group>"; };
+		A49FD43B562B045ACA422A34 /* scan.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = scan.swift; sourceTree = "<group>"; };
+		A4B13F1404A0DD8CD49F08EA /* ps.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = ps.c; sourceTree = "<group>"; };
+		A510C54B0E7B74C139BD5F01 /* build_sae_archive.sh */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.sh; path = build_sae_archive.sh; sourceTree = "<group>"; };
+		A54C9E8C7D91FCA9DDB5FB97 /* rtw_awdl_peer_shutdown_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_peer_shutdown_test.py; sourceTree = "<group>"; };
+		A56FE88F8C34946C538F79FB /* platform_time.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = platform_time.h; sourceTree = "<group>"; };
 		A5A0C5222A501E2900EF9328 /* arp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = arp.h; sourceTree = "<group>"; };
 		A5A0C5232A501E6800EF9328 /* arp.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = arp.c; sourceTree = "<group>"; };
 		A5FA2AE328A797B200847103 /* _ifq.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = _ifq.cpp; sourceTree = "<group>"; };
+		A62250C2AC474FED233691B3 /* sar.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sar.h; sourceTree = "<group>"; };
+		A66828D339F2A7785C7F52A0 /* rtw_mac80211_registry_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw_mac80211_registry_test.cpp; sourceTree = "<group>"; };
+		A6E5A036182605B806E4AEE4 /* dh_groups.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = dh_groups.h; sourceTree = "<group>"; };
+		A73DA970CE4681F13A223D56 /* netdevice.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = netdevice.h; sourceTree = "<group>"; };
+		A8A35FC77D5C5DB0BAD738BD /* cam.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = cam.c; path = "rtw/hal_rtw89/driver/cam.c"; sourceTree = SOURCE_ROOT; };
+		A8C8175392980D8E90CA5604 /* AirportRTWAwdlActionInput.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = AirportRTWAwdlActionInput.cpp; path = "AirportRTW/WCL/AirportRTWAwdlActionInput.cpp"; sourceTree = SOURCE_ROOT; };
+		A8F10650F9FD20B1190CA2EA /* UPSTREAM.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = UPSTREAM.md; sourceTree = "<group>"; };
+		A91052A38E10E389C4303BED /* dma-mapping.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "dma-mapping.h"; sourceTree = "<group>"; };
+		A956C13AAD2632543CF891A0 /* sha256.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sha256.h; sourceTree = "<group>"; };
+		A97D3DCD2D7FB6AEDBEFB019 /* rtw8852a_fw.bin */ = {isa = PBXFileReference; lastKnownFileType = archive.macbinary; path = rtw8852a_fw.bin; sourceTree = "<group>"; };
+		A98A0C2DE6BB726D2CD589A7 /* rtw_awdl_interface_shim.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = rtw_awdl_interface_shim.hpp; sourceTree = "<group>"; };
+		A9D302F99C748A04B84FC107 /* rtw88_connected_bgscan_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw88_connected_bgscan_test.py; sourceTree = "<group>"; };
+		A9D3591DDA6B8CD5EF25B833 /* AirportRTWAwdlActionInput.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = AirportRTWAwdlActionInput.hpp; sourceTree = "<group>"; };
+		A9EBDB5A7314276AB90575CA /* rtw88_compat.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = rtw88_compat.c; path = "rtw/hal_rtw89/compat/rtw88_compat.c"; sourceTree = SOURCE_ROOT; };
+		A9FF1608F72E67662BF27271 /* rtw89_compat.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw89_compat.h; sourceTree = "<group>"; };
+		AA8D6BA0062ED81D61A59076 /* RTW88_MONTEREY_AUTH_DIAGNOSTICS.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = RTW88_MONTEREY_AUTH_DIAGNOSTICS.md; sourceTree = "<group>"; };
+		AAFB07A3CA3BE4AD372E1FD7 /* completion.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = completion.h; sourceTree = "<group>"; };
+		AB1C814A7DA8D2D3ECC4E0E1 /* ps.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ps.h; sourceTree = "<group>"; };
+		AB404D5A8F3BE788CDBCD4C2 /* rtw8821c_table.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8821c_table.c; sourceTree = "<group>"; };
+		AB8474812E1F044F24807B09 /* rtw8852c_rfk_table.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8852c_rfk_table.h; sourceTree = "<group>"; };
+		AB9DDF96E085DFCE1E095D1E /* os.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = os.h; sourceTree = "<group>"; };
+		AC07D67EFB63A11A33C6578E /* rtw_sae_crypto.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw_sae_crypto.h; sourceTree = "<group>"; };
+		ACC2947E107BE0070B13AF8D /* RTWReaderGrace.c.inc */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWReaderGrace.c.inc; sourceTree = "<group>"; };
+		ADEB49F61617EF8151F7733F /* rtw8821a.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8821a.h; sourceTree = "<group>"; };
+		AEA93FC5BF93056F868CF8C9 /* AirportRTWAwdlInterface.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = AirportRTWAwdlInterface.hpp; sourceTree = "<group>"; };
+		AF001C0D99BEAAAB2687D005 /* sdio_func.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sdio_func.h; sourceTree = "<group>"; };
+		AF0605EF961B5AAD381B9233 /* crypto_config.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = crypto_config.h; sourceTree = "<group>"; };
+		AF7A7A408B739CDEC99C3462 /* rtw8821a_table.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8821a_table.h; sourceTree = "<group>"; };
+		B023981D75DF12D289511124 /* rtw8821c_fw.bin */ = {isa = PBXFileReference; lastKnownFileType = archive.macbinary; path = rtw8821c_fw.bin; sourceTree = "<group>"; };
+		B07CCC50C266D0A33338F286 /* delay.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = delay.h; sourceTree = "<group>"; };
+		B0B3BE3EEDEA10F21A83A83F /* rtw88_interrupt_selection_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw88_interrupt_selection_test.py; sourceTree = "<group>"; };
+		B11934333CDF966392AF2757 /* rtw8851b_fw.bin */ = {isa = PBXFileReference; lastKnownFileType = archive.macbinary; path = rtw8851b_fw.bin; sourceTree = "<group>"; };
+		B160E43158282A3EFB045B08 /* BWS_RSN_PMF_EXPERIMENT.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = BWS_RSN_PMF_EXPERIMENT.md; sourceTree = "<group>"; };
+		B24E8C7D1821EFAADDC33F38 /* package_native_awdl.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = package_native_awdl.py; sourceTree = "<group>"; };
+		B261035DF5D6B48CBF8EEC71 /* bcd.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = bcd.h; sourceTree = "<group>"; };
+		B26148D698A3BAB767F452F5 /* rtw8852b_fw-1.bin */ = {isa = PBXFileReference; lastKnownFileType = archive.macbinary; path = "rtw8852b_fw-1.bin"; sourceTree = "<group>"; };
+		B270C59D0B047172B74467A7 /* txrx.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = txrx.h; sourceTree = "<group>"; };
+		B2B95500BEFE174376DF1AE9 /* rtw_awdl_native_abi_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_native_abi_test.py; sourceTree = "<group>"; };
+		B33FEBB8DA9FC650D8CD7420 /* workqueue.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = workqueue.h; sourceTree = "<group>"; };
+		B38670F78C959FD9466CCEEE /* rtw_workqueue_shim.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = rtw_workqueue_shim.hpp; sourceTree = "<group>"; };
+		B3E19077330AAF8C0871CCF1 /* rtw89_bluetooth_coex_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw89_bluetooth_coex_test.py; sourceTree = "<group>"; };
+		B42CEBA9E959403E0439B566 /* RTWAwdlTxTemplate.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlTxTemplate.hpp; sourceTree = "<group>"; };
+		B49DF92628DEFB4CA7DC4744 /* RTWTxRate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTWTxRate.h; sourceTree = "<group>"; };
+		B4B35F8B02839E68F71A4915 /* Rtw88CountryCodes.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Rtw88CountryCodes.h; sourceTree = "<group>"; };
+		B4DD7988FE46BE048B33ADF4 /* rtw_awdl_data_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw_awdl_data_test.cpp; sourceTree = "<group>"; };
+		B5095A0234873394B56C5F95 /* fw_blobs89.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = fw_blobs89.c; path = "rtw/hal_rtw89/compat/fw_blobs89.c"; sourceTree = SOURCE_ROOT; };
+		B5156831F6AF5F618CF71B10 /* rtw8851b_rfk_table.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8851b_rfk_table.h; sourceTree = "<group>"; };
+		B5B112FC1F19090FCB4163ED /* PrivateSPI.pch */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PrivateSPI.pch; sourceTree = "<group>"; };
+		B5BDBFD600D206C795017B50 /* rtw89_coex_poll_timeout_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw89_coex_poll_timeout_test.py; sourceTree = "<group>"; };
+		B5C45027E594B7C5A2563496 /* rtw88_compat.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw88_compat.c; sourceTree = "<group>"; };
+		B62DC19B24447AD44E3C60BF /* NOTICE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; name = NOTICE.txt; path = "rtw80211/sae/NOTICE.txt"; sourceTree = SOURCE_ROOT; };
+		B62E712014CCE1F1312EBE0F /* interrupt.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = interrupt.h; sourceTree = "<group>"; };
+		B63919FFB89A9428AB6FBCD2 /* rtw8822b_table.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8822b_table.h; sourceTree = "<group>"; };
+		B655E9824E570F2BD132AEE0 /* rtw88_compat.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw88_compat.h; sourceTree = "<group>"; };
+		B6E262196A4B89E990F27CDE /* rtw8723d_table.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8723d_table.c; sourceTree = "<group>"; };
+		B8D000B68DA425E2F9BF3EFD /* util.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = util.h; sourceTree = "<group>"; };
+		B918B7FC755A095AA05597A1 /* RTWLocale.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTWLocale.h; sourceTree = "<group>"; };
+		B957AD56DBF94634077A879B /* rtw8922a.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8922a.c; sourceTree = "<group>"; };
+		B9A72BA8E0B4F4FB1D3771B1 /* rtw8703b_tables.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8703b_tables.h; sourceTree = "<group>"; };
+		BA052B5552523438290C51CA /* rtw_awdl_hal_isolation_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_hal_isolation_test.py; sourceTree = "<group>"; };
+		BAA7CD91BE553880688C6654 /* crypto_adjust_config_synonyms.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = crypto_adjust_config_synonyms.h; sourceTree = "<group>"; };
+		BAF244F2F93541B0E87B5B12 /* fw.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = fw.h; sourceTree = "<group>"; };
+		BAFF5609F28DF54D91846610 /* module.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = module.h; sourceTree = "<group>"; };
+		BB14F8938FE1C0E0C5062DF3 /* rtw8814a.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8814a.h; sourceTree = "<group>"; };
+		BB5CFF76428A48FE0267CEC0 /* rtw_rate_frontend_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_rate_frontend_test.py; sourceTree = "<group>"; };
+		BB8BA36EAC8EB916BAE49FD0 /* coex.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = coex.h; sourceTree = "<group>"; };
+		BC14ED73DFA20A447D34F871 /* rtw8821ce.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8821ce.c; sourceTree = "<group>"; };
+		BC257AA0CB959DB03AD6BB4B /* RTWAwdlNativeRxMetadata.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlNativeRxMetadata.hpp; sourceTree = "<group>"; };
+		BC6613E35B61F73851EEBBC7 /* ps.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = ps.c; path = "rtw/hal_rtw89/driver/ps.c"; sourceTree = SOURCE_ROOT; };
+		BC891DC8015C01A8C3D82E67 /* rtw8852c_rfk.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8852c_rfk.c; sourceTree = "<group>"; };
+		BCD3121FF1FBADE73BE55FB6 /* rtw8703b.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8703b.h; sourceTree = "<group>"; };
+		BD7F4663A484DB171CD42F6B /* RTWManagedCall.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTWManagedCall.h; sourceTree = "<group>"; };
+		BDB0791A4932F4E33C265ABF /* host.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = host.h; sourceTree = "<group>"; };
+		BE3409487EA4F3BDC36AE1EF /* rtw_workqueue_scenarios.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = rtw_workqueue_scenarios.hpp; sourceTree = "<group>"; };
+		BE6DCF90E105B2CB4B6BB2B7 /* rtw_awdl_backend_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_backend_test.py; sourceTree = "<group>"; };
+		BE7C2EA42B7A70A507C6E738 /* bitfield.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = bitfield.h; sourceTree = "<group>"; };
+		BEA59CE1A71B0EF0851E4823 /* rtw8852b_rfk_table.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8852b_rfk_table.c; sourceTree = "<group>"; };
+		BECFBE64F1FB774265713EDF /* rtw_awdl_datapath_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_datapath_test.py; sourceTree = "<group>"; };
+		BEE5710D87A44336050E65C6 /* AWDL_TX_DRAIN.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = AWDL_TX_DRAIN.md; sourceTree = "<group>"; };
+		BF07D7BD08B1133B31157917 /* rtw8812a.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8812a.h; sourceTree = "<group>"; };
+		BF2B328D68D1A8917C204BF0 /* byteorder.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = byteorder.h; sourceTree = "<group>"; };
+		BF5D4A24BEECEFDBA970315D /* defs.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = defs.h; sourceTree = "<group>"; };
+		C133DA685EE7E488E62A607D /* AirportRTWAwdlInterface.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = AirportRTWAwdlInterface.cpp; path = "AirportRTW/WCL/AirportRTWAwdlInterface.cpp"; sourceTree = SOURCE_ROOT; };
+		C15F093871FF9A5155F795F5 /* RTWCore.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWCore.hpp; sourceTree = "<group>"; };
+		C1D816988F00232437262465 /* wifi_diagnostic_collector_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = wifi_diagnostic_collector_test.py; sourceTree = "<group>"; };
+		C27D482ADE6E0E729599893F /* rtw_sae.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw_sae.c; sourceTree = "<group>"; };
+		C297E688A18A9D89232A78FE /* config_adjust_psa_from_legacy.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = config_adjust_psa_from_legacy.h; sourceTree = "<group>"; };
+		C3301F7B12BBBAD82F38990E /* read_sae_status.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = read_sae_status.py; sourceTree = "<group>"; };
+		C340522EF286FF074D00667A /* rtw8852a_rfk.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = rtw8852a_rfk.c; path = "rtw/hal_rtw89/driver/rtw8852a_rfk.c"; sourceTree = SOURCE_ROOT; };
+		C341F614CE085AC20B34AA9B /* rtw89_ptk_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw89_ptk_test.cpp; sourceTree = "<group>"; };
+		C3B3567574CD6C3A42C653DA /* rtw8822c.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8822c.c; sourceTree = "<group>"; };
+		C3BB5CC37C4CD8E109533D37 /* pci.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = pci.h; sourceTree = "<group>"; };
+		C45C163E846DFFAF06A48937 /* mac.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = mac.h; sourceTree = "<group>"; };
+		C560FE43DBE4931A49A9D4E0 /* WPA3-SAE.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = "WPA3-SAE.md"; sourceTree = "<group>"; };
+		C5E683A240B05CB43724CC6B /* rtw_awdl_linux_data_tx_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw_awdl_linux_data_tx_test.cpp; sourceTree = "<group>"; };
+		C6732FA51587A17953DE7F2F /* rtw8852c_table.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8852c_table.c; sourceTree = "<group>"; };
+		C6D92AC7AC2D9DB13D06C723 /* xcode_project.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = xcode_project.py; sourceTree = "<group>"; };
+		C6EE757220E0D693A2E67334 /* ieee80211_ptk.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = ieee80211_ptk.hpp; sourceTree = "<group>"; };
+		C703C388C1371CC2C341E238 /* rtw_awdl_peer_pool_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_peer_pool_test.py; sourceTree = "<group>"; };
+		C73C32D5028338B81FFE777C /* Rtw88RxLayout.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = Rtw88RxLayout.hpp; sourceTree = "<group>"; };
+		C78880FFB81E6AFE2961743C /* rtw8852bt.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8852bt.h; sourceTree = "<group>"; };
+		C7BD602C61D50EB74DCF57EC /* crypto.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = crypto.h; sourceTree = "<group>"; };
+		C7DE5927928049F19103103D /* card.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = card.h; sourceTree = "<group>"; };
+		C83D78AE51C58884A7FCD4DF /* MTKWIRELESS_REFERENCE.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = MTKWIRELESS_REFERENCE.md; sourceTree = "<group>"; };
+		C8B996A2F63C58DEA8847AD8 /* IOSkywalkInterface.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IOSkywalkInterface.h; sourceTree = "<group>"; };
+		C8D4D07138ABBE853E6A65AE /* constant_time.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = constant_time.h; sourceTree = "<group>"; };
+		C8E06B61AEFDA5E3723AAFFE /* rtw8852b_rfk_table.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8852b_rfk_table.h; sourceTree = "<group>"; };
+		C9290720056C40FB34123E5D /* build_release_kexts.sh */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.sh; path = build_release_kexts.sh; sourceTree = "<group>"; };
+		C93F1FB252B103529A3DB9F1 /* RTWAwdlPeer.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlPeer.hpp; sourceTree = "<group>"; };
+		C955E6D863AFC99FC3E8C48A /* rtw8852b.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8852b.h; sourceTree = "<group>"; };
+		C9A9C37DF1DAA71C9504F6E3 /* rtw_awdl_peer_add_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_peer_add_test.py; sourceTree = "<group>"; };
+		C9B94293EB0BDDC927AF099B /* udp.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = udp.h; sourceTree = "<group>"; };
+		CAB10D9254C9A3DFC1BBC165 /* pci.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = pci.h; sourceTree = "<group>"; };
+		CACE3937CC2E3272BE253C30 /* AWDL_CAPTURE_FIXTURES.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = AWDL_CAPTURE_FIXTURES.md; sourceTree = "<group>"; };
+		CB35CA2AB1F0A5C29943362C /* rtw89_ba_cam_test.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw89_ba_cam_test.c; sourceTree = "<group>"; };
+		CBF678ACAE6C9B8EA2717480 /* Rtw89PciTransport.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = Rtw89PciTransport.cpp; path = "rtw/hal_rtw89/Rtw89PciTransport.cpp"; sourceTree = SOURCE_ROOT; };
+		CC5895F690E3C1739F549A8F /* fw_blobs.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = fw_blobs.h; sourceTree = "<group>"; };
+		CC9433AFDA018ED08042788D /* rtw8723d_fw.bin */ = {isa = PBXFileReference; lastKnownFileType = archive.macbinary; path = rtw8723d_fw.bin; sourceTree = "<group>"; };
+		CCF8E9CB48C2C2E5A9C171A9 /* rtw8922a_rfk.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8922a_rfk.c; sourceTree = "<group>"; };
+		CD8392E4AE13844830F1E3F6 /* mac80211.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = mac80211.h; sourceTree = "<group>"; };
+		CDA5040B022C3F5A4A9BDB4A /* dmi.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = dmi.h; sourceTree = "<group>"; };
+		CDF66F056AE99C1649B212DD /* tx.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = tx.c; sourceTree = "<group>"; };
+		CE9173BDFACEA1287F683CBC /* rtw_join_order_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_join_order_test.py; sourceTree = "<group>"; };
+		CEE377C24C9F6C5BC929F549 /* rtw8852c_rfk_table.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8852c_rfk_table.c; sourceTree = "<group>"; };
+		CEF6BDEC6249DD6E53799ECD /* workqueue.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = workqueue.h; sourceTree = "<group>"; };
+		CF2C09B0E3737C832C3A0D26 /* rtw8814a_fw.bin */ = {isa = PBXFileReference; lastKnownFileType = archive.macbinary; path = rtw8814a_fw.bin; sourceTree = "<group>"; };
+		CF4BFF3EEC26F3D2389FC90C /* build_rtw88_c_archive.sh */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.sh; path = build_rtw88_c_archive.sh; sourceTree = "<group>"; };
+		CFA23ACC24D06A482F8A9F25 /* rtw8851be.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8851be.c; sourceTree = "<group>"; };
+		D02028091AF88DB780E3E23E /* ecp.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ecp.h; sourceTree = "<group>"; };
+		D11BEEDC980EF8462DCAEDB1 /* RTWAwdlDataReplay.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlDataReplay.hpp; sourceTree = "<group>"; };
+		D1CB5F968762D31134B7AB9E /* sec.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = sec.c; sourceTree = "<group>"; };
+		D1D4797ED58C9057810A9C1E /* leds.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = leds.h; sourceTree = "<group>"; };
+		D2DC3756899974CEF7B5DB4A /* rtw_awdl_cam_cleanup_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_cam_cleanup_test.py; sourceTree = "<group>"; };
+		D2E5C623E76C5D920A1D73B5 /* Rtw89LinkPolicy.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = Rtw89LinkPolicy.hpp; sourceTree = "<group>"; };
+		D2F74E122660FF987199B89F /* COUNTRY_REPORTING.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = COUNTRY_REPORTING.md; sourceTree = "<group>"; };
+		D2FE527CDE7882D532992319 /* wpa_common.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = wpa_common.h; sourceTree = "<group>"; };
+		D30D0CDAF8285BB4659F07F3 /* mac.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = mac.c; sourceTree = "<group>"; };
+		D339C3F18E6160AA4A9FF82C /* rtw88_firmware.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw88_firmware.c; sourceTree = "<group>"; };
+		D36E083E1B720F4FFBB0B4A9 /* rtw_awdl_datapath_shim.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = rtw_awdl_datapath_shim.hpp; sourceTree = "<group>"; };
+		D38108BA20094BB3A2952B04 /* rtw_awdl_action_input_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_action_input_test.py; sourceTree = "<group>"; };
+		D4198BDFA6FFE1254A062299 /* pci_be.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = pci_be.c; path = "rtw/hal_rtw89/driver/pci_be.c"; sourceTree = SOURCE_ROOT; };
+		D451CA7214727E390652FBCF /* check_config.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = check_config.h; sourceTree = "<group>"; };
+		D45953510F323D3C417A5149 /* RTWAwdlFrame.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlFrame.hpp; sourceTree = "<group>"; };
+		D47B35384040BEC983821FE9 /* sdio.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sdio.h; sourceTree = "<group>"; };
+		D4CA69199AC74F183C9DE2CC /* rtw89_he_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw89_he_test.cpp; sourceTree = "<group>"; };
+		D51654E8B12FFD3BF2446AD1 /* constant_time_internal.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = constant_time_internal.h; sourceTree = "<group>"; };
+		D56FCAD11A89C2FE703F171F /* ser.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ser.h; sourceTree = "<group>"; };
+		D5CF21318474048106FD349C /* FaultReporter.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FaultReporter.h; sourceTree = "<group>"; };
+		D62BB140C7083BFAC320C3A4 /* IO80211InfraInterface.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IO80211InfraInterface.h; sourceTree = "<group>"; };
+		D65A996ED9AD53170927F334 /* rtw_he_writer_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_he_writer_test.py; sourceTree = "<group>"; };
+		D66566361081DA499E6A1C79 /* RTWAwdlLinuxInterface.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlLinuxInterface.hpp; sourceTree = "<group>"; };
+		D6DCB59E91E787E3C576DEBB /* rtw8814a_table.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8814a_table.c; sourceTree = "<group>"; };
+		D76BB0B5C939CAFD22A386E5 /* netdevice.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = netdevice.h; sourceTree = "<group>"; };
+		D7E7356AEACAA6B625023C35 /* bignum.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = bignum.h; sourceTree = "<group>"; };
+		D89866EDD32B711C7F603D77 /* sdio_ids.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sdio_ids.h; sourceTree = "<group>"; };
+		D8F6442D6FE20C1B052981B9 /* RTWAwdlTxGate.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlTxGate.hpp; sourceTree = "<group>"; };
+		D98D92B2064BFC987145CCB0 /* config_psa.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = config_psa.h; sourceTree = "<group>"; };
+		D9923B0D679576D7198FF64F /* rtw8852bt_fw.bin */ = {isa = PBXFileReference; lastKnownFileType = archive.macbinary; path = rtw8852bt_fw.bin; sourceTree = "<group>"; };
+		DAB74AC57E5CF5FE2A9CFD2A /* sae.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = sae.c; sourceTree = "<group>"; };
+		DB14B338D88E62D0279A788B /* collect-awdl.command */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.sh; path = "collect-awdl.command"; sourceTree = "<group>"; };
+		DBA0DD9C62D1C1EE775CEE97 /* usb.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = usb.h; sourceTree = "<group>"; };
+		DBC0CFBADAF3631C5C579D20 /* Rtw88PciTransport.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = Rtw88PciTransport.cpp; path = "rtw/hal_rtw88/Rtw88PciTransport.cpp"; sourceTree = SOURCE_ROOT; };
+		DBEE88B04D4C7287F3F09FC3 /* pci.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = pci.h; sourceTree = "<group>"; };
+		DCEE57DF3846BE2A7DA1C89A /* IOSkywalkNetworkInterface.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IOSkywalkNetworkInterface.h; sourceTree = "<group>"; };
+		DCF64BCD448F0C0719DD9131 /* AirportRTWV2.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = AirportRTWV2.cpp; path = "AirportRTW/WCL/AirportRTWV2.cpp"; sourceTree = SOURCE_ROOT; };
+		DD6CD149F6CD870C36BF0ED0 /* rtw8852b_common.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8852b_common.h; sourceTree = "<group>"; };
+		DDB7B94681A4233182473D21 /* rtw89_rx_layout_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw89_rx_layout_test.cpp; sourceTree = "<group>"; };
+		DDBEB17943D2D346B9DBC35E /* phy_be.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = phy_be.c; path = "rtw/hal_rtw89/driver/phy_be.c"; sourceTree = SOURCE_ROOT; };
+		DDC5C716901B3114D7F4968C /* RTWAwdlObserver.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlObserver.hpp; sourceTree = "<group>"; };
+		DE255DA39F742E7F3D292E45 /* build.yml */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.yaml; path = build.yml; sourceTree = "<group>"; };
+		DE874FA9651FB96F479B3FB0 /* namespace.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = namespace.h; sourceTree = "<group>"; };
+		DE8B2B3AFF701AC52FEC6D6A /* TEST-INSTRUCTIONS.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = "TEST-INSTRUCTIONS.txt"; sourceTree = "<group>"; };
+		DEB6D48565F15C8496570040 /* RealtekPciIds.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RealtekPciIds.hpp; sourceTree = "<group>"; };
+		DF0E24FC03518B1E6AC56F8D /* rtw_awdl_interface_scenarios.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = rtw_awdl_interface_scenarios.hpp; sourceTree = "<group>"; };
+		DF17D769D8D0991C04E2E588 /* wpabuf.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = wpabuf.h; sourceTree = "<group>"; };
+		DF745DAF6B4F1BF79C7F55A0 /* AirportRTWAwdlPeers.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = AirportRTWAwdlPeers.hpp; sourceTree = "<group>"; };
+		DF99A86A892FF4F7F62FF97C /* sdio.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sdio.h; sourceTree = "<group>"; };
+		E013C01FE735FDC4DB60821E /* rtw8852ae.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = rtw8852ae.c; path = "rtw/hal_rtw89/driver/rtw8852ae.c"; sourceTree = SOURCE_ROOT; };
+		E0175E3A41C0D02BA4A31E49 /* efuse.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = efuse.h; sourceTree = "<group>"; };
+		E07F073873BF95835E1BF6CB /* RTWAwdlReceiveRegistration.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlReceiveRegistration.hpp; sourceTree = "<group>"; };
+		E0CDEC6ACDA83343C7D56F26 /* seq_file.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = seq_file.h; sourceTree = "<group>"; };
+		E123FED2C1FA7852D19D10CA /* acpi.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = acpi.h; sourceTree = "<group>"; };
+		E1BC1D78224E7C3E6DA20496 /* average.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = average.h; sourceTree = "<group>"; };
+		E1D0861C21A638E6BE0334F6 /* rtw8822c_table.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8822c_table.c; sourceTree = "<group>"; };
+		E25CA3EFDE458CE739C91881 /* RTWAwdlStartupProbe.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlStartupProbe.hpp; sourceTree = "<group>"; };
+		E2A7796C88A01F76FBCBA635 /* led.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = led.h; sourceTree = "<group>"; };
+		E2CAFBEC38712A209A6452DB /* config_adjust_legacy_crypto.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = config_adjust_legacy_crypto.h; sourceTree = "<group>"; };
+		E3233916BA4C12DA833A521B /* rtw8852b_table.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8852b_table.h; sourceTree = "<group>"; };
+		E34B194EC0AB4E36F9444BEC /* average.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = average.h; sourceTree = "<group>"; };
+		E3D021D59D849AC755109C57 /* byteorder.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = byteorder.h; sourceTree = "<group>"; };
+		E492786407CA2D19603227AE /* RTWCore89.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = RTWCore89.cpp; path = "rtw/hal_rtw89/RTWCore89.cpp"; sourceTree = SOURCE_ROOT; };
+		E4BC4CA775287F2D0D6E8CC0 /* RTWAwdlLinuxDataTx.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlLinuxDataTx.hpp; sourceTree = "<group>"; };
+		E55DF6ED8B99C160FF04F58B /* rtw8922a_rfk.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8922a_rfk.h; sourceTree = "<group>"; };
+		E56FE719C8BDA8F46D32F96B /* ieee80211_he_policy.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = ieee80211_he_policy.hpp; sourceTree = "<group>"; };
+		E6C064C3F21A2C8522B93E3B /* rtw8723d_table.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8723d_table.h; sourceTree = "<group>"; };
+		E71FBF9C721BD0292B506A52 /* kernel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = kernel.h; sourceTree = "<group>"; };
+		E8AF02029F3825B179CB6347 /* rtw_awdl_data_bridge_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_data_bridge_test.py; sourceTree = "<group>"; };
+		E911D4881C05DB613D8632EE /* includes.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = includes.h; sourceTree = "<group>"; };
+		E95B41FBE1A9127B0BC4427C /* config_adjust_x509.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = config_adjust_x509.h; sourceTree = "<group>"; };
+		EA5BF47C4E3ADAE3A35D5B02 /* uuid.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = uuid.h; sourceTree = "<group>"; };
+		EAAF59AECF15DCD3A31795E4 /* IO80211WorkQueue.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IO80211WorkQueue.h; sourceTree = "<group>"; };
+		EABEF54D2200BE7532932452 /* RTWAwdlRadioStatus.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RTWAwdlRadioStatus.h; sourceTree = "<group>"; };
+		EAE7FFDD483085737B953E4E /* efuse_be.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = efuse_be.c; path = "rtw/hal_rtw89/driver/efuse_be.c"; sourceTree = SOURCE_ROOT; };
+		EB2B0D7840B5E3D49A832DDB /* rtw8822ce.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8822ce.c; sourceTree = "<group>"; };
+		EBB2F27286517DB92C2591C8 /* hci.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = hci.h; sourceTree = "<group>"; };
+		EBE95D5A48F9266421720E44 /* rtw_awdl_native_events_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw_awdl_native_events_test.cpp; sourceTree = "<group>"; };
+		ECE2A23E262870BB780C6A56 /* phy.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = phy.c; path = "rtw/hal_rtw89/driver/phy.c"; sourceTree = SOURCE_ROOT; };
+		ECEE2E347B40460F2CC7BE4C /* rtnetlink.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtnetlink.h; sourceTree = "<group>"; };
+		EDBA8ACB0E6E32B1159982D7 /* rtw8852b_table.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8852b_table.c; sourceTree = "<group>"; };
+		EE83957B4A89A57133C4BCCC /* seq_file.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = seq_file.h; sourceTree = "<group>"; };
+		EEC054B4EBC103D632B1F4B7 /* common.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = common.h; sourceTree = "<group>"; };
+		EEC81040C16AAF6E66A209D6 /* rtw_awdl_native_rx_metadata_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw_awdl_native_rx_metadata_test.cpp; sourceTree = "<group>"; };
+		EF3227EADCEDF54013AC7165 /* efuse.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = efuse.c; sourceTree = "<group>"; };
+		EFA0EA74507436580757ABB9 /* dmi.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = dmi.h; sourceTree = "<group>"; };
+		EFD84936C97470ADA601B52A /* RTWAwdlRadioCoordinator.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlRadioCoordinator.hpp; sourceTree = "<group>"; };
+		F0005F6A6E702E9266008CDE /* RealtekPhyMode.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RealtekPhyMode.hpp; sourceTree = "<group>"; };
+		F0329700AA67EB2BDFCE0E21 /* Rtw88LinuxBridge.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = Rtw88LinuxBridge.hpp; sourceTree = "<group>"; };
+		F0747F76FE37ED211F37BC86 /* phy.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = phy.h; sourceTree = "<group>"; };
+		F0D4F8C139075EF69E9E522B /* validate_rtw89_backend.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = validate_rtw89_backend.py; sourceTree = "<group>"; };
+		F1BAE27F6026D65A80023BE7 /* AirportRTW.kext */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AirportRTW.kext; sourceTree = BUILT_PRODUCTS_DIR; };
+		F1F3EE7051A57FAACB494781 /* const_time.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = const_time.h; sourceTree = "<group>"; };
+		F2036291DFBC46BBAE0ED601 /* rtw8852ce.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8852ce.c; sourceTree = "<group>"; };
+		F2219401DC38CC5161C8A12E /* fw.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = fw.h; sourceTree = "<group>"; };
+		F288142B2E0A47EBB5DFF72D /* main.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		F32279F56C9E0C575568B036 /* rtw89_channel_request_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw89_channel_request_test.py; sourceTree = "<group>"; };
+		F330C7DF3596A24D8D16C12E /* ieee802_11_defs.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ieee802_11_defs.h; sourceTree = "<group>"; };
+		F3CD612840F49689208D8F70 /* .gitignore */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = ".gitignore"; sourceTree = "<group>"; };
+		F407AAC09F0848DAA91DE51E /* core.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = core.h; sourceTree = "<group>"; };
+		F42EC665BDEB1052CAD8FF3B /* collect-coex.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = "collect-coex.py"; sourceTree = "<group>"; };
+		F4C56E155CEBAB803213EBA4 /* README.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		F4E3E5B8880BFF7875EB4E79 /* sae_exchange_test.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = sae_exchange_test.c; sourceTree = "<group>"; };
+		F4EECB33D3633F2837E58459 /* RTWCore.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = RTWCore.cpp; path = "rtw/RTWCore.cpp"; sourceTree = SOURCE_ROOT; };
+		F5083A478A8D604BE3CCD5D8 /* iopoll.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = iopoll.h; sourceTree = "<group>"; };
+		F57DE82B44E1F01DDE2EC00B /* rtw89_country_ie_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw89_country_ie_test.py; sourceTree = "<group>"; };
+		F5C36932C65BAF6F0A771704 /* slab.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = slab.h; sourceTree = "<group>"; };
+		F5E7FD794FFE7633E62CE78C /* ba_cam.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = ba_cam.c; sourceTree = "<group>"; };
+		F62969A4F65EB5E57A0936AB /* rculist.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rculist.h; sourceTree = "<group>"; };
+		F66FAB5007117F5A23F61E60 /* rtw8852a.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = rtw8852a.c; path = "rtw/hal_rtw89/driver/rtw8852a.c"; sourceTree = SOURCE_ROOT; };
+		F6A035E95B419FD836A602D7 /* sdio.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sdio.h; sourceTree = "<group>"; };
+		F78D133C4E2192B39A9EE68F /* IO80211SkywalkInterface.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IO80211SkywalkInterface.h; sourceTree = "<group>"; };
+		F79AC8827BBE318ABAD14323 /* rtw_awdl_tx_drain_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_tx_drain_test.py; sourceTree = "<group>"; };
+		F7ECD3DD5E1645B23E4548BB /* AWDL_NATIVE_WINDOW_EVENTS.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = AWDL_NATIVE_WINDOW_EVENTS.md; sourceTree = "<group>"; };
 		F800DD9A24FBEBF000789320 /* ItlDriverController.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = ItlDriverController.hpp; sourceTree = "<group>"; };
+		F831048D378FDDE04FB21AB5 /* rtw8822b.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8822b.h; sourceTree = "<group>"; };
 		F84AD87A2A497DB200DC8DED /* IO80211WorkQueue.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IO80211WorkQueue.h; sourceTree = "<group>"; };
 		F84AD87B2A497DB200DC8DED /* IOSkywalkNetworkPacket.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IOSkywalkNetworkPacket.h; sourceTree = "<group>"; };
 		F84AD87C2A497DB200DC8DED /* IO80211InfraProtocol.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IO80211InfraProtocol.h; sourceTree = "<group>"; };
@@ -1090,61 +1719,21 @@
 		F8F9EDE0240B7415009CB8E7 /* _task.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = _task.cpp; sourceTree = "<group>"; };
 		F8FA0EEB2501E7EE00B1822E /* zutil.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = zutil.h; sourceTree = "<group>"; };
 		F8FA0EED2501E8C100B1822E /* zutil.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = zutil.c; sourceTree = "<group>"; };
-		E492786407CA2D19603227AE /* RTWCore89.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = "rtw/hal_rtw89/RTWCore89.cpp"; sourceTree = SOURCE_ROOT; };
-		A3B0AEFC852BE8B8E4F2517B /* Rtw89LinuxBridge.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = "rtw/hal_rtw89/Rtw89LinuxBridge.cpp"; sourceTree = SOURCE_ROOT; };
-		CBF678ACAE6C9B8EA2717480 /* Rtw89PciTransport.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = "rtw/hal_rtw89/Rtw89PciTransport.cpp"; sourceTree = SOURCE_ROOT; };
-		B5095A0234873394B56C5F95 /* fw_blobs89.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/compat/fw_blobs89.c"; sourceTree = SOURCE_ROOT; };
-		A9EBDB5A7314276AB90575CA /* rtw88_compat.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/compat/rtw88_compat.c"; sourceTree = SOURCE_ROOT; };
-		815728D790EC4864FA947353 /* rtw88_firmware.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/compat/rtw88_firmware.c"; sourceTree = SOURCE_ROOT; };
-		563879B1B577C35A2C772BB3 /* rtw89_compat.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/compat/rtw89_compat.c"; sourceTree = SOURCE_ROOT; };
-		781164A829BDA1B77BB83568 /* Senmiko.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/Senmiko.c"; sourceTree = SOURCE_ROOT; };
-		2245FF983EC014C3B8661B15 /* acpi.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/acpi.c"; sourceTree = SOURCE_ROOT; };
-		A8A35FC77D5C5DB0BAD738BD /* cam.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/cam.c"; sourceTree = SOURCE_ROOT; };
-		50FACEA667104E9FB9E769A6 /* chan.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/chan.c"; sourceTree = SOURCE_ROOT; };
-		A1895B4F35F787A10CBDFA99 /* coex.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/coex.c"; sourceTree = SOURCE_ROOT; };
-		208E9BEBD93A3F3574DA3D26 /* core.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/core.c"; sourceTree = SOURCE_ROOT; };
-		017DF6367F54B646B95FA7E8 /* debug.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/debug.c"; sourceTree = SOURCE_ROOT; };
-		8F23390E434DB3609B5D33FF /* efuse.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/efuse.c"; sourceTree = SOURCE_ROOT; };
-		EAE7FFDD483085737B953E4E /* efuse_be.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/efuse_be.c"; sourceTree = SOURCE_ROOT; };
-		978ABD7043CBE62BFFB89D7F /* fw.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/fw.c"; sourceTree = SOURCE_ROOT; };
-		7BCAA9874267DA50962E325C /* mac.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/mac.c"; sourceTree = SOURCE_ROOT; };
-		62AAEC8CD0165A65F459FDD7 /* mac80211.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/mac80211.c"; sourceTree = SOURCE_ROOT; };
-		4BE9F1BA7C0A562122EB1D4C /* mac_be.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/mac_be.c"; sourceTree = SOURCE_ROOT; };
-		144845A81237F03405FAFEC1 /* pci.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/pci.c"; sourceTree = SOURCE_ROOT; };
-		D4198BDFA6FFE1254A062299 /* pci_be.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/pci_be.c"; sourceTree = SOURCE_ROOT; };
-		ECE2A23E262870BB780C6A56 /* phy.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/phy.c"; sourceTree = SOURCE_ROOT; };
-		DDBEB17943D2D346B9DBC35E /* phy_be.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/phy_be.c"; sourceTree = SOURCE_ROOT; };
-		BC6613E35B61F73851EEBBC7 /* ps.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/ps.c"; sourceTree = SOURCE_ROOT; };
-		4441B995C85E1C970FA5BCA1 /* regd.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/regd.c"; sourceTree = SOURCE_ROOT; };
-		F66FAB5007117F5A23F61E60 /* rtw8852a.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/rtw8852a.c"; sourceTree = SOURCE_ROOT; };
-		C340522EF286FF074D00667A /* rtw8852a_rfk.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/rtw8852a_rfk.c"; sourceTree = SOURCE_ROOT; };
-		669C63B84F2477ABD56409A5 /* rtw8852a_rfk_table.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/rtw8852a_rfk_table.c"; sourceTree = SOURCE_ROOT; };
-		1BEE76A7D5BFB5DBA334E778 /* rtw8852a_table.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/rtw8852a_table.c"; sourceTree = SOURCE_ROOT; };
-		E013C01FE735FDC4DB60821E /* rtw8852ae.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/rtw8852ae.c"; sourceTree = SOURCE_ROOT; };
-		27ABA1A87C90D0D29B3D058F /* sar.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/sar.c"; sourceTree = SOURCE_ROOT; };
-		36945556B12C57A61E294743 /* ser.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/ser.c"; sourceTree = SOURCE_ROOT; };
-		9D6293E74769FFA90E8FB1CC /* util.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/util.c"; sourceTree = SOURCE_ROOT; };
-		415126AC9B02715679EA30CC /* wow.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw/hal_rtw89/driver/wow.c"; sourceTree = SOURCE_ROOT; };
-		DCF64BCD448F0C0719DD9131 /* WCL/AirportRTWV2.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = "AirportRTW/WCL/AirportRTWV2.cpp"; sourceTree = SOURCE_ROOT; };
-		1609A38552302A3D45D6666F /* WCL/AirportRTWSkywalkInterface.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = "AirportRTW/WCL/AirportRTWSkywalkInterface.cpp"; sourceTree = SOURCE_ROOT; };
-		8FAB4E5DB5F79F637B6A1D80 /* WCL/WCL.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = "AirportRTW/WCL/WCL.cpp"; sourceTree = SOURCE_ROOT; };
-		47ADF3F8BBEBE53EE3B01A23 /* WCL/AirportRTWNativeController.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = "AirportRTW/WCL/AirportRTWNativeController.hpp"; sourceTree = SOURCE_ROOT; };
-		511E0B690B4B222E8418B477 /* WCL/AirportRTWNativeInterface.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = "AirportRTW/WCL/AirportRTWNativeInterface.hpp"; sourceTree = SOURCE_ROOT; };
-		73BA20AE42ABF8F3111FEB4E /* WCL/WCL.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = "AirportRTW/WCL/WCL.hpp"; sourceTree = SOURCE_ROOT; };
-		01935F6CFD2C50362EA5817C /* WCL/Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "AirportRTW/WCL/Info.plist"; sourceTree = SOURCE_ROOT; };
-		81632BF798E8CCEBEEBAE982 /* WCL/Sequoia-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "AirportRTW/WCL/Sequoia-Info.plist"; sourceTree = SOURCE_ROOT; };
-		65E48D12232BFA112866A0C8 /* AirportRTW-Sequoia.kext */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AirportRTW.kext; sourceTree = BUILT_PRODUCTS_DIR; };
-		F1BAE27F6026D65A80023BE7 /* AirportRTW-Tahoe.kext */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AirportRTW.kext; sourceTree = BUILT_PRODUCTS_DIR; };
-		07B5BB249744E37FC2B8C48B = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = "rtw/hal_rtw88/RTWCore88.cpp"; sourceTree = SOURCE_ROOT; };
-		532A4840CEEDDC0BA97CE34A = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = "rtw/hal_rtw88/Rtw88LinuxBridge.cpp"; sourceTree = SOURCE_ROOT; };
-		DBC0CFBADAF3631C5C579D20 = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = "rtw/hal_rtw88/Rtw88PciTransport.cpp"; sourceTree = SOURCE_ROOT; };
-		03FA85F0AE0017B405B4FBBE = {isa = PBXFileReference; lastKnownFileType = text; path = "rtw/hal_rtw88/firmware/LICENCE.rtlwifi_firmware.txt"; sourceTree = SOURCE_ROOT; };
-		F4EECB33D3633F2837E58459 = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = "rtw/RTWCore.cpp"; sourceTree = SOURCE_ROOT; };
-		4EC218A429C0D44F88933AAA = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "rtw80211/openbsd/net80211/ieee80211_sae.c"; sourceTree = SOURCE_ROOT; };
-		B62DC19B24447AD44E3C60BF = {isa = PBXFileReference; lastKnownFileType = text; path = "rtw80211/sae/NOTICE.txt"; sourceTree = SOURCE_ROOT; };
-		1B3318FB182330B71FDE681F /* AirportRTWAwdlDatapath.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = AirportRTW/WCL/AirportRTWAwdlDatapath.cpp; sourceTree = SOURCE_ROOT; };
-		A8C8175392980D8E90CA5604 /* AirportRTWAwdlActionInput.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = AirportRTW/WCL/AirportRTWAwdlActionInput.cpp; sourceTree = SOURCE_ROOT; };
-		C133DA685EE7E488E62A607D /* AirportRTWAwdlInterface.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = AirportRTW/WCL/AirportRTWAwdlInterface.cpp; sourceTree = SOURCE_ROOT; };
+		F91138F0F58EC07F0E1F2EEB /* collect_wifi_diagnostics.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = collect_wifi_diagnostics.py; sourceTree = "<group>"; };
+		F9FEF5AD90A30D984D11FB8F /* rtw_awdl_controller_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_awdl_controller_test.py; sourceTree = "<group>"; };
+		FA0B5CAB60E206738ABF60CE /* RTWCore89.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWCore89.hpp; sourceTree = "<group>"; };
+		FA1AFC64EBF5CF72EDF8E27D /* mac80211.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = mac80211.c; sourceTree = "<group>"; };
+		FA1D863A3288F40FCE197C80 /* rtw8852c.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8852c.h; sourceTree = "<group>"; };
+		FABB33CDF29B6F55926074B9 /* rtw8852a_rfk_table.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8852a_rfk_table.h; sourceTree = "<group>"; };
+		FC8D3A5ECFB0DE1ABC3A6794 /* bf.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = bf.h; sourceTree = "<group>"; };
+		FD2E137887615391E1E79F11 /* bignum_mod_raw.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = bignum_mod_raw.h; sourceTree = "<group>"; };
+		FD5506924F02CDCECB17E73D /* tx.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = tx.h; sourceTree = "<group>"; };
+		FDC336E6FC50D7F91C77E002 /* rtw8851b.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8851b.c; sourceTree = "<group>"; };
+		FE05BED15930D2730057FD03 /* rtnetlink.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtnetlink.h; sourceTree = "<group>"; };
+		FE8FBC02B9DD430C2237DC1F /* rtw_awdl_receive_registration_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw_awdl_receive_registration_test.cpp; sourceTree = "<group>"; };
+		FF63A977B23A252677DC61FE /* interrupt.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = interrupt.h; sourceTree = "<group>"; };
+		FF95B1C99266D5463EEEFE47 /* unaligned.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = unaligned.h; sourceTree = "<group>"; };
+		FF9BC66695897836C9CB38B9 /* device.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = device.h; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -1223,26 +1812,41 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		016135B4902EE0169CF6E6FC /* net */ = {
+			isa = PBXGroup;
+			children = (
+				8D0B0EE695C29B6B55DC8AC3 /* mac80211.h */,
+			);
+			path = net;
+			sourceTree = "<group>";
+		};
+		01E781B29A6988886BA04D96 /* mmc */ = {
+			isa = PBXGroup;
+			children = (
+				C7DE5927928049F19103103D /* card.h */,
+				BDB0791A4932F4E33C265ABF /* host.h */,
+				AF001C0D99BEAAAB2687D005 /* sdio_func.h */,
+				D89866EDD32B711C7F603D77 /* sdio_ids.h */,
+			);
+			path = mmc;
+			sourceTree = "<group>";
+		};
 		024A07A223FCBC3C009FBA6C = {
 			isa = PBXGroup;
 			children = (
-				C133DA685EE7E488E62A607D /* AirportRTWAwdlInterface.cpp */,
-				A8C8175392980D8E90CA5604 /* AirportRTWAwdlActionInput.cpp */,
-				1B3318FB182330B71FDE681F /* AirportRTWAwdlDatapath.cpp */,
-				4EC218A429C0D44F88933AAA,
-				B62DC19B24447AD44E3C60BF,
-				F4EECB33D3633F2837E58459,
-				07B5BB249744E37FC2B8C48B,
-				532A4840CEEDDC0BA97CE34A,
-				DBC0CFBADAF3631C5C579D20,
-				03FA85F0AE0017B405B4FBBE,
-				E2C02CA36143CD7E41E9AFA5 /* Modern Wi-Fi frontend */,
-				5088ECB8252883BF0068A63D /* README.md */,
-				5088ECB9252883C60068A63D /* LICENSE */,
-				F8B8F1622493C28B0059FAA8 /* include */,
-				024A07AE23FCBC3C009FBA6C /* RTWCore */,
-				F8D6CD4F2442E0D100D2A454 /* itl80211 */,
+				DFF690601713E6CFA4B9DD26 /* .github */,
 				F89B6BBA25021C9C000F77FF /* AirportRTW */,
+				F5A9E06131BF6B67BC38D796 /* docs */,
+				F8B8F1622493C28B0059FAA8 /* include */,
+				024A07AE23FCBC3C009FBA6C /* rtw */,
+				F8D6CD4F2442E0D100D2A454 /* rtw80211 */,
+				A6884CAB4EF54F9EB11A9BC9 /* scripts */,
+				368C55CC252DD521CBF47B90 /* tests */,
+				FF7B7F0E997CF928F07D53E8 /* tools */,
+				7F09E19B0191F0C3207B4A31 /* .gitattributes */,
+				F3CD612840F49689208D8F70 /* .gitignore */,
+				5088ECB9252883C60068A63D /* LICENSE */,
+				5088ECB8252883BF0068A63D /* README.md */,
 				024A07AD23FCBC3C009FBA6C /* Products */,
 				5088ECBB252884870068A63D /* Frameworks */,
 			);
@@ -1260,19 +1864,24 @@
 				F8AE6558285471560085B4CF /* AirportRTW.kext */,
 				F8B2110A2A2EC2680043ECBD /* AirportRTW.kext */,
 				F8D94CF52B9ABFE20081A3C4 /* AirportRTW.kext */,
-				F1BAE27F6026D65A80023BE7 /* AirportRTW-Tahoe.kext */,
-				65E48D12232BFA112866A0C8 /* AirportRTW-Sequoia.kext */,
+				F1BAE27F6026D65A80023BE7 /* AirportRTW.kext */,
+				65E48D12232BFA112866A0C8 /* AirportRTW.kext */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		024A07AE23FCBC3C009FBA6C /* RTWCore */ = {
+		024A07AE23FCBC3C009FBA6C /* rtw */ = {
 			isa = PBXGroup;
 			children = (
-				024A07AF23FCBC3C009FBA6C /* RTWEthernetController.hpp */,
-				024A07B123FCBC3C009FBA6C /* RTWEthernetController.cpp */,
+				6E47D0FFBA81D993F902E032 /* hal_rtw88 */,
+				09CF09CAD37847F3B910E594 /* hal_rtw89 */,
 				024A07B323FCBC3C009FBA6C /* Info.plist */,
 				F8D76361244F21BB00DEA040 /* pm.cpp */,
+				B5B112FC1F19090FCB4163ED /* PrivateSPI.pch */,
+				F4EECB33D3633F2837E58459 /* RTWCore.cpp */,
+				C15F093871FF9A5155F795F5 /* RTWCore.hpp */,
+				024A07B123FCBC3C009FBA6C /* RTWEthernetController.cpp */,
+				024A07AF23FCBC3C009FBA6C /* RTWEthernetController.hpp */,
 				F8E49A12249B923500BE6868 /* RTWNetworkUserClient.cpp */,
 				F8E49A13249B923500BE6868 /* RTWNetworkUserClient.hpp */,
 			);
@@ -1282,9 +1891,9 @@
 		024A07C723FCBC6C009FBA6C /* openbsd */ = {
 			isa = PBXGroup;
 			children = (
-				F8C2EC8624080556007A9422 /* sys */,
-				F8C2EC2E24080319007A9422 /* net80211 */,
 				024A07C823FCBC6C009FBA6C /* crypto */,
+				F8C2EC2E24080319007A9422 /* net80211 */,
+				F8C2EC8624080556007A9422 /* sys */,
 			);
 			path = openbsd;
 			sourceTree = "<group>";
@@ -1292,53 +1901,406 @@
 		024A07C823FCBC6C009FBA6C /* crypto */ = {
 			isa = PBXGroup;
 			children = (
-				F88D2B3B2414E64000BBE700 /* sha1-pbkdf2.c */,
 				024A07C923FCBC6C009FBA6C /* aes.c */,
-				024A07CA23FCBC6C009FBA6C /* hmac.c */,
-				024A07CB23FCBC6C009FBA6C /* sha2.c */,
-				024A07CC23FCBC6C009FBA6C /* rijndael.c */,
-				024A07CD23FCBC6C009FBA6C /* ecb3_enc.c */,
-				024A07CE23FCBC6C009FBA6C /* set_key.c */,
-				024A07CF23FCBC6C009FBA6C /* cast.c */,
-				024A07D023FCBC6C009FBA6C /* des_locl.h */,
-				024A07D123FCBC6C009FBA6C /* michael.c */,
-				024A07D223FCBC6C009FBA6C /* key_wrap.h */,
-				024A07D323FCBC6C009FBA6C /* poly1305.h */,
-				024A07D423FCBC6C009FBA6C /* md5.h */,
-				024A07D523FCBC6C009FBA6C /* blf.h */,
-				024A07D623FCBC6C009FBA6C /* arc4.h */,
-				024A07D723FCBC6C009FBA6C /* chachapoly.h */,
-				024A07D823FCBC6C009FBA6C /* sha1.c */,
-				024A07D923FCBC6C009FBA6C /* sk.h */,
-				024A07DA23FCBC6C009FBA6C /* castsb.h */,
-				024A07DB23FCBC6C009FBA6C /* rmd160.h */,
-				024A07DC23FCBC6C009FBA6C /* idgen.h */,
-				024A07DD23FCBC6C009FBA6C /* cmac.c */,
-				024A07DE23FCBC6C009FBA6C /* gmac.h */,
-				024A07DF23FCBC6C009FBA6C /* sha2.h */,
-				024A07E023FCBC6C009FBA6C /* hmac.h */,
 				024A07E123FCBC6C009FBA6C /* aes.h */,
-				024A07E223FCBC6C009FBA6C /* cast.h */,
-				024A07E323FCBC6C009FBA6C /* michael.h */,
-				024A07E423FCBC6C009FBA6C /* ecb_enc.c */,
-				024A07E523FCBC6C009FBA6C /* cryptodev.h */,
-				024A07E623FCBC6C009FBA6C /* rijndael.h */,
-				024A07E723FCBC6C009FBA6C /* chacha_private.h */,
-				024A07E823FCBC6C009FBA6C /* sha1.h */,
-				024A07E923FCBC6C009FBA6C /* chachapoly.c */,
-				024A07EA23FCBC6C009FBA6C /* md5.c */,
 				024A07EB23FCBC6C009FBA6C /* arc4.c */,
+				024A07D623FCBC6C009FBA6C /* arc4.h */,
 				024A07EC23FCBC6C009FBA6C /* blf.c */,
-				024A07ED23FCBC6C009FBA6C /* poly1305.c */,
-				024A07EE23FCBC6C009FBA6C /* spr.h */,
-				024A07EF23FCBC6C009FBA6C /* podd.h */,
-				024A07F023FCBC6C009FBA6C /* key_wrap.c */,
+				024A07D523FCBC6C009FBA6C /* blf.h */,
+				024A07CF23FCBC6C009FBA6C /* cast.c */,
+				024A07E223FCBC6C009FBA6C /* cast.h */,
+				024A07DA23FCBC6C009FBA6C /* castsb.h */,
+				024A07E723FCBC6C009FBA6C /* chacha_private.h */,
+				024A07E923FCBC6C009FBA6C /* chachapoly.c */,
+				024A07D723FCBC6C009FBA6C /* chachapoly.h */,
+				024A07DD23FCBC6C009FBA6C /* cmac.c */,
 				024A07F123FCBC6C009FBA6C /* cmac.h */,
+				024A07E523FCBC6C009FBA6C /* cryptodev.h */,
+				024A07D023FCBC6C009FBA6C /* des_locl.h */,
+				024A07CD23FCBC6C009FBA6C /* ecb3_enc.c */,
+				024A07E423FCBC6C009FBA6C /* ecb_enc.c */,
 				024A07F223FCBC6C009FBA6C /* gmac.c */,
-				024A07F323FCBC6C009FBA6C /* rmd160.c */,
+				024A07DE23FCBC6C009FBA6C /* gmac.h */,
+				024A07CA23FCBC6C009FBA6C /* hmac.c */,
+				024A07E023FCBC6C009FBA6C /* hmac.h */,
 				024A07F423FCBC6C009FBA6C /* idgen.c */,
+				024A07DC23FCBC6C009FBA6C /* idgen.h */,
+				024A07F023FCBC6C009FBA6C /* key_wrap.c */,
+				024A07D223FCBC6C009FBA6C /* key_wrap.h */,
+				024A07EA23FCBC6C009FBA6C /* md5.c */,
+				024A07D423FCBC6C009FBA6C /* md5.h */,
+				024A07D123FCBC6C009FBA6C /* michael.c */,
+				024A07E323FCBC6C009FBA6C /* michael.h */,
+				024A07EF23FCBC6C009FBA6C /* podd.h */,
+				024A07ED23FCBC6C009FBA6C /* poly1305.c */,
+				024A07D323FCBC6C009FBA6C /* poly1305.h */,
+				024A07CC23FCBC6C009FBA6C /* rijndael.c */,
+				024A07E623FCBC6C009FBA6C /* rijndael.h */,
+				024A07F323FCBC6C009FBA6C /* rmd160.c */,
+				024A07DB23FCBC6C009FBA6C /* rmd160.h */,
+				024A07CE23FCBC6C009FBA6C /* set_key.c */,
+				F88D2B3B2414E64000BBE700 /* sha1-pbkdf2.c */,
+				024A07D823FCBC6C009FBA6C /* sha1.c */,
+				024A07E823FCBC6C009FBA6C /* sha1.h */,
+				024A07CB23FCBC6C009FBA6C /* sha2.c */,
+				024A07DF23FCBC6C009FBA6C /* sha2.h */,
+				024A07D923FCBC6C009FBA6C /* sk.h */,
+				024A07EE23FCBC6C009FBA6C /* spr.h */,
 			);
 			path = crypto;
+			sourceTree = "<group>";
+		};
+		046F42F35405BBDCBCADFC84 /* sae */ = {
+			isa = PBXGroup;
+			children = (
+				E0D449F54A2C36B01FA3A1B2 /* compat */,
+				100FA41412CC16D5A7C3C185 /* third_party */,
+				DE874FA9651FB96F479B3FB0 /* namespace.h */,
+				B62DC19B24447AD44E3C60BF /* NOTICE.txt */,
+				C27D482ADE6E0E729599893F /* rtw_sae.c */,
+				96869FE4AE7CED8F3950C863 /* rtw_sae.h */,
+				2E4F356B99467465EDB3099C /* rtw_sae_crypto.c */,
+				AC07D67EFB63A11A33C6578E /* rtw_sae_crypto.h */,
+				5F9CD6778AF1FECDEA06B20F /* rtw_sae_hostap.c */,
+				089A011B5EC8E9E04245A4BE /* rtw_sae_mbedtls_config.h */,
+				3CE589FEB1C6933694F39C6C /* rtw_sae_wpabuf.c */,
+				68AE0376E01746E650836FAA /* UPSTREAM.json */,
+			);
+			path = sae;
+			sourceTree = "<group>";
+		};
+		09CF09CAD37847F3B910E594 /* hal_rtw89 */ = {
+			isa = PBXGroup;
+			children = (
+				509749D2A0E181E16487B2A4 /* compat */,
+				2E678F1013A9DB7E2DE5AE50 /* driver */,
+				C6F0B8442A32AF16272BC265 /* firmware */,
+				382B4AAD582FE3E1F3A9F5AF /* if_rtw89var.h */,
+				6D708A4407A4D9DA4F8E3DC0 /* README.md */,
+				D2E5C623E76C5D920A1D73B5 /* Rtw89LinkPolicy.hpp */,
+				A3B0AEFC852BE8B8E4F2517B /* Rtw89LinuxBridge.cpp */,
+				00B7773D5743747FBCC232CE /* Rtw89LinuxBridge.hpp */,
+				CBF678ACAE6C9B8EA2717480 /* Rtw89PciTransport.cpp */,
+				73AD601D25E3F1CE6A936819 /* Rtw89PciTransport.hpp */,
+				65948BC61D87ADDA3A115757 /* Rtw89RxLayout.hpp */,
+				E492786407CA2D19603227AE /* RTWCore89.cpp */,
+				FA0B5CAB60E206738ABF60CE /* RTWCore89.hpp */,
+			);
+			path = hal_rtw89;
+			sourceTree = "<group>";
+		};
+		0F4DCFE09E3534775B2FED56 /* crypto */ = {
+			isa = PBXGroup;
+			children = (
+				C7BD602C61D50EB74DCF57EC /* crypto.h */,
+			);
+			path = crypto;
+			sourceTree = "<group>";
+		};
+		100FA41412CC16D5A7C3C185 /* third_party */ = {
+			isa = PBXGroup;
+			children = (
+				E6D6FC5BF13504CC5E08E87E /* hostap */,
+				C18986B05FE70EBB90CCF7F1 /* mbedtls */,
+			);
+			path = third_party;
+			sourceTree = "<group>";
+		};
+		11C7D91FF98A4B1311463A72 /* AWDL */ = {
+			isa = PBXGroup;
+			children = (
+				9D343453EFD4E0099CA68E0B /* RTWAwdlClock.hpp */,
+				1ACF323B6849C8BDB820811C /* RTWAwdlData.hpp */,
+				7E0BE992D9CB2A398C5BEBD9 /* RTWAwdlDataReceive.hpp */,
+				D11BEEDC980EF8462DCAEDB1 /* RTWAwdlDataReplay.hpp */,
+				2B44BF37CC1F9A858F0DF32C /* RTWAwdlElection.hpp */,
+				D45953510F323D3C417A5149 /* RTWAwdlFrame.hpp */,
+				68BA9F119C91DCC258B84467 /* RTWAwdlLinuxActionTx.hpp */,
+				E4BC4CA775287F2D0D6E8CC0 /* RTWAwdlLinuxDataTx.hpp */,
+				D66566361081DA499E6A1C79 /* RTWAwdlLinuxInterface.hpp */,
+				127C59E8035D789EFD9FD82C /* RTWAwdlNativeAction.hpp */,
+				A2CD7099D486FCB2914D2F7C /* RTWAwdlNativeEvents.hpp */,
+				BC257AA0CB959DB03AD6BB4B /* RTWAwdlNativeRxMetadata.hpp */,
+				DDC5C716901B3114D7F4968C /* RTWAwdlObserver.hpp */,
+				10C6C1364DE169F68B324624 /* RTWAwdlPacketFlow.hpp */,
+				EFD84936C97470ADA601B52A /* RTWAwdlRadioCoordinator.hpp */,
+				E07F073873BF95835E1BF6CB /* RTWAwdlReceiveRegistration.hpp */,
+				90517006566AAB436E13D8AB /* RTWAwdlRxPolicy.hpp */,
+				E25CA3EFDE458CE739C91881 /* RTWAwdlStartupProbe.hpp */,
+				6329B8C608238BEC1DF03AC7 /* RTWAwdlSync.hpp */,
+				D8F6442D6FE20C1B052981B9 /* RTWAwdlTxGate.hpp */,
+				B42CEBA9E959403E0439B566 /* RTWAwdlTxTemplate.hpp */,
+				8332540BEB0EF0EA9BE58701 /* RTWAwdlWindowScheduler.hpp */,
+				1A3214E93BE65EE9E3B1E062 /* RTWMac80211Registry.h */,
+			);
+			path = AWDL;
+			sourceTree = "<group>";
+		};
+		25FCAEEC2C2877B6D5728875 /* library */ = {
+			isa = PBXGroup;
+			children = (
+				6EF07002D6B35D15FD12190A /* alignment.h */,
+				16176CBA374EB2665FAFA6EE /* bignum.c */,
+				19CD1A10BFBC6E63B8306793 /* bignum_core.c */,
+				69D9BAD6D6C8C1D08A6FD64F /* bignum_core.h */,
+				2A1D05E88797BDB3AFF9C142 /* bignum_core_invasive.h */,
+				89FEC72F6B47121D01547BE3 /* bignum_internal.h */,
+				4A2DE34C84685F7AF72EDE59 /* bignum_mod.c */,
+				42E3B9BDF4C63AE30CC1ED8F /* bignum_mod.h */,
+				5B3282A23F33F1A3974ED009 /* bignum_mod_raw.c */,
+				FD2E137887615391E1E79F11 /* bignum_mod_raw.h */,
+				30BE0E5F5F137A31C0952AA0 /* bignum_mod_raw_invasive.h */,
+				49E80942D64900D1CB879859 /* bn_mul.h */,
+				40B87B414BB004D2C9282D0A /* common.h */,
+				0EDF235DDFE19A0DAC6CE7D5 /* constant_time.c */,
+				09BDF59971719BEB0369E512 /* constant_time_impl.h */,
+				D51654E8B12FFD3BF2446AD1 /* constant_time_internal.h */,
+				58746050CE2FA9A07F8D619B /* ecp.c */,
+				6D91DB5C815795DA8B5E9770 /* ecp_curves.c */,
+				3DB821C9C38AE5197B546D71 /* ecp_internal_alt.h */,
+				41EE4976B13EBE683E584CCD /* ecp_invasive.h */,
+				95A6F42177A5937EB7DC894A /* platform_util.c */,
+			);
+			path = library;
+			sourceTree = "<group>";
+		};
+		29A06F8770F1921E2723D636 /* identity_check */ = {
+			isa = PBXGroup;
+			children = (
+				19295F9CAD8777C556A2E821 /* build.sh */,
+				F288142B2E0A47EBB5DFF72D /* main.swift */,
+			);
+			path = identity_check;
+			sourceTree = "<group>";
+		};
+		2C0EEAD7C9DEBC3D417831D1 /* awdl_native */ = {
+			isa = PBXGroup;
+			children = (
+				93B93EB0758BF8B5FE0ACA08 /* collect-awdl.command */,
+				8A366B6609AC5C00860FD5C2 /* collect-native-awdl.py */,
+				DE8B2B3AFF701AC52FEC6D6A /* TEST-INSTRUCTIONS.txt */,
+			);
+			path = awdl_native;
+			sourceTree = "<group>";
+		};
+		2E678F1013A9DB7E2DE5AE50 /* driver */ = {
+			isa = PBXGroup;
+			children = (
+				2245FF983EC014C3B8661B15 /* acpi.c */,
+				43F7EC63F62BC1F052FF8FEF /* acpi.h */,
+				F5E7FD794FFE7633E62CE78C /* ba_cam.c */,
+				A8A35FC77D5C5DB0BAD738BD /* cam.c */,
+				8B35732E63C63338A0FC0E6B /* cam.h */,
+				50FACEA667104E9FB9E769A6 /* chan.c */,
+				557ABFE2AEC2EFF9F54D65A4 /* chan.h */,
+				A1895B4F35F787A10CBDFA99 /* coex.c */,
+				3C3BE1A657458D9F5D30DDFE /* coex.h */,
+				208E9BEBD93A3F3574DA3D26 /* core.c */,
+				F407AAC09F0848DAA91DE51E /* core.h */,
+				017DF6367F54B646B95FA7E8 /* debug.c */,
+				25978EB5B504231C0DC0F679 /* debug.h */,
+				8F23390E434DB3609B5D33FF /* efuse.c */,
+				E0175E3A41C0D02BA4A31E49 /* efuse.h */,
+				EAE7FFDD483085737B953E4E /* efuse_be.c */,
+				978ABD7043CBE62BFFB89D7F /* fw.c */,
+				BAF244F2F93541B0E87B5B12 /* fw.h */,
+				7BCAA9874267DA50962E325C /* mac.c */,
+				3C04F11C6BBAD480B1E797D9 /* mac.h */,
+				62AAEC8CD0165A65F459FDD7 /* mac80211.c */,
+				4BE9F1BA7C0A562122EB1D4C /* mac_be.c */,
+				35E8A5CED126A45133ACF16E /* macos_probe.h */,
+				144845A81237F03405FAFEC1 /* pci.c */,
+				C3BB5CC37C4CD8E109533D37 /* pci.h */,
+				D4198BDFA6FFE1254A062299 /* pci_be.c */,
+				ECE2A23E262870BB780C6A56 /* phy.c */,
+				F0747F76FE37ED211F37BC86 /* phy.h */,
+				DDBEB17943D2D346B9DBC35E /* phy_be.c */,
+				BC6613E35B61F73851EEBBC7 /* ps.c */,
+				28679315A86C393F1071229B /* ps.h */,
+				9D1309A905DEAE9A93B2C6CD /* reg.h */,
+				4441B995C85E1C970FA5BCA1 /* regd.c */,
+				FDC336E6FC50D7F91C77E002 /* rtw8851b.c */,
+				1F051357153B6979DD1FDD9B /* rtw8851b.h */,
+				40C39C2F06CA708E2DB0C752 /* rtw8851b_rfk.c */,
+				598C04A4D5B66C2BDB8276D7 /* rtw8851b_rfk.h */,
+				6DFABA43416EAC9156F150D5 /* rtw8851b_rfk_table.c */,
+				B5156831F6AF5F618CF71B10 /* rtw8851b_rfk_table.h */,
+				31AB2FDADFEE90EE655B4ACC /* rtw8851b_table.c */,
+				3AD4CB9332E48BB48BAC0780 /* rtw8851b_table.h */,
+				CFA23ACC24D06A482F8A9F25 /* rtw8851be.c */,
+				F66FAB5007117F5A23F61E60 /* rtw8852a.c */,
+				9AFABC44A4D26C120E24254C /* rtw8852a.h */,
+				C340522EF286FF074D00667A /* rtw8852a_rfk.c */,
+				234C4EEB37379995C2F7CA27 /* rtw8852a_rfk.h */,
+				669C63B84F2477ABD56409A5 /* rtw8852a_rfk_table.c */,
+				FABB33CDF29B6F55926074B9 /* rtw8852a_rfk_table.h */,
+				1BEE76A7D5BFB5DBA334E778 /* rtw8852a_table.c */,
+				0A51651ECEEFEF9B94F71F3D /* rtw8852a_table.h */,
+				E013C01FE735FDC4DB60821E /* rtw8852ae.c */,
+				6078977BCED23629F6D5157C /* rtw8852b.c */,
+				C955E6D863AFC99FC3E8C48A /* rtw8852b.h */,
+				545F79E2770830E13D7151B1 /* rtw8852b_common.c */,
+				DD6CD149F6CD870C36BF0ED0 /* rtw8852b_common.h */,
+				462E9E5D0DD5ACF712F55521 /* rtw8852b_rfk.c */,
+				32A0E561F42680C4081E4AC6 /* rtw8852b_rfk.h */,
+				BEA59CE1A71B0EF0851E4823 /* rtw8852b_rfk_table.c */,
+				C8E06B61AEFDA5E3723AAFFE /* rtw8852b_rfk_table.h */,
+				EDBA8ACB0E6E32B1159982D7 /* rtw8852b_table.c */,
+				E3233916BA4C12DA833A521B /* rtw8852b_table.h */,
+				823087AACB998A759524FA69 /* rtw8852be.c */,
+				00347BEAA13A13B413FEE91F /* rtw8852bt.c */,
+				C78880FFB81E6AFE2961743C /* rtw8852bt.h */,
+				2728EB489435D558C4248690 /* rtw8852bt_rfk.c */,
+				28D4E559D24543E8A990F38D /* rtw8852bt_rfk.h */,
+				3EB360974A45A7CACD20BE7B /* rtw8852bt_rfk_table.c */,
+				6616E7270D07F5BF30E8D672 /* rtw8852bt_rfk_table.h */,
+				152B5231D829E5B96A79896F /* rtw8852bte.c */,
+				6991D896A38C18F05A48983B /* rtw8852c.c */,
+				FA1D863A3288F40FCE197C80 /* rtw8852c.h */,
+				BC891DC8015C01A8C3D82E67 /* rtw8852c_rfk.c */,
+				5C99F808029871F4AA9D3A33 /* rtw8852c_rfk.h */,
+				CEE377C24C9F6C5BC929F549 /* rtw8852c_rfk_table.c */,
+				AB8474812E1F044F24807B09 /* rtw8852c_rfk_table.h */,
+				C6732FA51587A17953DE7F2F /* rtw8852c_table.c */,
+				8571CEF3F6BBBFF31D6E29BE /* rtw8852c_table.h */,
+				F2036291DFBC46BBAE0ED601 /* rtw8852ce.c */,
+				B957AD56DBF94634077A879B /* rtw8922a.c */,
+				2E1E6C249B1DB577AD968E45 /* rtw8922a.h */,
+				CCF8E9CB48C2C2E5A9C171A9 /* rtw8922a_rfk.c */,
+				E55DF6ED8B99C160FF04F58B /* rtw8922a_rfk.h */,
+				3DC2432489AE95CF24243115 /* rtw8922ae.c */,
+				27ABA1A87C90D0D29B3D058F /* sar.c */,
+				A62250C2AC474FED233691B3 /* sar.h */,
+				781164A829BDA1B77BB83568 /* Senmiko.c */,
+				36945556B12C57A61E294743 /* ser.c */,
+				D56FCAD11A89C2FE703F171F /* ser.h */,
+				B270C59D0B047172B74467A7 /* txrx.h */,
+				84175FFFEF3089088BB64B18 /* usb.h */,
+				9D6293E74769FFA90E8FB1CC /* util.c */,
+				9852FC26A2E64CBE4E832008 /* util.h */,
+				415126AC9B02715679EA30CC /* wow.c */,
+				22716BED55AD5E6632A9A0C1 /* wow.h */,
+			);
+			path = driver;
+			sourceTree = "<group>";
+		};
+		352784B68A68D580956A505B /* macOS15 */ = {
+			isa = PBXGroup;
+			children = (
+				7286132DB59A896ED04CE42D /* FaultReporter.h */,
+				A00D76D21BEFBA1E5B0C24FB /* IO80211ControllerV2.h */,
+				D62BB140C7083BFAC320C3A4 /* IO80211InfraInterface.h */,
+				2F8C71FEFA9AB1A66B7DFB73 /* IO80211InfraProtocol.h */,
+				6AD6FC852924BCFEABFD66DE /* IO80211SkywalkInterface.h */,
+				EAAF59AECF15DCD3A31795E4 /* IO80211WorkQueue.h */,
+				4EC0ED9B7BD16297DE6098F6 /* IOSkywalkEthernetInterface.h */,
+				928AAB8CFA7E132D95A2B7FD /* IOSkywalkInterface.h */,
+				DCEE57DF3846BE2A7DA1C89A /* IOSkywalkNetworkInterface.h */,
+			);
+			path = macOS15;
+			sourceTree = "<group>";
+		};
+		368C55CC252DD521CBF47B90 /* tests */ = {
+			isa = PBXGroup;
+			children = (
+				AD778C0AB334F6AF9DBD27EE /* fixtures */,
+				478D1E0B4D626CDC2211B8FD /* host */,
+				2EC3170E790E802475CB113C /* rtw88_bluetooth_coex_test.py */,
+				A9D302F99C748A04B84FC107 /* rtw88_connected_bgscan_test.py */,
+				8EEDCBC01A5C31B40124E5E7 /* rtw88_country_test.py */,
+				88B3BCCE5E85AC99206AC785 /* rtw88_hal_test.cpp */,
+				B0B3BE3EEDEA10F21A83A83F /* rtw88_interrupt_selection_test.py */,
+				3BDC5154B6F397FE4F7B4527 /* rtw88_sleep_wake_power_test.py */,
+				CB35CA2AB1F0A5C29943362C /* rtw89_ba_cam_test.c */,
+				B3E19077330AAF8C0871CCF1 /* rtw89_bluetooth_coex_test.py */,
+				F32279F56C9E0C575568B036 /* rtw89_channel_request_test.py */,
+				B5BDBFD600D206C795017B50 /* rtw89_coex_poll_timeout_test.py */,
+				F57DE82B44E1F01DDE2EC00B /* rtw89_country_ie_test.py */,
+				D4CA69199AC74F183C9DE2CC /* rtw89_he_test.cpp */,
+				7F9298F0B722F66B646FB8B7 /* rtw89_link_policy_test.cpp */,
+				7C331AC94BC6E0A0D09F9F36 /* rtw89_os_country_test.py */,
+				C341F614CE085AC20B34AA9B /* rtw89_ptk_test.cpp */,
+				7562AD4DBB393E22B2BF5DAE /* rtw89_rate_snapshot_test.py */,
+				DDB7B94681A4233182473D21 /* rtw89_rx_layout_test.cpp */,
+				D38108BA20094BB3A2952B04 /* rtw_awdl_action_input_test.py */,
+				BE6DCF90E105B2CB4B6BB2B7 /* rtw_awdl_backend_test.py */,
+				037ED3885C9A3A479FF891B9 /* rtw_awdl_bridge_radio_test.py */,
+				D2DC3756899974CEF7B5DB4A /* rtw_awdl_cam_cleanup_test.py */,
+				028D8A07D0BD78BC44CAC77A /* rtw_awdl_clock_test.cpp */,
+				F9FEF5AD90A30D984D11FB8F /* rtw_awdl_controller_test.py */,
+				E8AF02029F3825B179CB6347 /* rtw_awdl_data_bridge_test.py */,
+				8531DF556292CB3057E9E49F /* rtw_awdl_data_receive_test.cpp */,
+				B4DD7988FE46BE048B33ADF4 /* rtw_awdl_data_test.cpp */,
+				BECFBE64F1FB774265713EDF /* rtw_awdl_datapath_test.py */,
+				792A344D6A3C74D970605484 /* rtw_awdl_discovery_guard_test.py */,
+				4EBFEC2154754317C1C4EF9B /* rtw_awdl_election_test.cpp */,
+				5C7C93D3126292A29D738848 /* rtw_awdl_filter_test.py */,
+				45009E3AFC596ED64BBDAAE5 /* rtw_awdl_frame_test.cpp */,
+				BA052B5552523438290C51CA /* rtw_awdl_hal_isolation_test.py */,
+				5A7451DDAB151A9269D4334F /* rtw_awdl_interface_test.py */,
+				4CF472C9D17F09D90E10B9BA /* rtw_awdl_linux_action_tx_test.cpp */,
+				C5E683A240B05CB43724CC6B /* rtw_awdl_linux_data_tx_test.cpp */,
+				993E332D4A17A1BD7379500D /* rtw_awdl_linux_interface_test.cpp */,
+				B2B95500BEFE174376DF1AE9 /* rtw_awdl_native_abi_test.py */,
+				02F41955EABADF7778048657 /* rtw_awdl_native_action_test.cpp */,
+				EBE95D5A48F9266421720E44 /* rtw_awdl_native_events_test.cpp */,
+				0AAD0F06E6EF8414C4FACC40 /* rtw_awdl_native_peers_test.py */,
+				EEC81040C16AAF6E66A209D6 /* rtw_awdl_native_rx_metadata_test.cpp */,
+				26618760FAE00B5FC3025FED /* rtw_awdl_packet_flow_test.cpp */,
+				C9A9C37DF1DAA71C9504F6E3 /* rtw_awdl_peer_add_test.py */,
+				10E95E4F29DB8FA49773230D /* rtw_awdl_peer_context_test.py */,
+				C703C388C1371CC2C341E238 /* rtw_awdl_peer_pool_test.py */,
+				05A6B875F456EA451853E65F /* rtw_awdl_peer_role_test.py */,
+				A54C9E8C7D91FCA9DDB5FB97 /* rtw_awdl_peer_shutdown_test.py */,
+				24CFB46117FBC4FB55B21B85 /* rtw_awdl_primary_authorization_test.py */,
+				45A43980DDCD8C331046B166 /* rtw_awdl_probe_build_test.py */,
+				97D978791C8EFB5182395712 /* rtw_awdl_radio_policy_test.py */,
+				FE8FBC02B9DD430C2237DC1F /* rtw_awdl_receive_registration_test.cpp */,
+				8A97EE7CF9859D2CBF17B4DB /* rtw_awdl_roc_ps_test.py */,
+				830CDB463DEEA35B565C441B /* rtw_awdl_runtime_test.cpp */,
+				4038CAF6799609D447E47089 /* rtw_awdl_runtime_test.py */,
+				39008650AD8786759F3E4DB8 /* rtw_awdl_startup_probe_integration_test.py */,
+				19F6E8B309724D5438B2A913 /* rtw_awdl_startup_probe_test.cpp */,
+				171079459BCCCB1BCB70F546 /* rtw_awdl_sync_test.cpp */,
+				F79AC8827BBE318ABAD14323 /* rtw_awdl_tx_drain_test.py */,
+				8B40F837071767ECF816497E /* rtw_awdl_tx_gate_test.cpp */,
+				9DF95A7F7763B3641D27D116 /* rtw_awdl_window_driver_test.py */,
+				6A86DF4813A103A938E6B09F /* rtw_awdl_window_scheduler_test.cpp */,
+				1F750959617F15831F362D00 /* rtw_backend_build_failure_test.py */,
+				5BA6648EBCA367B02E1B5871 /* rtw_country_notification_test.py */,
+				799C8979400A0911794F4C36 /* rtw_country_snapshot_test.py */,
+				D65A996ED9AD53170927F334 /* rtw_he_writer_test.py */,
+				27271F3CA38EB51E365F09B8 /* rtw_identity_getter_test.py */,
+				CE9173BDFACEA1287F683CBC /* rtw_join_order_test.py */,
+				360E4B61D10DE0454B044505 /* rtw_legacy_rsn_pmf_test.py */,
+				9C6B9CF54359F06AF69EAA24 /* rtw_locale_cache_test.py */,
+				65FFF7A9220C6982A6A5B698 /* rtw_locale_test.py */,
+				A66828D339F2A7785C7F52A0 /* rtw_mac80211_registry_test.cpp */,
+				593A7E59AD956D9AD0F6BFFF /* rtw_managed_call_test.c */,
+				BB5CFF76428A48FE0267CEC0 /* rtw_rate_frontend_test.py */,
+				282F2205C874789CC7B2CD81 /* rtw_rate_snapshot_test.py */,
+				003C35BD776515DC8C0BFCDA /* rtw_tx_rate_test.cpp */,
+				49BB731AEE641358FB73E328 /* rtw_wiphy_work_test.py */,
+				1DE4FC01743D98C44946E625 /* rtw_workqueue_test.py */,
+				8FB91042075DE0C1F49356EA /* sae_crypto_test.c */,
+				F4E3E5B8880BFF7875EB4E79 /* sae_exchange_test.c */,
+				7A249D433B68DB532AA6F202 /* wcl_protocol_test.cpp */,
+				C1D816988F00232437262465 /* wifi_diagnostic_collector_test.py */,
+			);
+			path = tests;
+			sourceTree = "<group>";
+		};
+		478D1E0B4D626CDC2211B8FD /* host */ = {
+			isa = PBXGroup;
+			children = (
+				6DB822C14E12B3B0FA53CE8B /* rtw_awdl_datapath_scenarios.hpp */,
+				D36E083E1B720F4FFBB0B4A9 /* rtw_awdl_datapath_shim.hpp */,
+				DF0E24FC03518B1E6AC56F8D /* rtw_awdl_interface_scenarios.hpp */,
+				A98A0C2DE6BB726D2CD589A7 /* rtw_awdl_interface_shim.hpp */,
+				BE3409487EA4F3BDC36AE1EF /* rtw_workqueue_scenarios.hpp */,
+				B38670F78C959FD9466CCEEE /* rtw_workqueue_shim.hpp */,
+			);
+			path = host;
 			sourceTree = "<group>";
 		};
 		5088ECBB252884870068A63D /* Frameworks */ = {
@@ -1347,6 +2309,589 @@
 				5088ECBC252884870068A63D /* libkmod.a */,
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		509749D2A0E181E16487B2A4 /* compat */ = {
+			isa = PBXGroup;
+			children = (
+				CB4AE96438B8BA904AE78D6D /* asm */,
+				F8F765ADBEE1F9EEFDDC3F0A /* linux */,
+				5264355BF9FB60FF59FFD982 /* net */,
+				CC5895F690E3C1739F549A8F /* fw_blobs.h */,
+				B5095A0234873394B56C5F95 /* fw_blobs89.c */,
+				185FD85B374D111D87A3EB3D /* iokit_shim.h */,
+				A9EBDB5A7314276AB90575CA /* rtw88_compat.c */,
+				998A9A64DE3D17338A62AB73 /* rtw88_compat.h */,
+				815728D790EC4864FA947353 /* rtw88_firmware.c */,
+				563879B1B577C35A2C772BB3 /* rtw89_compat.c */,
+				A9FF1608F72E67662BF27271 /* rtw89_compat.h */,
+				BD7F4663A484DB171CD42F6B /* RTWManagedCall.h */,
+				ACC2947E107BE0070B13AF8D /* RTWReaderGrace.c.inc */,
+				584E8B975D81A6681C671C06 /* RTWWiphyWork.c.inc */,
+			);
+			path = compat;
+			sourceTree = "<group>";
+		};
+		50B7825AE7C3481718B4144A /* utils */ = {
+			isa = PBXGroup;
+			children = (
+				1DB4C4DAD7A80B503F550521 /* includes.h */,
+			);
+			path = utils;
+			sourceTree = "<group>";
+		};
+		5264355BF9FB60FF59FFD982 /* net */ = {
+			isa = PBXGroup;
+			children = (
+				CD8392E4AE13844830F1E3F6 /* mac80211.h */,
+			);
+			path = net;
+			sourceTree = "<group>";
+		};
+		589D7C42324C7FFF66C01B28 /* firmware */ = {
+			isa = PBXGroup;
+			children = (
+				03FA85F0AE0017B405B4FBBE /* LICENCE.rtlwifi_firmware.txt */,
+				CC9433AFDA018ED08042788D /* rtw8723d_fw.bin */,
+				CF2C09B0E3737C832C3A0D26 /* rtw8814a_fw.bin */,
+				B023981D75DF12D289511124 /* rtw8821c_fw.bin */,
+				6034A394D64EB660B6E842ED /* rtw8822b_fw.bin */,
+				3C4AEB3300D3376DE267DB86 /* rtw8822c_fw.bin */,
+			);
+			path = firmware;
+			sourceTree = "<group>";
+		};
+		5CB23399789ABBD629AFE47F /* include */ = {
+			isa = PBXGroup;
+			children = (
+				EA02F3D96F4A6BBACB729BF8 /* mbedtls */,
+				636FEEA6563BEA6F17E21993 /* psa */,
+			);
+			path = include;
+			sourceTree = "<group>";
+		};
+		5DD865FF3D3392101D58B19E /* compat */ = {
+			isa = PBXGroup;
+			children = (
+				E4D94BE1EDBACE73CEDD878C /* asm */,
+				6B93744B6CB60038BA3C8B93 /* linux */,
+				016135B4902EE0169CF6E6FC /* net */,
+				5F94EF668F04B772A90AB8E5 /* fw_blobs.h */,
+				2CCEC9ABC10DD31C265EC6E4 /* iokit_shim.h */,
+				B5C45027E594B7C5A2563496 /* rtw88_compat.c */,
+				B655E9824E570F2BD132AEE0 /* rtw88_compat.h */,
+				D339C3F18E6160AA4A9FF82C /* rtw88_firmware.c */,
+				7F348CD19F43E2F6BA5088A9 /* rtw88_thread_call.c */,
+				530CE8D5E8B224BEF399DA0D /* rtw88_thread_call.h */,
+				74ECE0005D9004589D79E328 /* rtw89_compat.c */,
+				78EC94F5C24CC2A7F9C8B683 /* rtw89_compat.h */,
+			);
+			path = compat;
+			sourceTree = "<group>";
+		};
+		636FEEA6563BEA6F17E21993 /* psa */ = {
+			isa = PBXGroup;
+			children = (
+				756E3B58549E85C3D6094BED /* crypto_adjust_auto_enabled.h */,
+				00F25284D6680EDFC127BA3A /* crypto_adjust_config_dependencies.h */,
+				786620B24F72D36D5393E0D7 /* crypto_adjust_config_key_pair_types.h */,
+				BAA7CD91BE553880688C6654 /* crypto_adjust_config_synonyms.h */,
+				AF0605EF961B5AAD381B9233 /* crypto_config.h */,
+				761E730FDD1BE11DBA91C1B4 /* crypto_legacy.h */,
+			);
+			path = psa;
+			sourceTree = "<group>";
+		};
+		6B93744B6CB60038BA3C8B93 /* linux */ = {
+			isa = PBXGroup;
+			children = (
+				01E781B29A6988886BA04D96 /* mmc */,
+				E123FED2C1FA7852D19D10CA /* acpi.h */,
+				687ECBB114DF677187984236 /* atomic.h */,
+				E34B194EC0AB4E36F9444BEC /* average.h */,
+				B261035DF5D6B48CBF8EEC71 /* bcd.h */,
+				0BE3CBEE3ECE7288664048DC /* bitfield.h */,
+				45843B25B12739CCC4480B05 /* bitops.h */,
+				AAFB07A3CA3BE4AD372E1FD7 /* completion.h */,
+				4E9DCF4EF7126B498E04AB1C /* delay.h */,
+				69780EDA59921AFE2887C205 /* devcoredump.h */,
+				FF9BC66695897836C9CB38B9 /* device.h */,
+				A91052A38E10E389C4303BED /* dma-mapping.h */,
+				EFA0EA74507436580757ABB9 /* dmi.h */,
+				029E63339B6D2554AD97DFC0 /* etherdevice.h */,
+				06973E7694936BA71C78AAEF /* firmware.h */,
+				54323F790BED423104AB6094 /* hex.h */,
+				42B5858F93522736AAE4CA8C /* if_arp.h */,
+				1ADE067D0196C3A33BEF4848 /* if_ether.h */,
+				B62E712014CCE1F1312EBE0F /* interrupt.h */,
+				18B61D1F95D30CC6197D62A5 /* iopoll.h */,
+				879922DC691CEB07CA4532D2 /* ip.h */,
+				610159EF344F0CD62C514B1E /* jiffies.h */,
+				1251A0147DA6216346BF12D7 /* kernel.h */,
+				3C9C8B4B115EC686B2BCE44C /* led-class.h */,
+				D1D4797ED58C9057810A9C1E /* leds.h */,
+				BAFF5609F28DF54D91846610 /* module.h */,
+				353B97D968BD8ABE212E2C62 /* mutex.h */,
+				D76BB0B5C939CAFD22A386E5 /* netdevice.h */,
+				DBEE88B04D4C7287F3F09FC3 /* pci.h */,
+				F62969A4F65EB5E57A0936AB /* rculist.h */,
+				ECEE2E347B40460F2CC7BE4C /* rtnetlink.h */,
+				D47B35384040BEC983821FE9 /* sdio.h */,
+				E0CDEC6ACDA83343C7D56F26 /* seq_file.h */,
+				82180EA9A9268949E7041E73 /* skbuff.h */,
+				8FA84EFC6B2BD78DDFD888F1 /* slab.h */,
+				61783EE61C5E5A00A119E682 /* sort.h */,
+				84E8731C6666A5DAB48C6B78 /* spinlock.h */,
+				946D5ABD983A491FA58F206B /* timer.h */,
+				8F04BF6A557DEFC2671CBE31 /* types.h */,
+				8355641F3C92643AC7AA0986 /* udp.h */,
+				DBA0DD9C62D1C1EE775CEE97 /* usb.h */,
+				21EB6AF4548BE7CC12110423 /* uuid.h */,
+				44FC223F7F8A26FCCC67703C /* vmalloc.h */,
+				CEF6BDEC6249DD6E53799ECD /* workqueue.h */,
+			);
+			path = linux;
+			sourceTree = "<group>";
+		};
+		6E47D0FFBA81D993F902E032 /* hal_rtw88 */ = {
+			isa = PBXGroup;
+			children = (
+				5DD865FF3D3392101D58B19E /* compat */,
+				A1EAEA19C36555475476F083 /* driver */,
+				589D7C42324C7FFF66C01B28 /* firmware */,
+				66128DD18477BB8FF38283D2 /* if_rtw88var.h */,
+				0C247F2BC2A7FAB93319D50C /* README.md */,
+				B4B35F8B02839E68F71A4915 /* Rtw88CountryCodes.h */,
+				2AA587A24BD3D614B15BEB0C /* Rtw88Hardware.c */,
+				10B1169BF85A4BFDBB350996 /* Rtw88LinkPolicy.hpp */,
+				532A4840CEEDDC0BA97CE34A /* Rtw88LinuxBridge.cpp */,
+				F0329700AA67EB2BDFCE0E21 /* Rtw88LinuxBridge.hpp */,
+				534C078D6038DF0013BAF2C9 /* Rtw88Namespace.h */,
+				DBC0CFBADAF3631C5C579D20 /* Rtw88PciTransport.cpp */,
+				781DF836A18C93A4BF326329 /* Rtw88PciTransport.hpp */,
+				C73C32D5028338B81FFE777C /* Rtw88RxLayout.hpp */,
+				07B5BB249744E37FC2B8C48B /* RTWCore88.cpp */,
+				0182BBB0C9CAFB3D8F71E69F /* RTWCore88.hpp */,
+				9107A03C26939CD2BDAD389E /* UPSTREAM.json */,
+			);
+			path = hal_rtw88;
+			sourceTree = "<group>";
+		};
+		6FFD330E3E442F5D9D6CFF1B /* crypto */ = {
+			isa = PBXGroup;
+			children = (
+				A6E5A036182605B806E4AEE4 /* dh_groups.h */,
+				8E0DB466117A6AC7C4D9BA5B /* random.h */,
+				A956C13AAD2632543CF891A0 /* sha256.h */,
+				3A9E170F26AF5BFDD90FEC44 /* sha384.h */,
+				14CAB345DC22DD4B8B6A7491 /* sha512.h */,
+			);
+			path = crypto;
+			sourceTree = "<group>";
+		};
+		72E82A413AE8BDAB0E8C4BDA /* common */ = {
+			isa = PBXGroup;
+			children = (
+				2B9227B07751D74B981D5EF3 /* dragonfly.c */,
+				6194DA444A5B92E70BDEB2F9 /* dragonfly.h */,
+				F330C7DF3596A24D8D16C12E /* ieee802_11_defs.h */,
+				DAB74AC57E5CF5FE2A9CFD2A /* sae.c */,
+				63618A3C6EC4A9D938A4D50A /* sae.h */,
+			);
+			path = common;
+			sourceTree = "<group>";
+		};
+		81D777FB96578CFC5A267F7D /* mmc */ = {
+			isa = PBXGroup;
+			children = (
+				40275E8DBCE30759D89A44C6 /* card.h */,
+				2BEEFA2029D13AE0278F4F3B /* host.h */,
+				7CD93C7603289160BBA61831 /* sdio_func.h */,
+				513B01ED8A2C1AEE86D805EC /* sdio_ids.h */,
+			);
+			path = mmc;
+			sourceTree = "<group>";
+		};
+		8320C534F35E38954C1454A1 /* awdl */ = {
+			isa = PBXGroup;
+			children = (
+				04C9CC3D29B0905F36FD8C3D /* iphone-election-transition.bin */,
+				A2FDB1A7340863F5DA3F3C7C /* iphone-v9-psf.bin */,
+			);
+			path = awdl;
+			sourceTree = "<group>";
+		};
+		8816AD97F6F238DE23F351CC /* awdl_startup_probe */ = {
+			isa = PBXGroup;
+			children = (
+				DB14B338D88E62D0279A788B /* collect-awdl.command */,
+				8E35D66F91F9A1F78FDD4733 /* TEST-INSTRUCTIONS.txt */,
+			);
+			path = awdl_startup_probe;
+			sourceTree = "<group>";
+		};
+		88C66034D32F8048BB0558F3 /* WCL */ = {
+			isa = PBXGroup;
+			children = (
+				A8C8175392980D8E90CA5604 /* AirportRTWAwdlActionInput.cpp */,
+				A9D3591DDA6B8CD5EF25B833 /* AirportRTWAwdlActionInput.hpp */,
+				2894E6E42B81A539B926F386 /* AirportRTWAwdlBackend.hpp */,
+				62CF0DF46838CFF76F33AB6F /* AirportRTWAwdlControl.hpp */,
+				617901F601685CD2E5010C09 /* AirportRTWAwdlController.cpp.inc */,
+				1B3318FB182330B71FDE681F /* AirportRTWAwdlDatapath.cpp */,
+				62D252B03E0124A5A5BDA4C0 /* AirportRTWAwdlDatapath.hpp */,
+				C133DA685EE7E488E62A607D /* AirportRTWAwdlInterface.cpp */,
+				AEA93FC5BF93056F868CF8C9 /* AirportRTWAwdlInterface.hpp */,
+				991E4D0ABEC2859197A76E2B /* AirportRTWAwdlPeerControl.hpp */,
+				DF745DAF6B4F1BF79C7F55A0 /* AirportRTWAwdlPeers.hpp */,
+				5E4408E35D5B9CB94DA1DAD9 /* AirportRTWAwdlProbe.hpp */,
+				3119FC9DE3282E26B274886C /* AirportRTWAwdlRuntime.hpp */,
+				42E89EEB773DE90256D907F1 /* AirportRTWAwdlWindowDriver.hpp */,
+				47ADF3F8BBEBE53EE3B01A23 /* AirportRTWNativeController.hpp */,
+				511E0B690B4B222E8418B477 /* AirportRTWNativeInterface.hpp */,
+				1609A38552302A3D45D6666F /* AirportRTWSkywalkInterface.cpp */,
+				DCF64BCD448F0C0719DD9131 /* AirportRTWV2.cpp */,
+				01935F6CFD2C50362EA5817C /* Info.plist */,
+				81632BF798E8CCEBEEBAE982 /* Sequoia-Info.plist */,
+				8FAB4E5DB5F79F637B6A1D80 /* WCL.cpp */,
+				73BA20AE42ABF8F3111FEB4E /* WCL.hpp */,
+			);
+			path = WCL;
+			sourceTree = "<group>";
+		};
+		895CEE56F46F3900EF9C6D07 /* ISSUE_TEMPLATE */ = {
+			isa = PBXGroup;
+			children = (
+				4948EA222E021553A624A574 /* Bug.md */,
+			);
+			path = ISSUE_TEMPLATE;
+			sourceTree = "<group>";
+		};
+		942F9128A9A67D37B7E5DF5D /* workflows */ = {
+			isa = PBXGroup;
+			children = (
+				DE255DA39F742E7F3D292E45 /* build.yml */,
+			);
+			path = workflows;
+			sourceTree = "<group>";
+		};
+		954C474905DE4CAB835AE0BC /* macOS26 */ = {
+			isa = PBXGroup;
+			children = (
+				D5CF21318474048106FD349C /* FaultReporter.h */,
+				278690D297F9AD9569E42CB7 /* IO80211AWDLProtocol.h */,
+				6F19B5B5D071D024B80F9D9D /* IO80211ControllerV2.h */,
+				29CBF81C16DBD663CBBC8E7B /* IO80211InfraInterface.h */,
+				5ACE413079055425449C88C8 /* IO80211InfraProtocol.h */,
+				F78D133C4E2192B39A9EE68F /* IO80211SkywalkInterface.h */,
+				0A394FC7CED978E384996F7D /* IO80211WorkQueue.h */,
+				7993D4150903141BD647BCFD /* IOSkywalkEthernetInterface.h */,
+				C8B996A2F63C58DEA8847AD8 /* IOSkywalkInterface.h */,
+				73DF032DBB6C74B57A8C7305 /* IOSkywalkNetworkInterface.h */,
+			);
+			path = macOS26;
+			sourceTree = "<group>";
+		};
+		9941845987E78F58F4F51458 /* common */ = {
+			isa = PBXGroup;
+			children = (
+				BF5D4A24BEECEFDBA970315D /* defs.h */,
+				D2FE527CDE7882D532992319 /* wpa_common.h */,
+			);
+			path = common;
+			sourceTree = "<group>";
+		};
+		A17AC2C3545928522489AC01 /* awdl_discovery */ = {
+			isa = PBXGroup;
+			children = (
+				159E81B20618B2B809605508 /* run.py */,
+				A49FD43B562B045ACA422A34 /* scan.swift */,
+			);
+			path = awdl_discovery;
+			sourceTree = "<group>";
+		};
+		A1EAEA19C36555475476F083 /* driver */ = {
+			isa = PBXGroup;
+			children = (
+				8631410BBE10D1A93D1FC67A /* bf.c */,
+				FC8D3A5ECFB0DE1ABC3A6794 /* bf.h */,
+				3DBF5C1025071514A9C822D9 /* coex.c */,
+				BB8BA36EAC8EB916BAE49FD0 /* coex.h */,
+				1588A1CA0BA77A55EE1AC080 /* COPYING */,
+				51451079022D53B521F115F9 /* debug.h */,
+				EF3227EADCEDF54013AC7165 /* efuse.c */,
+				3F83AC50EEDFF0F7E9E3A65D /* efuse.h */,
+				93C43CC5C9512D91978F9310 /* fw.c */,
+				F2219401DC38CC5161C8A12E /* fw.h */,
+				EBB2F27286517DB92C2591C8 /* hci.h */,
+				E2A7796C88A01F76FBCBA635 /* led.h */,
+				D30D0CDAF8285BB4659F07F3 /* mac.c */,
+				C45C163E846DFFAF06A48937 /* mac.h */,
+				FA1AFC64EBF5CF72EDF8E27D /* mac80211.c */,
+				768EB2D32DB6C168EB462691 /* main.c */,
+				53DD0CF398EDA455C970BB00 /* main.h */,
+				8180D29FFF2F89F6C4E549CD /* pci.c */,
+				CAB10D9254C9A3DFC1BBC165 /* pci.h */,
+				11A80CAE359C70AC35DA16EF /* phy.c */,
+				1CFDD304CEF60CFD74C64D51 /* phy.h */,
+				A4B13F1404A0DD8CD49F08EA /* ps.c */,
+				AB1C814A7DA8D2D3ECC4E0E1 /* ps.h */,
+				00FB699354885DDDC34B91E4 /* reg.h */,
+				7EF80BB5E7782AA9A5CF764D /* regd.c */,
+				3A1B0C214207E1B583D55C6A /* regd.h */,
+				BCD3121FF1FBADE73BE55FB6 /* rtw8703b.h */,
+				B9A72BA8E0B4F4FB1D3771B1 /* rtw8703b_tables.h */,
+				162844F903CE2BDFA0F3FB27 /* rtw8723d.c */,
+				518EBBBB110F85B4A3D04302 /* rtw8723d.h */,
+				B6E262196A4B89E990F27CDE /* rtw8723d_table.c */,
+				E6C064C3F21A2C8522B93E3B /* rtw8723d_table.h */,
+				896DC0E19A48E898EC2D6A24 /* rtw8723de.c */,
+				92577CAC1B551C2AA8B91EBD /* rtw8723x.c */,
+				33B81BC92DDD265B39C4B85F /* rtw8723x.h */,
+				BF07D7BD08B1133B31157917 /* rtw8812a.h */,
+				383E03EF34897F1824BEC8B4 /* rtw8812a_table.h */,
+				2E9937A7DFD4539FEBC5F427 /* rtw8814a.c */,
+				BB14F8938FE1C0E0C5062DF3 /* rtw8814a.h */,
+				D6DCB59E91E787E3C576DEBB /* rtw8814a_table.c */,
+				34A88A5240D206D2CF1A6C22 /* rtw8814a_table.h */,
+				9AD944F627DA0A70150E9C04 /* rtw8814ae.c */,
+				ADEB49F61617EF8151F7733F /* rtw8821a.h */,
+				AF7A7A408B739CDEC99C3462 /* rtw8821a_table.h */,
+				1DAA8EFEBB494AF1187D7676 /* rtw8821c.c */,
+				42396F00D9F19E0A324FA97C /* rtw8821c.h */,
+				AB404D5A8F3BE788CDBCD4C2 /* rtw8821c_table.c */,
+				400E940684AB5D1283A2DE6E /* rtw8821c_table.h */,
+				BC14ED73DFA20A447D34F871 /* rtw8821ce.c */,
+				0B0021B2CA2A1F64F96801C0 /* rtw8822b.c */,
+				F831048D378FDDE04FB21AB5 /* rtw8822b.h */,
+				33DD11B14E09C161BB099395 /* rtw8822b_table.c */,
+				B63919FFB89A9428AB6FBCD2 /* rtw8822b_table.h */,
+				481674D103EC0DEEDA968F1A /* rtw8822be.c */,
+				C3B3567574CD6C3A42C653DA /* rtw8822c.c */,
+				45EEE0E920036CEC48889962 /* rtw8822c.h */,
+				E1D0861C21A638E6BE0334F6 /* rtw8822c_table.c */,
+				18D607554565137C79EFF59F /* rtw8822c_table.h */,
+				EB2B0D7840B5E3D49A832DDB /* rtw8822ce.c */,
+				398CF5409FC29C752A7FCD4D /* rtw88xxa.h */,
+				624F7D98E76C1B0C87A9B3AC /* rx.c */,
+				42CCCC8CD4A146E4F2B53677 /* rx.h */,
+				4D993C86777EE39A82C34298 /* sar.c */,
+				2D4616D05B5038B4A5BBF1BA /* sar.h */,
+				DF99A86A892FF4F7F62FF97C /* sdio.h */,
+				D1CB5F968762D31134B7AB9E /* sec.c */,
+				93A2940A5B2EB76ED7D2FB25 /* sec.h */,
+				CDF66F056AE99C1649B212DD /* tx.c */,
+				FD5506924F02CDCECB17E73D /* tx.h */,
+				435C1A4C51BA4136CE031D93 /* usb.h */,
+				92366B5D556148AF6BE23609 /* util.c */,
+				B8D000B68DA425E2F9BF3EFD /* util.h */,
+				4F629B9F52467EC3AF19BDBA /* wow.h */,
+			);
+			path = driver;
+			sourceTree = "<group>";
+		};
+		A6884CAB4EF54F9EB11A9BC9 /* scripts */ = {
+			isa = PBXGroup;
+			children = (
+				C9290720056C40FB34123E5D /* build_release_kexts.sh */,
+				CF4BFF3EEC26F3D2389FC90C /* build_rtw88_c_archive.sh */,
+				0C3F5EF9981BB54FD86011D4 /* build_rtw88_kexts.py */,
+				7A21B89AD9D0D477AA27CB1A /* build_rtw89_c_archive.sh */,
+				A510C54B0E7B74C139BD5F01 /* build_sae_archive.sh */,
+				A20EF0B6C95CAD405DE34E49 /* gen_fw_blobs.py */,
+				8EA870FBE30C884C1B416CFC /* load.sh */,
+				8B7D78B8879F91DC1FD1FD73 /* package_awdl_startup_probe.py */,
+				B24E8C7D1821EFAADDC33F38 /* package_native_awdl.py */,
+				7B1BCDBC86DA933F80AE4779 /* unload.sh */,
+				0054EEF69B344CA469E6E16B /* validate_kext_imports.py */,
+			);
+			path = scripts;
+			sourceTree = "<group>";
+		};
+		AD778C0AB334F6AF9DBD27EE /* fixtures */ = {
+			isa = PBXGroup;
+			children = (
+				8320C534F35E38954C1454A1 /* awdl */,
+			);
+			path = fixtures;
+			sourceTree = "<group>";
+		};
+		C18986B05FE70EBB90CCF7F1 /* mbedtls */ = {
+			isa = PBXGroup;
+			children = (
+				5CB23399789ABBD629AFE47F /* include */,
+				25FCAEEC2C2877B6D5728875 /* library */,
+				439ABBAE7B1A91F11760E944 /* LICENSE */,
+				4AA5114EA2528746D0FFE0D6 /* UPSTREAM.md */,
+			);
+			path = mbedtls;
+			sourceTree = "<group>";
+		};
+		C6F0B8442A32AF16272BC265 /* firmware */ = {
+			isa = PBXGroup;
+			children = (
+				B11934333CDF966392AF2757 /* rtw8851b_fw.bin */,
+				A97D3DCD2D7FB6AEDBEFB019 /* rtw8852a_fw.bin */,
+				B26148D698A3BAB767F452F5 /* rtw8852b_fw-1.bin */,
+				D9923B0D679576D7198FF64F /* rtw8852bt_fw.bin */,
+				01D93EB2F80A1C9F3A026308 /* rtw8852c_fw-2.bin */,
+				5687D3259F79293752E0C085 /* rtw8922a_fw-4.bin */,
+			);
+			path = firmware;
+			sourceTree = "<group>";
+		};
+		C7C6A63FFBFDBADF22C89F52 /* kernel_libc */ = {
+			isa = PBXGroup;
+			children = (
+				01A21E0DC816D224D7B8587A /* stdio.h */,
+				5AB74537FF3BDC5476484EDD /* stdlib.h */,
+			);
+			path = kernel_libc;
+			sourceTree = "<group>";
+		};
+		CB4AE96438B8BA904AE78D6D /* asm */ = {
+			isa = PBXGroup;
+			children = (
+				BF2B328D68D1A8917C204BF0 /* byteorder.h */,
+				51D8FF594FE2B2E31C39884A /* unaligned.h */,
+			);
+			path = asm;
+			sourceTree = "<group>";
+		};
+		D8C43B3F6784163963EE2DC2 /* utils */ = {
+			isa = PBXGroup;
+			children = (
+				EEC054B4EBC103D632B1F4B7 /* common.h */,
+				F1F3EE7051A57FAACB494781 /* const_time.h */,
+				E911D4881C05DB613D8632EE /* includes.h */,
+				A1FDAE1086D0C0E67D066E59 /* wpabuf.c */,
+				DF17D769D8D0991C04E2E588 /* wpabuf.h */,
+			);
+			path = utils;
+			sourceTree = "<group>";
+		};
+		DFF690601713E6CFA4B9DD26 /* .github */ = {
+			isa = PBXGroup;
+			children = (
+				895CEE56F46F3900EF9C6D07 /* ISSUE_TEMPLATE */,
+				942F9128A9A67D37B7E5DF5D /* workflows */,
+			);
+			path = ".github";
+			sourceTree = "<group>";
+		};
+		E0D449F54A2C36B01FA3A1B2 /* compat */ = {
+			isa = PBXGroup;
+			children = (
+				9941845987E78F58F4F51458 /* common */,
+				6FFD330E3E442F5D9D6CFF1B /* crypto */,
+				C7C6A63FFBFDBADF22C89F52 /* kernel_libc */,
+				50B7825AE7C3481718B4144A /* utils */,
+				32E935459FD784B7500F3C10 /* build_config.h */,
+				87AB20F4B449796C36D8C18F /* includes.h */,
+				AB9DDF96E085DFCE1E095D1E /* os.h */,
+				F4C56E155CEBAB803213EBA4 /* README.md */,
+				264813076E14EEA993CE53D7 /* trace.h */,
+				0289E3DD89343508B44D1594 /* wpa_debug.h */,
+			);
+			path = compat;
+			sourceTree = "<group>";
+		};
+		E31AEDCF1C12477F9A051AF4 /* src */ = {
+			isa = PBXGroup;
+			children = (
+				72E82A413AE8BDAB0E8C4BDA /* common */,
+				0F4DCFE09E3534775B2FED56 /* crypto */,
+				D8C43B3F6784163963EE2DC2 /* utils */,
+			);
+			path = src;
+			sourceTree = "<group>";
+		};
+		E4D94BE1EDBACE73CEDD878C /* asm */ = {
+			isa = PBXGroup;
+			children = (
+				E3D021D59D849AC755109C57 /* byteorder.h */,
+				FF95B1C99266D5463EEEFE47 /* unaligned.h */,
+			);
+			path = asm;
+			sourceTree = "<group>";
+		};
+		E61797BCFD54764678C3EBEA /* rtw89_coex */ = {
+			isa = PBXGroup;
+			children = (
+				A40F48ACECABD5976AA978D7 /* collect-coex.command */,
+				F42EC665BDEB1052CAD8FF3B /* collect-coex.py */,
+				2DF2DD0867F6221D39CA8E02 /* TEST-INSTRUCTIONS.txt */,
+			);
+			path = rtw89_coex;
+			sourceTree = "<group>";
+		};
+		E6D6FC5BF13504CC5E08E87E /* hostap */ = {
+			isa = PBXGroup;
+			children = (
+				E31AEDCF1C12477F9A051AF4 /* src */,
+				4F853F139F3570AB0A5B7627 /* COPYING */,
+				2372837B52C7E988FEE94EEE /* README */,
+				A8F10650F9FD20B1190CA2EA /* UPSTREAM.md */,
+			);
+			path = hostap;
+			sourceTree = "<group>";
+		};
+		EA02F3D96F4A6BBACB729BF8 /* mbedtls */ = {
+			isa = PBXGroup;
+			children = (
+				D7E7356AEACAA6B625023C35 /* bignum.h */,
+				06F12B69C88A87DC7466BB0B /* build_info.h */,
+				D451CA7214727E390652FBCF /* check_config.h */,
+				E2CAFBEC38712A209A6452DB /* config_adjust_legacy_crypto.h */,
+				51AC23AD4E5E82F9EDF92336 /* config_adjust_legacy_from_psa.h */,
+				C297E688A18A9D89232A78FE /* config_adjust_psa_from_legacy.h */,
+				0E3CC1DBB062A88D096A1C84 /* config_adjust_psa_superset_legacy.h */,
+				166E00B777CA56AC5B66CC0D /* config_adjust_ssl.h */,
+				E95B41FBE1A9127B0BC4427C /* config_adjust_x509.h */,
+				D98D92B2064BFC987145CCB0 /* config_psa.h */,
+				C8D4D07138ABBE853E6A65AE /* constant_time.h */,
+				D02028091AF88DB780E3E23E /* ecp.h */,
+				193C324D82A0117B211F94E9 /* error.h */,
+				14A6297689E20227AF94EDAF /* mbedtls_config.h */,
+				9B3BB794A892DE9F6407B1D2 /* platform.h */,
+				A56FE88F8C34946C538F79FB /* platform_time.h */,
+				879A8A6D84871DD75BF04C19 /* platform_util.h */,
+				7425906D1A389E0194467140 /* private_access.h */,
+				659B53F3D512149F982DB131 /* threading.h */,
+			);
+			path = mbedtls;
+			sourceTree = "<group>";
+		};
+		F5A9E06131BF6B67BC38D796 /* docs */ = {
+			isa = PBXGroup;
+			children = (
+				9F53AE5DCEBDB854A8F3C451 /* AWDL_CALLBACK_LIFETIME.md */,
+				CACE3937CC2E3272BE253C30 /* AWDL_CAPTURE_FIXTURES.md */,
+				7CD996E6D007D059E9D12765 /* AWDL_DATA_RECEIVE.md */,
+				784BAFEF79F80188FC44DCD0 /* AWDL_DATA_TRANSMIT.md */,
+				83362EC276C288FBBFB3AD16 /* AWDL_FEASIBILITY.md */,
+				81301160623D2C3293AA425D /* AWDL_NATIVE_BACKEND.md */,
+				A07056E0C0B90F40211BE15B /* AWDL_NATIVE_CONTROL_ABI.md */,
+				45399A9A135D1B18009071BD /* AWDL_NATIVE_PEER_TRANSACTIONS.md */,
+				0DB006BAAA43925E854196D3 /* AWDL_NATIVE_RX_METADATA.md */,
+				F7ECD3DD5E1645B23E4548BB /* AWDL_NATIVE_WINDOW_EVENTS.md */,
+				370194522C7E11AE21094E51 /* AWDL_PEER_LIFETIME.md */,
+				BEE5710D87A44336050E65C6 /* AWDL_TX_DRAIN.md */,
+				B160E43158282A3EFB045B08 /* BWS_RSN_PMF_EXPERIMENT.md */,
+				D2F74E122660FF987199B89F /* COUNTRY_REPORTING.md */,
+				967035697081479B25E41259 /* ISSUE_7_JOIN_DIAGNOSTICS.md */,
+				3CD6A16D7AD768EF997CE9E2 /* ISSUE_7_RATE_REPORTING.md */,
+				3904CA069C43E272F08B1129 /* ITLWM_COMPARISON.md */,
+				C83D78AE51C58884A7FCD4DF /* MTKWIRELESS_REFERENCE.md */,
+				033C51EA16A802A84B0F885A /* NATIVE_IDENTITY_REPORTING_TEST.md */,
+				1381542B442BA0BA5C6E6A6E /* NATIVE_WIFI_PORT.md */,
+				90E1F2A6E4FA16B3D2FCBF00 /* RELEASE_BUILDS.md */,
+				AA8D6BA0062ED81D61A59076 /* RTW88_MONTEREY_AUTH_DIAGNOSTICS.md */,
+				A281F386EBBF0B67142AE018 /* RTW88_PORT.md */,
+				3AE1D13ED7ABD02EEEBF8B74 /* RTW89_BLUETOOTH_COEXISTENCE.md */,
+				C560FE43DBE4931A49A9D4E0 /* WPA3-SAE.md */,
+			);
+			path = docs;
 			sourceTree = "<group>";
 		};
 		F8585CC32500EA6F00485C5A /* ClientKit */ = {
@@ -1361,34 +2906,36 @@
 		F89B6B7D25021674000F77FF /* Airport */ = {
 			isa = PBXGroup;
 			children = (
+				352784B68A68D580956A505B /* macOS15 */,
+				954C474905DE4CAB835AE0BC /* macOS26 */,
+				F89B6B8525021AF1000F77FF /* Apple80211.h */,
+				F89B6BC525021DEC000F77FF /* apple80211_ioctl.h */,
+				F89B6BC425021DEC000F77FF /* apple80211_var.h */,
+				F89B6BC325021DEC000F77FF /* apple80211_wps.h */,
+				F89B6B8325021A79000F77FF /* apple_private_spi.h */,
 				F84AD8812A497DB200DC8DED /* CCDataPipe.h */,
 				F84AD8852A497DB200DC8DED /* CCLogPipe.h */,
 				F84AD8822A497DB200DC8DED /* CCLogStream.h */,
 				F84AD87D2A497DB200DC8DED /* CCPipe.h */,
 				F84AD8802A497DB200DC8DED /* CCStream.h */,
-				F84AD87F2A497DB200DC8DED /* IO80211InfraInterface.h */,
-				F84AD87C2A497DB200DC8DED /* IO80211InfraProtocol.h */,
-				F84AD87A2A497DB200DC8DED /* IO80211WorkQueue.h */,
-				F84AD8842A497DB200DC8DED /* IOSkywalkLegacyEthernetInterface.h */,
-				F84AD87E2A497DB200DC8DED /* IOSkywalkLogicalLink.h */,
-				F84AD87B2A497DB200DC8DED /* IOSkywalkNetworkPacket.h */,
-				F84AD8832A497DB200DC8DED /* IOSkywalkPacketBufferPool.h */,
-				F89B6B8325021A79000F77FF /* apple_private_spi.h */,
+				F89B6C2225027609000F77FF /* debug.h */,
 				F8F7EA35252D834500520FD4 /* IO80211Controller.h */,
 				F89F35F12A49867F00061876 /* IO80211ControllerV2.h */,
+				F84AD87F2A497DB200DC8DED /* IO80211InfraInterface.h */,
+				F84AD87C2A497DB200DC8DED /* IO80211InfraProtocol.h */,
 				F8F7EA38252D834500520FD4 /* IO80211Interface.h */,
 				F8F7EA36252D834500520FD4 /* IO80211P2PInterface.h */,
 				F8F7EA37252D834500520FD4 /* IO80211SkywalkInterface.h */,
-				F89B6BD025021E66000F77FF /* IOSkywalkEthernetInterface.h */,
-				F8A2A68B2A305B9E002ABDDB /* IOSkywalkNetworkInterface.h */,
-				F8A2A68C2A305BAC002ABDDB /* IOSkywalkInterface.h */,
 				F8F7EA34252D834500520FD4 /* IO80211VirtualInterface.h */,
 				F8F7EA39252D834500520FD4 /* IO80211WorkLoop.h */,
-				F89B6BC525021DEC000F77FF /* apple80211_ioctl.h */,
-				F89B6BC425021DEC000F77FF /* apple80211_var.h */,
-				F89B6BC325021DEC000F77FF /* apple80211_wps.h */,
-				F89B6B8525021AF1000F77FF /* Apple80211.h */,
-				F89B6C2225027609000F77FF /* debug.h */,
+				F84AD87A2A497DB200DC8DED /* IO80211WorkQueue.h */,
+				F89B6BD025021E66000F77FF /* IOSkywalkEthernetInterface.h */,
+				F8A2A68C2A305BAC002ABDDB /* IOSkywalkInterface.h */,
+				F84AD8842A497DB200DC8DED /* IOSkywalkLegacyEthernetInterface.h */,
+				F84AD87E2A497DB200DC8DED /* IOSkywalkLogicalLink.h */,
+				F8A2A68B2A305B9E002ABDDB /* IOSkywalkNetworkInterface.h */,
+				F84AD87B2A497DB200DC8DED /* IOSkywalkNetworkPacket.h */,
+				F84AD8832A497DB200DC8DED /* IOSkywalkPacketBufferPool.h */,
 			);
 			path = Airport;
 			sourceTree = "<group>";
@@ -1396,21 +2943,23 @@
 		F89B6BBA25021C9C000F77FF /* AirportRTW */ = {
 			isa = PBXGroup;
 			children = (
-				F89B6BBB25021C9C000F77FF /* AirportRTW.hpp */,
-				F89B6BBD25021C9C000F77FF /* AirportRTW.cpp */,
-				F89B6BDC25022F8C000F77FF /* AirportSTAIOCTL.cpp */,
-				F89B6BDE25022FB5000F77FF /* AirportVirtualIOCTL.cpp */,
+				88C66034D32F8048BB0558F3 /* WCL */,
 				F89B6BE025022FC7000F77FF /* AirportAWDL.cpp */,
-				F8CA44A125091AF60036119A /* AirportRTWInterface.cpp */,
-				F8CA44A225091AF60036119A /* AirportRTWInterface.hpp */,
-				F89B6BBF25021C9C000F77FF /* Info.plist */,
 				F883EC1F266F43F200EA018C /* AirportRTW-Monterey-Info.plist */,
-				F8A028202A4A7DDC00C6DE90 /* AirportRTWV2.cpp */,
-				F8A028212A4A7DDC00C6DE90 /* AirportRTWV2.hpp */,
+				7597E10A81D4D51FA52DBDE9 /* AirportRTW-Sonoma-Info.plist */,
+				F89B6BBD25021C9C000F77FF /* AirportRTW.cpp */,
+				F89B6BBB25021C9C000F77FF /* AirportRTW.hpp */,
 				F8A0282D2A4A7E0400C6DE90 /* AirportRTWEthernetInterface.cpp */,
 				F8A0282E2A4A7E0400C6DE90 /* AirportRTWEthernetInterface.hpp */,
+				F8CA44A125091AF60036119A /* AirportRTWInterface.cpp */,
+				F8CA44A225091AF60036119A /* AirportRTWInterface.hpp */,
 				F8A028702A4A7FE100C6DE90 /* AirportRTWSkywalkInterface.cpp */,
 				F8A028712A4A7FE100C6DE90 /* AirportRTWSkywalkInterface.hpp */,
+				F8A028202A4A7DDC00C6DE90 /* AirportRTWV2.cpp */,
+				F8A028212A4A7DDC00C6DE90 /* AirportRTWV2.hpp */,
+				F89B6BDC25022F8C000F77FF /* AirportSTAIOCTL.cpp */,
+				F89B6BDE25022FB5000F77FF /* AirportVirtualIOCTL.cpp */,
+				F89B6BBF25021C9C000F77FF /* Info.plist */,
 				F8A0287D2A4A80EA00C6DE90 /* IOPCIEDeviceWrapper.cpp */,
 				F8A0287E2A4A80EA00C6DE90 /* IOPCIEDeviceWrapper.hpp */,
 			);
@@ -1421,8 +2970,10 @@
 			isa = PBXGroup;
 			children = (
 				F89B6B7D25021674000F77FF /* Airport */,
+				11C7D91FF98A4B1311463A72 /* AWDL */,
 				F8585CC32500EA6F00485C5A /* ClientKit */,
 				F8D364FC24F93EE20029340B /* HAL */,
+				6A990372D49888191B989778 /* AirportRTWDiagnostics.h */,
 			);
 			path = include;
 			sourceTree = "<group>";
@@ -1430,40 +2981,43 @@
 		F8C2EC2E24080319007A9422 /* net80211 */ = {
 			isa = PBXGroup;
 			children = (
-				F8C2EC2F24080319007A9422 /* ieee80211_proto.c */,
 				F8C2EC3024080319007A9422 /* _string.c */,
-				F8C2EC3124080319007A9422 /* ieee80211_amrr.h */,
-				F8C2EC3224080319007A9422 /* ieee80211_ioctl.c */,
+				F8C2EC492408031A007A9422 /* CTimeout.cpp */,
 				F8C2EC3324080319007A9422 /* ieee80211.c */,
-				F8C2EC3424080319007A9422 /* ieee80211_rssadapt.c */,
-				F8C2EC3524080319007A9422 /* ieee80211_input.c */,
-				F8C2EC3624080319007A9422 /* ieee80211_node.h */,
-				F8C2EC3724080319007A9422 /* timeout.c */,
-				F8C2EC3824080319007A9422 /* ieee80211_regdomain.h */,
-				F8C2EC3924080319007A9422 /* ieee80211_mira.c */,
+				F8C2EC432408031A007A9422 /* ieee80211.h */,
+				F8C2EC4024080319007A9422 /* ieee80211_amrr.c */,
+				F8C2EC3124080319007A9422 /* ieee80211_amrr.h */,
+				F8C2EC482408031A007A9422 /* ieee80211_crypto.c */,
 				F8C2EC3A24080319007A9422 /* ieee80211_crypto.h */,
 				F8C2EC3B24080319007A9422 /* ieee80211_crypto_bip.c */,
-				F8C2EC3C24080319007A9422 /* ieee80211_crypto_tkip.c */,
 				F8C2EC3D24080319007A9422 /* ieee80211_crypto_ccmp.c */,
+				F8C2EC3C24080319007A9422 /* ieee80211_crypto_tkip.c */,
 				F8C2EC462408031A007A9422 /* ieee80211_crypto_wep.c */,
-				F8C2EC3E24080319007A9422 /* ieee80211_pae_input.c */,
-				F8C2EC3F24080319007A9422 /* ieee80211_radiotap.h */,
-				F8C2EC4024080319007A9422 /* ieee80211_amrr.c */,
-				F8C2EC4124080319007A9422 /* ieee80211_proto.h */,
-				F8C2EC422408031A007A9422 /* ieee80211_rssadapt.h */,
-				F8C2EC432408031A007A9422 /* ieee80211.h */,
-				F8C2EC442408031A007A9422 /* ieee80211_priv.h */,
+				E56FE719C8BDA8F46D32F96B /* ieee80211_he_policy.hpp */,
+				F8C2EC3524080319007A9422 /* ieee80211_input.c */,
+				F8C2EC3224080319007A9422 /* ieee80211_ioctl.c */,
 				F8C2EC452408031A007A9422 /* ieee80211_ioctl.h */,
-				F8C2EC472408031A007A9422 /* ieee80211_output.c */,
-				F8C2EC482408031A007A9422 /* ieee80211_crypto.c */,
-				F8C2EC492408031A007A9422 /* CTimeout.cpp */,
+				F8C2EC3924080319007A9422 /* ieee80211_mira.c */,
 				F8C2EC4A2408031A007A9422 /* ieee80211_mira.h */,
-				F8C2EC4B2408031A007A9422 /* ieee80211_regdomain.c */,
 				F8C2EC4C2408031A007A9422 /* ieee80211_node.c */,
+				F8C2EC3624080319007A9422 /* ieee80211_node.h */,
+				F8C2EC472408031A007A9422 /* ieee80211_output.c */,
+				F8C2EC3E24080319007A9422 /* ieee80211_pae_input.c */,
 				F8C2EC4D2408031A007A9422 /* ieee80211_pae_output.c */,
-				F8C2EC4E2408031A007A9422 /* ieee80211_var.h */,
+				F8C2EC442408031A007A9422 /* ieee80211_priv.h */,
+				F8C2EC2F24080319007A9422 /* ieee80211_proto.c */,
+				F8C2EC4124080319007A9422 /* ieee80211_proto.h */,
+				C6EE757220E0D693A2E67334 /* ieee80211_ptk.hpp */,
 				F8C594D125FD935B0007D19C /* ieee80211_ra.c */,
 				F8C594D225FD935B0007D19C /* ieee80211_ra.h */,
+				F8C2EC3F24080319007A9422 /* ieee80211_radiotap.h */,
+				F8C2EC4B2408031A007A9422 /* ieee80211_regdomain.c */,
+				F8C2EC3824080319007A9422 /* ieee80211_regdomain.h */,
+				F8C2EC3424080319007A9422 /* ieee80211_rssadapt.c */,
+				F8C2EC422408031A007A9422 /* ieee80211_rssadapt.h */,
+				4EC218A429C0D44F88933AAA /* ieee80211_sae.c */,
+				F8C2EC4E2408031A007A9422 /* ieee80211_var.h */,
+				F8C2EC3724080319007A9422 /* timeout.c */,
 			);
 			path = net80211;
 			sourceTree = "<group>";
@@ -1471,27 +3025,27 @@
 		F8C2EC8624080556007A9422 /* sys */ = {
 			isa = PBXGroup;
 			children = (
-				F8C2EC9B2408062D007A9422 /* pcireg.h */,
-				F8C2EC8724080556007A9422 /* _buf.h */,
-				F8C2EC8824080556007A9422 /* CTimeout.hpp */,
 				F8C2EC8924080556007A9422 /* _arc4random.h */,
-				F8C2EC8A24080556007A9422 /* endian.h */,
-				F8C2EC8B24080556007A9422 /* _mbuf.h */,
-				F8D257732495A33500872E4F /* _mbuf.cpp */,
-				F8C2EC8C24080556007A9422 /* _if_ether.h */,
-				F8C2EC8D24080556007A9422 /* tree.h */,
-				F8C2EC8E24080556007A9422 /* _if_media.h */,
-				F8C2EC8F24080556007A9422 /* _null.h */,
-				F8C2EC9024080556007A9422 /* timeout.h */,
-				F8F9EDDF240B4741009CB8E7 /* _task.h */,
-				F8F9EDE0240B7415009CB8E7 /* _task.cpp */,
-				F8B783AF240B9F87004C9777 /* _ifq.h */,
-				A5FA2AE328A797B200847103 /* _ifq.cpp */,
-				F8BEFA9124CA93E900F6D938 /* _malloc.h */,
-				F8C7EF7B263125DE00BA87B6 /* _netstat.h */,
+				F8C2EC8724080556007A9422 /* _buf.h */,
 				F8BB56172647FDF500F180EC /* _clock.h */,
-				A5A0C5222A501E2900EF9328 /* arp.h */,
+				F8C2EC8C24080556007A9422 /* _if_ether.h */,
+				F8C2EC8E24080556007A9422 /* _if_media.h */,
+				A5FA2AE328A797B200847103 /* _ifq.cpp */,
+				F8B783AF240B9F87004C9777 /* _ifq.h */,
+				F8BEFA9124CA93E900F6D938 /* _malloc.h */,
+				F8D257732495A33500872E4F /* _mbuf.cpp */,
+				F8C2EC8B24080556007A9422 /* _mbuf.h */,
+				F8C7EF7B263125DE00BA87B6 /* _netstat.h */,
+				F8C2EC8F24080556007A9422 /* _null.h */,
+				F8F9EDE0240B7415009CB8E7 /* _task.cpp */,
+				F8F9EDDF240B4741009CB8E7 /* _task.h */,
 				A5A0C5232A501E6800EF9328 /* arp.c */,
+				A5A0C5222A501E2900EF9328 /* arp.h */,
+				F8C2EC8824080556007A9422 /* CTimeout.hpp */,
+				F8C2EC8A24080556007A9422 /* endian.h */,
+				F8C2EC9B2408062D007A9422 /* pcireg.h */,
+				F8C2EC9024080556007A9422 /* timeout.h */,
+				F8C2EC8D24080556007A9422 /* tree.h */,
 			);
 			path = sys;
 			sourceTree = "<group>";
@@ -1499,26 +3053,89 @@
 		F8D364FC24F93EE20029340B /* HAL */ = {
 			isa = PBXGroup;
 			children = (
+				F800DD9A24FBEBF000789320 /* ItlDriverController.hpp */,
+				F88CB91324FBE9130060B1A5 /* ItlDriverInfo.hpp */,
 				F8D364F624F93AFD0029340B /* ItlHalService.cpp */,
 				F8D364F724F93AFD0029340B /* ItlHalService.hpp */,
-				F88CB91324FBE9130060B1A5 /* ItlDriverInfo.hpp */,
-				F800DD9A24FBEBF000789320 /* ItlDriverController.hpp */,
+				495C4C9F8E883D139D9614C6 /* RealtekHalFactory.hpp */,
+				DEB6D48565F15C8496570040 /* RealtekPciIds.hpp */,
+				F0005F6A6E702E9266008CDE /* RealtekPhyMode.hpp */,
+				0AAF78245D51A2A29D4F2D8A /* RTWAwdlHardwareSupport.hpp */,
+				22CD8B3B0860D285C66345D4 /* RTWAwdlInterfaceState.hpp */,
+				C93F1FB252B103529A3DB9F1 /* RTWAwdlPeer.hpp */,
+				9C3291138FE2D2D2F5BE8417 /* RTWAwdlRadio.hpp */,
+				EABEF54D2200BE7532932452 /* RTWAwdlRadioStatus.h */,
+				1066368EE581668435B22AD0 /* RTWAwdlReceive.hpp */,
+				B918B7FC755A095AA05597A1 /* RTWLocale.h */,
+				B49DF92628DEFB4CA7DC4744 /* RTWTxRate.h */,
 			);
 			path = HAL;
 			sourceTree = "<group>";
 		};
-		F8D6CD4F2442E0D100D2A454 /* itl80211 */ = {
+		F8D6CD4F2442E0D100D2A454 /* rtw80211 */ = {
 			isa = PBXGroup;
 			children = (
 				F8F9256D240972EE0088B8D5 /* linux */,
 				024A07C723FCBC6C009FBA6C /* openbsd */,
+				046F42F35405BBDCBCADFC84 /* sae */,
 				024A07BA23FCBC6C009FBA6C /* compat.cpp */,
 				024A082123FCBC6C009FBA6C /* compat.h */,
-				F8FA0EEB2501E7EE00B1822E /* zutil.h */,
-				F8FA0EED2501E8C100B1822E /* zutil.c */,
 				F8D6CD542442E0D100D2A454 /* Info.plist */,
+				F8FA0EED2501E8C100B1822E /* zutil.c */,
+				F8FA0EEB2501E7EE00B1822E /* zutil.h */,
 			);
 			path = rtw80211;
+			sourceTree = "<group>";
+		};
+		F8F765ADBEE1F9EEFDDC3F0A /* linux */ = {
+			isa = PBXGroup;
+			children = (
+				81D777FB96578CFC5A267F7D /* mmc */,
+				3CCAFAF63974B8AC723305C4 /* acpi.h */,
+				9851255CA4236C249E5FE354 /* atomic.h */,
+				E1BC1D78224E7C3E6DA20496 /* average.h */,
+				09ACBB0FA6041764D80D461A /* bcd.h */,
+				BE7C2EA42B7A70A507C6E738 /* bitfield.h */,
+				4DBCC9A12CF36014765647DD /* bitops.h */,
+				84281395426DBBE6D601AB96 /* completion.h */,
+				B07CCC50C266D0A33338F286 /* delay.h */,
+				66B8D41920412F88DE6A8780 /* devcoredump.h */,
+				5B1D9C4BA8E7B98C536D2FCA /* device.h */,
+				237CFF0BFBAA2F518A6CEB6D /* dma-mapping.h */,
+				CDA5040B022C3F5A4A9BDB4A /* dmi.h */,
+				309FF98BD3CFB0DF5FA47954 /* etherdevice.h */,
+				533CC2B3D4237F4113522D32 /* firmware.h */,
+				4B9CC0ACD3032C6E1EC6FA49 /* hex.h */,
+				3D5416E1F7782FACED6BE642 /* if_arp.h */,
+				94C8C68E20AF985CBEAC06D4 /* if_ether.h */,
+				FF63A977B23A252677DC61FE /* interrupt.h */,
+				F5083A478A8D604BE3CCD5D8 /* iopoll.h */,
+				078C4977CB69907D9A7D02EF /* ip.h */,
+				1FED4AA3D09E2462414E40CF /* jiffies.h */,
+				E71FBF9C721BD0292B506A52 /* kernel.h */,
+				02A31EC1796E186220FD05AD /* led-class.h */,
+				7B6E55BE122B9799CB01A7FA /* leds.h */,
+				8E5969BD0C31AB8C91FF838C /* module.h */,
+				514D997666D1622B8390ED78 /* mutex.h */,
+				A73DA970CE4681F13A223D56 /* netdevice.h */,
+				4EFBB14494F1852413224E66 /* pci.h */,
+				85FF347A455BC8A402B5A908 /* rculist.h */,
+				FE05BED15930D2730057FD03 /* rtnetlink.h */,
+				F6A035E95B419FD836A602D7 /* sdio.h */,
+				EE83957B4A89A57133C4BCCC /* seq_file.h */,
+				01113F97936782B246767254 /* skbuff.h */,
+				F5C36932C65BAF6F0A771704 /* slab.h */,
+				59A83E64B01E5670DDB4E817 /* sort.h */,
+				117528D15FD4571BF86C4A79 /* spinlock.h */,
+				348614375A48349993CF72D5 /* timer.h */,
+				65E15B5CF28A734875F94D58 /* types.h */,
+				C9B94293EB0BDDC927AF099B /* udp.h */,
+				972CA9F1E9F7B314FA891123 /* usb.h */,
+				EA5BF47C4E3ADAE3A35D5B02 /* uuid.h */,
+				3A2BF7A9C51652CC61A6B0A1 /* vmalloc.h */,
+				B33FEBB8DA9FC650D8CD7420 /* workqueue.h */,
+			);
+			path = linux;
 			sourceTree = "<group>";
 		};
 		F8F9256D240972EE0088B8D5 /* linux */ = {
@@ -1532,19 +3149,23 @@
 			path = linux;
 			sourceTree = "<group>";
 		};
-		E2C02CA36143CD7E41E9AFA5 /* Modern Wi-Fi frontend */ = {
+		FF7B7F0E997CF928F07D53E8 /* tools */ = {
 			isa = PBXGroup;
 			children = (
-				DCF64BCD448F0C0719DD9131,
-				1609A38552302A3D45D6666F,
-				8FAB4E5DB5F79F637B6A1D80,
-				47ADF3F8BBEBE53EE3B01A23,
-				511E0B690B4B222E8418B477,
-				73BA20AE42ABF8F3111FEB4E,
-				01935F6CFD2C50362EA5817C,
-				81632BF798E8CCEBEEBAE982,
+				A17AC2C3545928522489AC01 /* awdl_discovery */,
+				2C0EEAD7C9DEBC3D417831D1 /* awdl_native */,
+				8816AD97F6F238DE23F351CC /* awdl_startup_probe */,
+				29A06F8770F1921E2723D636 /* identity_check */,
+				E61797BCFD54764678C3EBEA /* rtw89_coex */,
+				F91138F0F58EC07F0E1F2EEB /* collect_wifi_diagnostics.py */,
+				C3301F7B12BBBAD82F38990E /* read_sae_status.py */,
+				4D8A05DACF6ACDE7D6A2F7FA /* validate_rtw88_backend.py */,
+				F0D4F8C139075EF69E9E522B /* validate_rtw89_backend.py */,
+				211D363ACF06102DD75003D0 /* validate_sae_backend.py */,
+				0E97B66DD56A099A71E1C755 /* wire_rtw89_xcode.py */,
+				C6D92AC7AC2D9DB13D06C723 /* xcode_project.py */,
 			);
-			name = "Modern Wi-Fi frontend";
+			path = tools;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -3146,6 +4767,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				GIT_COMMIT = "";
+				USE_HEADERMAP = NO;
 				KERNEL_EXTENSION_HEADER_SEARCH_PATHS = "$(PROJECT_DIR)/MacKernelSDK/Headers";
 				KERNEL_FRAMEWORK_HEADERS = "$(PROJECT_DIR)/MacKernelSDK/Headers";
 				MACOSX_DEPLOYMENT_TARGET = 10.12;
@@ -3157,6 +4779,7 @@
 					"$(OTHER_CFLAGS)",
 				);
 				SDKROOT = macosx;
+				USER_HEADER_SEARCH_PATHS = "AirportRTW include/Airport include/ClientKit include/HAL rtw rtw80211 rtw80211/linux rtw80211/openbsd/crypto rtw80211/openbsd/net80211 rtw80211/openbsd/sys";
 			};
 			name = Debug;
 		};
@@ -3214,6 +4837,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				GIT_COMMIT = "";
+				USE_HEADERMAP = NO;
 				KERNEL_EXTENSION_HEADER_SEARCH_PATHS = "$(PROJECT_DIR)/MacKernelSDK/Headers";
 				KERNEL_FRAMEWORK_HEADERS = "$(PROJECT_DIR)/MacKernelSDK/Headers";
 				MACOSX_DEPLOYMENT_TARGET = 10.12;
@@ -3225,6 +4849,7 @@
 					"$(OTHER_CFLAGS)",
 				);
 				SDKROOT = macosx;
+				USER_HEADER_SEARCH_PATHS = "AirportRTW include/Airport include/ClientKit include/HAL rtw rtw80211 rtw80211/linux rtw80211/openbsd/crypto rtw80211/openbsd/net80211 rtw80211/openbsd/sys";
 			};
 			name = Release;
 		};
