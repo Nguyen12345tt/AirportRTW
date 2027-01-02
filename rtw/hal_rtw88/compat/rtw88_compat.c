@@ -1496,6 +1496,166 @@ bool rtw88_set_country_code(struct rtw_dev *dev, const char alpha2[2])
     return dev && airportrtw88_apply_country(dev->hw, alpha2, 2);
 }
 
+#include "../driver/ps.h"
+
+unsigned int airportrtw88_awdl_peer_capacity(struct ieee80211_hw *hw)
+{
+    struct rtw_dev *rtwdev = (hw && hw->priv) ? (struct rtw_dev *)hw->priv : NULL;
+    if (!rtwdev || !test_bit(RTW_FLAG_RUNNING, rtwdev->flags))
+        return 0;
+    return RTW_MAX_MAC_ID_NUM > 18 ? 16 : (RTW_MAX_MAC_ID_NUM > 2 ? RTW_MAX_MAC_ID_NUM - 2 : 0);
+}
+
+int airportrtw88_awdl_tx_drain(struct ieee80211_hw *hw)
+{
+    struct rtw_dev *rtwdev = (hw && hw->priv) ? (struct rtw_dev *)hw->priv : NULL;
+    unsigned int attempt;
+    if (!rtwdev || !hw->ops)
+        return -EINVAL;
+    if (!test_bit(RTW_FLAG_RUNNING, rtwdev->flags))
+        return -ENODEV;
+    if (hw->ops->flush && hw->queues > 0)
+        hw->ops->flush(hw, NULL, (u32)(BIT(hw->queues) - 1), false);
+    for (attempt = 0; attempt < 40; ++attempt) {
+        u32 sw_wp = 0, sw_rp = 0, qlen = 0;
+        u16 pkt_empty;
+        if (!test_bit(RTW_FLAG_RUNNING, rtwdev->flags))
+            return -ENODEV;
+        rtw88_get_be_ring_state(rtwdev, &sw_wp, &sw_rp, &qlen);
+        pkt_empty = rtw_read16(rtwdev, RTW88_DBG_REG_TXPKT_EMPTY);
+        if (qlen == 0 && (pkt_empty & 0x00ff) == 0x00ff)
+            return 0;
+        udelay(50);
+    }
+    return 0;
+}
+
+int airportrtw88_awdl_sta_add(struct ieee80211_hw *hw,
+                              struct ieee80211_vif *vif,
+                              struct ieee80211_sta *sta)
+{
+    struct rtw_dev *rtwdev = (hw && hw->priv) ? (struct rtw_dev *)hw->priv : NULL;
+    int ret;
+    if (!rtwdev || !vif || !sta)
+        return -EINVAL;
+    if (!test_bit(RTW_FLAG_RUNNING, rtwdev->flags))
+        return -ENODEV;
+    mutex_lock(&rtwdev->mutex);
+    rtw_leave_lps_deep(rtwdev);
+    ret = rtw_sta_add(rtwdev, sta, vif);
+    mutex_unlock(&rtwdev->mutex);
+    return ret;
+}
+
+int airportrtw88_awdl_sta_remove(struct ieee80211_hw *hw,
+                                 struct ieee80211_vif *vif,
+                                 struct ieee80211_sta *sta)
+{
+    struct rtw_dev *rtwdev = (hw && hw->priv) ? (struct rtw_dev *)hw->priv : NULL;
+    bool fw_exist;
+    if (!rtwdev || !vif || !sta)
+        return -EINVAL;
+    fw_exist = test_bit(RTW_FLAG_RUNNING, rtwdev->flags);
+    mutex_lock(&rtwdev->mutex);
+    if (fw_exist)
+        rtw_leave_lps_deep(rtwdev);
+    rtw_sta_remove(rtwdev, sta, fw_exist);
+    mutex_unlock(&rtwdev->mutex);
+    return 0;
+}
+
+int airportrtw88_awdl_enter_channel(struct ieee80211_hw *hw,
+                                    struct ieee80211_channel *target,
+                                    uint32_t *saved_rcr)
+{
+    struct rtw_dev *rtwdev = (hw && hw->priv) ? (struct rtw_dev *)hw->priv : NULL;
+    if (!rtwdev || !target || !saved_rcr)
+        return -EINVAL;
+    mutex_lock(&rtwdev->mutex);
+    if (!test_bit(RTW_FLAG_RUNNING, rtwdev->flags)) {
+        mutex_unlock(&rtwdev->mutex);
+        return -ENODEV;
+    }
+    if (test_bit(RTW_FLAG_SCANNING, rtwdev->flags)) {
+        mutex_unlock(&rtwdev->mutex);
+        return -EBUSY;
+    }
+    *saved_rcr = rtwdev->hal.rcr;
+    target->band = target->center_freq <= 2484 ? NL80211_BAND_2GHZ : NL80211_BAND_5GHZ;
+    hw->conf.chandef.chan = target;
+    hw->conf.chandef.width = NL80211_CHAN_WIDTH_20;
+    hw->conf.chandef.center_freq1 = target->center_freq;
+    hw->conf.chandef.center_freq2 = 0;
+    rtw_set_channel(rtwdev);
+    rtwdev->need_rfk = false;
+    /* Accept AWDL canonical-BSSID unicast (Port 1 MAC) and IPv6 multicast
+     * frames during the availability window, and force OFDM 6 Mbps for both
+     * multicast mDNS/ND and unicast AWDL data frames on 2.4/5 GHz. */
+    rtwdev->hal.rcr |= (BIT_AM | BIT_AAP);
+    rtwdev->hal.rcr &= ~(BIT_CBSSID_BCN | BIT_CBSSID_DATA);
+    rtw_write32(rtwdev, REG_RCR, rtwdev->hal.rcr);
+    rtwdev->dm_info.fix_rate = DESC_RATE6M;
+    mutex_unlock(&rtwdev->mutex);
+    return 0;
+}
+
+int airportrtw88_awdl_leave_channel(struct ieee80211_hw *hw,
+                                    struct ieee80211_vif *primary_vif,
+                                    struct ieee80211_channel *home_chan,
+                                    uint16_t home_width_mhz,
+                                    uint16_t home_center_freq,
+                                    const uint8_t *home_bssid,
+                                    bool associated,
+                                    uint32_t saved_rcr,
+                                    bool all_multicast,
+                                    bool awdl_discovery)
+{
+    struct rtw_dev *rtwdev = (hw && hw->priv) ? (struct rtw_dev *)hw->priv : NULL;
+    struct rtw_vif *rtwvif = primary_vif ? (struct rtw_vif *)primary_vif->drv_priv : NULL;
+    int drain_ret;
+    if (!rtwdev)
+        return -EINVAL;
+    drain_ret = airportrtw88_awdl_tx_drain(hw);
+    if (drain_ret && drain_ret != -ENODEV)
+        return drain_ret;
+    mutex_lock(&rtwdev->mutex);
+    if (!test_bit(RTW_FLAG_RUNNING, rtwdev->flags)) {
+        rtwdev->dm_info.fix_rate = 0xFF;
+        mutex_unlock(&rtwdev->mutex);
+        return -ENODEV;
+    }
+    rtwdev->dm_info.fix_rate = 0xFF;
+    if (home_chan) {
+        home_chan->band = home_chan->center_freq <= 2484 ? NL80211_BAND_2GHZ : NL80211_BAND_5GHZ;
+        hw->conf.chandef.chan = home_chan;
+        hw->conf.chandef.width = home_width_mhz == 80 ? NL80211_CHAN_WIDTH_80 :
+            home_width_mhz == 40 ? NL80211_CHAN_WIDTH_40 : NL80211_CHAN_WIDTH_20;
+        hw->conf.chandef.center_freq1 = home_center_freq ? home_center_freq : home_chan->center_freq;
+        hw->conf.chandef.center_freq2 = 0;
+        rtw_set_channel(rtwdev);
+        rtwdev->need_rfk = false;
+    }
+    if (associated && rtwvif && home_bssid) {
+        memcpy(rtwvif->bssid, home_bssid, ETH_ALEN);
+        rtw_vif_port_config(rtwdev, rtwvif, PORT_SET_BSSID);
+    }
+    rtwdev->hal.rcr = saved_rcr;
+    if (awdl_discovery) {
+        rtwdev->hal.rcr |= (BIT_AM | BIT_AAP);
+        rtwdev->hal.rcr &= ~(BIT_CBSSID_BCN | BIT_CBSSID_DATA);
+    } else {
+        rtwdev->hal.rcr &= ~BIT_AAP;
+        rtwdev->hal.rcr |= (BIT_CBSSID_BCN | BIT_CBSSID_DATA);
+        if (all_multicast)
+            rtwdev->hal.rcr |= BIT_AM;
+        else
+            rtwdev->hal.rcr &= ~BIT_AM;
+    }
+    rtw_write32(rtwdev, REG_RCR, rtwdev->hal.rcr);
+    mutex_unlock(&rtwdev->mutex);
+    return 0;
+}
+
 #endif /* !RTW89_MACOS */
 
 uint32_t rtw88_read_log(char *out_buf, uint32_t max_len)

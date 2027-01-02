@@ -12,6 +12,7 @@
 * GNU General Public License for more details.
 */
 #include "AirportRTW.hpp"
+#include "AirportLegacyAwdl.hpp"
 #include <HAL/RealtekHalFactory.hpp>
 
 #include <crypto/sha1.h>
@@ -413,6 +414,21 @@ bool AirportRTW::start(IOService *provider)
         releaseAll();
         return false;
     }
+    {
+        int awdlBootArg = 0;
+        OSBoolean *awdlProp = OSDynamicCast(OSBoolean, getProperty("RTWAwdlEnabled"));
+        fAwdlEnabled = (awdlProp != nullptr && awdlProp->isTrue());
+        if (PE_parse_boot_argn("rtwawdl", &awdlBootArg, sizeof(awdlBootArg)))
+            fAwdlEnabled = (awdlBootArg != 0);
+#if __IO80211_TARGET >= __MAC_13_0
+        if (fAwdlEnabled) {
+            if (RTWCore *core = OSDynamicCast(RTWCore, fHalService))
+                fLegacyAwdl = AirportLegacyAwdl::withController(this, core);
+        }
+#endif
+        setProperty("RTWAwdlEnabled", fAwdlEnabled);
+        setProperty("RTWAwdlSupported", legacyAwdlAvailable());
+    }
     if (!attachInterface((IONetworkInterface **)&fNetIf, true)) {
         XYLog("attach to interface fail\n");
         fHalService->detach(pciNub);
@@ -453,6 +469,8 @@ void AirportRTW::watchdogAction(IOTimerEventSource *timer)
     struct _ifnet *ifp = &fHalService->get80211Controller()->ic_ac.ac_if;
     if (ifp->if_watchdog)
         (*ifp->if_watchdog)(ifp);
+    if (fLegacyAwdl)
+        fLegacyAwdl->publishDiagnostics(this);
     watchdogTimer->setTimeoutMS(kWatchDogTimerPeriod);
 }
 
@@ -517,11 +535,37 @@ IOReturn AirportRTW::selectMedium(const IONetworkMedium *medium)
     return kIOReturnSuccess;
 }
 
+bool AirportRTW::legacyAwdlAvailable() const
+{
+#if __IO80211_TARGET >= __MAC_13_0
+    return fAwdlEnabled && fLegacyAwdl != nullptr && fLegacyAwdl->hardwareSupported();
+#else
+    return false;
+#endif
+}
+
+void AirportRTW::teardownLegacyAwdl(bool detachInterface)
+{
+    if (fLegacyAwdl) {
+        if (detachInterface)
+            fLegacyAwdl->close();
+        else
+            (void)fLegacyAwdl->setEnabled(false);
+    }
+    if (detachInterface && fAWDLInterface) {
+        IO80211VirtualInterface *vif = fAWDLInterface;
+        fAWDLInterface = NULL;
+        detachVirtualInterface(vif, true);
+        vif->release();
+    }
+}
+
 void AirportRTW::stop(IOService *provider)
 {
     XYLog("%s\n", __FUNCTION__);
     struct _ifnet *ifp = &fHalService->get80211Controller()->ic_ac.ac_if;
     super::stop(provider);
+    teardownLegacyAwdl(true);
     disableAdapter(fNetIf);
     setLinkStatus(kIONetworkLinkValid);
     fHalService->detach(pciNub);
@@ -582,6 +626,10 @@ setLinkStateGated(OSObject *target, void *arg0, void *arg1, void *arg2, void *ar
 
 void AirportRTW::releaseAll()
 {
+    if (fLegacyAwdl) {
+        fLegacyAwdl->close();
+        OSSafeReleaseNULL(fLegacyAwdl);
+    }
     if (fHalService) {
         fHalService->release();
         fHalService = NULL;
@@ -617,6 +665,10 @@ void AirportRTW::releaseAll()
 void AirportRTW::free()
 {
     XYLog("%s\n", __FUNCTION__);
+    if (fLegacyAwdl != NULL) {
+        fLegacyAwdl->close();
+        OSSafeReleaseNULL(fLegacyAwdl);
+    }
     if (fHalService != NULL) {
         fHalService->release();
         fHalService = NULL;
@@ -669,6 +721,8 @@ IOReturn AirportRTW::enableAdapter(IONetworkInterface *netif)
 
 void AirportRTW::disableAdapter(IONetworkInterface *netif)
 {
+    if (fLegacyAwdl)
+        (void)fLegacyAwdl->setEnabled(false);
     watchdogTimer->cancelTimeout();
     watchdogTimer->disable();
     fHalService->disable(netif);
@@ -750,6 +804,8 @@ IOReturn AirportRTW::outputStart(IONetworkInterface *interface, IOOptionBits opt
 
 UInt32 AirportRTW::outputPacket(mbuf_t m, void *param)
 {
+    if (param != NULL && param == fAWDLInterface && fLegacyAwdl)
+        return fLegacyAwdl->handleVirtualOutputPacket(m, fAWDLInterface);
 //    XYLog("%s\n", __FUNCTION__);
     IOReturn ret = kIOReturnOutputSuccess;
     struct _ifnet *ifp = &fHalService->get80211Controller()->ic_ac.ac_if;
@@ -1024,6 +1080,8 @@ void AirportRTW::setPowerStateOn()
     if (power_state && fHalService) {
         if (!(fHalService->get80211Controller()->ic_ac.ac_if.if_flags & IFF_RUNNING))
             enableAdapter(fNetIf);
+        if (fAWDLInterface && fLegacyAwdl && fLegacyAwdl->isOpen())
+            (void)fLegacyAwdl->setEnabled(true);
         if (fNetIf)
             fNetIf->postMessage(APPLE80211_M_POWER_CHANGED);
     }
@@ -1071,8 +1129,11 @@ enableFeature(IO80211FeatureCode code, void *data)
 int AirportRTW::
 outputActionFrame(OSObject *object, mbuf_t m)
 {
-    XYLog("%s len=%zu\n", __FUNCTION__, mbuf_len(m));
-    mbuf_freem(m);
+    if (fLegacyAwdl && (object == fAWDLInterface || fAWDLInterface != NULL))
+        return fLegacyAwdl->handleBpfActionOutput(m);
+    XYLog("%s len=%zu\n", __FUNCTION__, m ? mbuf_len(m) : 0);
+    if (m)
+        mbuf_freem(m);
     return 0;
 }
 
@@ -1088,6 +1149,11 @@ SInt32 AirportRTW::
 enableVirtualInterface(IO80211VirtualInterface *interface)
 {
     XYLog("%s interface=%s role=%d\n", __FUNCTION__, interface->getBSDName(), interface->getInterfaceRole());
+    if (interface && interface->getInterfaceRole() == APPLE80211_VIF_AWDL && fLegacyAwdl) {
+        IOReturn awdlRet = fLegacyAwdl->setEnabled(true);
+        if (awdlRet != kIOReturnSuccess)
+            return awdlRet;
+    }
     SInt32 ret = super::enableVirtualInterface(interface);
     if (!ret) {
 #if __IO80211_TARGET >= __MAC_13_0
@@ -1097,6 +1163,8 @@ enableVirtualInterface(IO80211VirtualInterface *interface)
         interface->postMessage(APPLE80211_M_LINK_CHANGED);
         return kIOReturnSuccess;
     }
+    if (interface && interface->getInterfaceRole() == APPLE80211_VIF_AWDL && fLegacyAwdl)
+        (void)fLegacyAwdl->setEnabled(false);
     return ret;
 }
 
@@ -1104,6 +1172,8 @@ SInt32 AirportRTW::
 disableVirtualInterface(IO80211VirtualInterface *interface)
 {
     XYLog("%s interface=%s role=%d\n", __FUNCTION__, interface->getBSDName(), interface->getInterfaceRole());
+    if (interface && interface->getInterfaceRole() == APPLE80211_VIF_AWDL && fLegacyAwdl)
+        (void)fLegacyAwdl->setEnabled(false);
     SInt32 ret = super::disableVirtualInterface(interface);
     if (!ret) {
         interface->setLinkState(kIO80211NetworkLinkDown, 0);
@@ -1116,6 +1186,26 @@ disableVirtualInterface(IO80211VirtualInterface *interface)
 IO80211VirtualInterface *AirportRTW::
 createVirtualInterface(ether_addr *ether, UInt role)
 {
+#if __IO80211_TARGET >= __MAC_13_0
+    if (role == APPLE80211_VIF_AWDL) {
+        if (!legacyAwdlAvailable() || !ether)
+            return NULL;
+        IO80211VirtualInterface *inf = new IO80211VirtualInterface;
+        if (!inf)
+            return NULL;
+        fAWDLInterface = inf;
+        fLegacyAwdl->bindInterface(inf);
+        if (!inf->init(this, ether, role, "awdl")) {
+            fLegacyAwdl->bindInterface(nullptr);
+            fAWDLInterface = NULL;
+            inf->release();
+            return NULL;
+        }
+        XYLog("%s Ventura AWDL role=%d succeed\n", __FUNCTION__, role);
+        return inf;
+    }
+    return super::createVirtualInterface(ether, role);
+#else
     if (role - 1 > 3)
         return super::createVirtualInterface(ether, role);
     IO80211VirtualInterface *inf = new IO80211VirtualInterface;
@@ -1128,12 +1218,12 @@ createVirtualInterface(ether_addr *ether, UInt role)
         }
     }
     return inf;
+#endif
 }
 
 int AirportRTW::
 bpfOutputPacket(OSObject *object, UInt dltType, mbuf_t m)
 {
-    XYLog("%s dltType=%d\n", __FUNCTION__, dltType);
     if (dltType == DLT_IEEE802_11_RADIO || dltType == DLT_IEEE802_11)
         return bpfOutput80211Radio(object, m);
     if (dltType == DLT_RAW)
@@ -1143,22 +1233,11 @@ bpfOutputPacket(OSObject *object, UInt dltType, mbuf_t m)
 }
 
 void AirportRTW::
-requestPacketTx(void *object, UInt )
+requestPacketTx(void *object, UInt mask)
 {
-    UInt32 ret;
-    struct TxPacketRequest request;
     if (object == NULL)
         return;
     IO80211VirtualInterface *interface = OSDynamicCast(IO80211VirtualInterface, (OSObject *)object);
-    if (interface) {
-        memset(&request, 0, sizeof(request));
-        if (interface->getInterfaceRole() == APPLE80211_VIF_AWDL) {
-//            interface->dequeueTxPackets(&request);
-//
-//            ret = outputPacket(NULL, interface);
-//            if (ret == kIOReturnSuccess) {
-//                interface->reportTransmitStatus(NULL, ret, NULL);
-//            }
-        }
-    }
+    if (interface && interface->getInterfaceRole() == APPLE80211_VIF_AWDL && fLegacyAwdl)
+        fLegacyAwdl->handlePacketTxRequest(interface, (uint32_t)mask);
 }

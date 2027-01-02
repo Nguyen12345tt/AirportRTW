@@ -8,6 +8,7 @@
 //
 
 #include "AirportRTW.hpp"
+#include "AirportLegacyAwdl.hpp"
 #include <sys/_netstat.h>
 
 extern IOCommandGate *_fCommandGate;
@@ -218,6 +219,11 @@ IOReturn AirportRTW::
 getSSID(OSObject *object,
                         struct apple80211_ssid_data *sd)
 {
+    if (object != NULL && object == fAWDLInterface) {
+        memset(sd, 0, sizeof(*sd));
+        sd->version = APPLE80211_VERSION;
+        return kIOReturnSuccess;
+    }
     struct ieee80211com * ic = fHalService->get80211Controller();
     if (ic->ic_state == IEEE80211_S_RUN) {
         memset(sd, 0, sizeof(*sd));
@@ -383,6 +389,15 @@ IOReturn AirportRTW::
 getCHANNEL(OSObject *object,
                            struct apple80211_channel_data *cd)
 {
+    if (object != NULL && object == fAWDLInterface && fLegacyAwdl) {
+        apple80211_channel awdlChan {};
+        if (fLegacyAwdl->currentChannel(awdlChan)) {
+            memset(cd, 0, sizeof(apple80211_channel_data));
+            cd->version = APPLE80211_VERSION;
+            cd->channel = awdlChan;
+            return kIOReturnSuccess;
+        }
+    }
     struct ieee80211com * ic = fHalService->get80211Controller();
     if (ic->ic_state == IEEE80211_S_RUN) {
         memset(cd, 0, sizeof(apple80211_channel_data));
@@ -707,7 +722,11 @@ getCARD_CAPABILITIES(OSObject *object,
     cd->version = APPLE80211_VERSION;
     cd->capabilities[2] = 0xFF; // BURST, WME, SHORT_GI_40MHZ, SHORT_GI_20MHZ, WOW, TSN, ?, ?
     cd->capabilities[3] = 0x2B;
+#if __IO80211_TARGET >= __MAC_13_0
+    cd->capabilities[4] = legacyAwdlAvailable() ? 0xAD : 0xAC;
+#else
     cd->capabilities[4] = 0xAD;
+#endif
     cd->capabilities[5] = 0x80;//isCntryDefaultSupported
     cd->capabilities[5] |= 0x0C;
     cd->capabilities[6] = (
@@ -729,6 +748,10 @@ getSTATE(OSObject *object,
 {
     memset(sd, 0, sizeof(*sd));
     sd->version = APPLE80211_VERSION;
+    if (object != NULL && object == fAWDLInterface && fLegacyAwdl) {
+        sd->state = fLegacyAwdl->isEnabled() ? APPLE80211_S_RUN : APPLE80211_S_INIT;
+        return kIOReturnSuccess;
+    }
     sd->state = fHalService->get80211Controller()->ic_state;
     return kIOReturnSuccess;
 }
@@ -1616,9 +1639,55 @@ getSCAN_RESULT(OSObject *object, struct apple80211_scan_result **sr)
 IOReturn AirportRTW::
 setVIRTUAL_IF_CREATE(OSObject *object, struct apple80211_virt_if_create_data* data)
 {
-    // From Ventura, the virtual interface sequence has channged, now temporary disabled the virtual interface creation because it is no functionality. This fix the issue of delaying start time of associating to AP.
 #if __IO80211_TARGET >= __MAC_13_0
-    return kIOReturnUnsupported;
+    if (!data || data->role != APPLE80211_VIF_AWDL || !legacyAwdlAvailable())
+        return kIOReturnUnsupported;
+    if ((data->mac[0] & 1) != 0)
+        return kIOReturnBadArgument;
+    uint8_t macBits = 0;
+    for (int i = 0; i < 6; ++i)
+        macBits |= data->mac[i];
+    if (!macBits)
+        return kIOReturnBadArgument;
+
+    if (fAWDLInterface != NULL) {
+        const char *existingName = fAWDLInterface->getBSDName();
+        strlcpy((char *)data->bsd_name,
+                (existingName && existingName[0]) ? existingName : "awdl0",
+                sizeof(data->bsd_name));
+        return kIOReturnSuccess;
+    }
+
+    setProperty("RTWAwdlCreateStage", "prepare-radio");
+    IOReturn prep = fLegacyAwdl->prepareRadio(data->mac);
+    if (prep != kIOReturnSuccess) {
+        setProperty("RTWAwdlCreateStage", "prepare-radio-failed");
+        return prep;
+    }
+
+    struct ether_addr addr;
+    memcpy(addr.octet, data->mac, 6);
+    IO80211VirtualInterface *vif = NULL;
+    setProperty("RTWAwdlCreateStage", "attach-vif");
+    if (!attachVirtualInterface(&vif, &addr, data->role, true) || vif == NULL) {
+        fLegacyAwdl->close();
+        fAWDLInterface = NULL;
+        setProperty("RTWAwdlCreateStage", "attach-vif-failed");
+        return kIOReturnError;
+    }
+
+    fAWDLInterface = vif;
+    fLegacyAwdl->bindInterface(vif);
+    vif->setEnabledBySystem(true);
+    const char *bsdName = vif->getBSDName();
+    strlcpy((char *)data->bsd_name,
+            (bsdName && bsdName[0]) ? bsdName : "awdl0",
+            sizeof(data->bsd_name));
+    setProperty("RTWAwdlCreateStage", "ready");
+    setProperty("RTWAwdlInterfaceReady", true);
+    setProperty("RTWAwdlBSDName", (const char *)data->bsd_name);
+    XYLog("%s Ventura awdl interface created: %s\n", __FUNCTION__, (const char *)data->bsd_name);
+    return kIOReturnSuccess;
 #else
     struct ether_addr addr;
     struct apple80211_channel chann;
@@ -1664,8 +1733,14 @@ setVIRTUAL_IF_CREATE(OSObject *object, struct apple80211_virt_if_create_data* da
 IOReturn AirportRTW::
 setVIRTUAL_IF_DELETE(OSObject *object, struct apple80211_virt_if_delete_data *data)
 {
-    XYLog("%s bsd_name=%s\n", __FUNCTION__, data->bsd_name);
-    //TODO find vif according to the bsd_name
+    XYLog("%s bsd_name=%s\n", __FUNCTION__, data ? (const char *)data->bsd_name : "(null)");
+    if (fAWDLInterface != NULL &&
+        (object == fAWDLInterface ||
+         (data != NULL && strncmp((const char *)data->bsd_name, "awdl", 4) == 0))) {
+        teardownLegacyAwdl(true);
+        setProperty("RTWAwdlInterfaceReady", false);
+        return kIOReturnSuccess;
+    }
     IO80211VirtualInterface *vif = OSDynamicCast(IO80211VirtualInterface, object);
     if (vif == NULL)
         return kIOReturnError;

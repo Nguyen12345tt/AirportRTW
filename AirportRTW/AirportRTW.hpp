@@ -26,6 +26,8 @@
 
 #include "AirportRTWInterface.hpp"
 
+class AirportLegacyAwdl;
+
 enum
 {
     kPowerStateOff = 0,
@@ -102,6 +104,8 @@ public:
     static void eventHandler(struct ieee80211com *, int, void *);
     IOReturn enableAdapter(IONetworkInterface *netif);
     void disableAdapter(IONetworkInterface *netif);
+    bool legacyAwdlAvailable() const;
+    void teardownLegacyAwdl(bool detachInterface);
     
     //IO80211
     virtual IOReturn getHardwareAddressForInterface(IO80211Interface* netif,
@@ -271,7 +275,9 @@ public:
     
     IO80211P2PInterface *fP2PDISCInterface;
     IO80211P2PInterface *fP2PGOInterface;
-    IO80211P2PInterface *fAWDLInterface;
+    IO80211VirtualInterface *fAWDLInterface;
+    AirportLegacyAwdl *fLegacyAwdl {nullptr};
+    bool fAwdlEnabled {false};
     
     //AWDL
     uint8_t *syncFrameTemplate;

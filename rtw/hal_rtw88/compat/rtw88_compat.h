@@ -345,6 +345,28 @@ void rtw88_remove_sta(struct ieee80211_sta *sta);
 void rtw88_register_sta(struct ieee80211_sta *sta);
 void rtw88_unregister_sta(void);
 
+unsigned int airportrtw88_awdl_peer_capacity(struct ieee80211_hw *hw);
+int airportrtw88_awdl_tx_drain(struct ieee80211_hw *hw);
+int airportrtw88_awdl_sta_add(struct ieee80211_hw *hw,
+                              struct ieee80211_vif *vif,
+                              struct ieee80211_sta *sta);
+int airportrtw88_awdl_sta_remove(struct ieee80211_hw *hw,
+                                 struct ieee80211_vif *vif,
+                                 struct ieee80211_sta *sta);
+int airportrtw88_awdl_enter_channel(struct ieee80211_hw *hw,
+                                    struct ieee80211_channel *target,
+                                    uint32_t *saved_rcr);
+int airportrtw88_awdl_leave_channel(struct ieee80211_hw *hw,
+                                    struct ieee80211_vif *primary_vif,
+                                    struct ieee80211_channel *home_chan,
+                                    uint16_t home_width_mhz,
+                                    uint16_t home_center_freq,
+                                    const uint8_t *home_bssid,
+                                    bool associated,
+                                    uint32_t saved_rcr,
+                                    bool all_multicast,
+                                    bool awdl_discovery);
+
 /*
  * A-MPDU BlockAck hardware setup.
  *

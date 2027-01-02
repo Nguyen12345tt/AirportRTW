@@ -364,6 +364,82 @@ uint32_t RTWCore88::getTxQueueSize()
     return kRtw88TxQueueSize;
 }
 
+RTWAwdl::RadioState RTWCore88::awdlRadioState() const
+{
+    auto state = rtw88LinuxAwdlRadioState(&linuxContext);
+    const auto &ic = sc.sc_ic;
+    if (ic.ic_state == IEEE80211_S_RUN && (ic.ic_flags & IEEE80211_F_RSNON) &&
+        (!ic.ic_bss || !ic.ic_bss->ni_port_valid)) {
+        state.ready = false;
+        state.frequency = 0;
+        state.blockers |= RTW_AWDL_RADIO_PRIMARY_NOT_AUTHORIZED;
+    } else if (ic.ic_state == IEEE80211_S_AUTH || ic.ic_state == IEEE80211_S_ASSOC ||
+               bgScanActive || (sc.sc_flags & RTW88_FLAG_SCANNING)) {
+        state.ready = false;
+        state.frequency = 0;
+        state.blockers |= RTW_AWDL_RADIO_SCANNING;
+    }
+    return state;
+}
+
+bool RTWCore88::prepareAwdlRadio()
+{
+    const auto &ic = sc.sc_ic;
+    if (ic.ic_state == IEEE80211_S_AUTH || ic.ic_state == IEEE80211_S_ASSOC ||
+        bgScanActive || (sc.sc_flags & RTW88_FLAG_SCANNING))
+        return false;
+    if (ic.ic_state == IEEE80211_S_RUN) {
+        const auto *node = ic.ic_bss;
+        if (!node) return false;
+        const bool authorized = !(ic.ic_flags & IEEE80211_F_RSNON) || node->ni_port_valid;
+        if (!rtw88LinuxSetStationAuthorized(&linuxContext, node->ni_bssid, authorized) || !authorized)
+            return false;
+    }
+    const auto state = awdlRadioState();
+    return state.ready && state.frequency && !state.recoveryRequired;
+}
+
+bool RTWCore88::awdlChannelAllowed(uint16_t frequency) const
+{
+    return rtw88LinuxAwdlChannelAllowed(&linuxContext, frequency);
+}
+
+RTWAwdl::RadioReservation RTWCore88::reserveAwdlRadio(uint16_t frequency, uint32_t durationMs)
+{
+    const auto &ic = sc.sc_ic;
+    if (ic.ic_state == IEEE80211_S_AUTH || ic.ic_state == IEEE80211_S_ASSOC ||
+        bgScanActive || (sc.sc_flags & RTW88_FLAG_SCANNING))
+        return RTWAwdl::RadioReservation::Rejected;
+    if (ic.ic_state == IEEE80211_S_RUN) {
+        const auto *node = ic.ic_bss;
+        if (!node) return RTWAwdl::RadioReservation::Rejected;
+        const bool authorized = !(ic.ic_flags & IEEE80211_F_RSNON) || node->ni_port_valid;
+        if (!rtw88LinuxSetStationAuthorized(&linuxContext, node->ni_bssid, authorized) || !authorized)
+            return RTWAwdl::RadioReservation::Rejected;
+    }
+    return rtw88LinuxAwdlReserveRadio(&linuxContext, frequency, durationMs);
+}
+
+bool RTWCore88::restoreAwdlRadio()
+{
+    return rtw88LinuxAwdlRestore(&linuxContext) == 0;
+}
+
+uint32_t RTWCore88::awdlPeerCapacity() const
+{
+    return rtw88LinuxAwdlPeerCapacity(&linuxContext);
+}
+
+RTWAwdl::PeerResult RTWCore88::setAwdlPeer(const uint8_t address[6], bool add)
+{
+    return rtw88LinuxAwdlSetPeer(&linuxContext, address, add);
+}
+
+bool RTWCore88::quiesceAwdlInterface()
+{
+    return rtw88LinuxAwdlQuiesce(&linuxContext);
+}
+
 bool RTWCore88::addAwdlInterface(const uint8_t mac[6])
 {
     return rtw88LinuxAwdlAddInterface(&linuxContext, mac);
@@ -383,6 +459,12 @@ bool RTWCore88::transmitAwdlAction(const uint8_t *frame, size_t length,
                                       uint16_t frequency)
 {
     return rtw88LinuxAwdlTransmitAction(&linuxContext, frame, length, frequency);
+}
+
+bool RTWCore88::transmitAwdlData(const uint8_t *frame, size_t length,
+                                 uint16_t frequency, uint64_t deadlineUs)
+{
+    return rtw88LinuxAwdlTransmitData(&linuxContext, frame, length, frequency, deadlineUs);
 }
 
 void RTWCore88::clearScanningFlags()
@@ -931,6 +1013,9 @@ int RTWCore88::bgscanStart(struct ieee80211com *ic)
     if (!(sc->sc_flags & RTW88_FLAG_ENABLED) ||
         (sc->sc_flags & RTW88_FLAG_SCANNING) ||
         owner->bgScanActive || !owner->bgScanTimer ||
+        owner->linuxContext.awdlTxGate.isPaused() ||
+        owner->linuxContext.awdlOnChannel ||
+        owner->linuxContext.awdlRecovery ||
         ic->ic_state != IEEE80211_S_RUN ||
         !ic->ic_bss || !ic->ic_bss->ni_chan ||
         ic->ic_bss->ni_chan == IEEE80211_CHAN_ANYC)
@@ -1110,7 +1195,8 @@ void RTWCore88::start(struct _ifnet *ifp)
     struct ieee80211com *ic = &sc->sc_ic;
 
     for (;;) {
-        if (!rtw88LinuxTxAvailable(&owner->linuxContext)) {
+        RTWAwdl::TxGuard submission(owner->linuxContext.awdlTxGate);
+        if (!submission || !rtw88LinuxTxAvailable(&owner->linuxContext)) {
             __sync_fetch_and_add(&owner->txBackpressureCount, 1);
             ifq_set_oactive(&ifp->if_snd);
             break;

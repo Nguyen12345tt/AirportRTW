@@ -906,6 +906,12 @@
 		FF4DD01C60B0B5021D351646 /* AirportRTWAwdlDatapath.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 1B3318FB182330B71FDE681F; };
 		C099FADF2F390AD3758AA39E /* AirportRTWAwdlActionInput.cpp in Sources */ = {isa = PBXBuildFile; fileRef = A8C8175392980D8E90CA5604; };
 		8B6D7AD132E15CD0FD31BA5D /* AirportRTWAwdlInterface.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C133DA685EE7E488E62A607D; };
+		28D9C843CF30434A400DAC16 /* AirportLegacyAwdl.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 3DD674479596677F4706C40E /* AirportLegacyAwdl.cpp */; };
+		093941063047F97730F8AADA /* AirportLegacyAwdl.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 3DD674479596677F4706C40E /* AirportLegacyAwdl.cpp */; };
+		52CECCB526FEB265843221A5 /* AirportLegacyAwdl.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 3DD674479596677F4706C40E /* AirportLegacyAwdl.cpp */; };
+		4D2BA68200991084BED70B63 /* AirportLegacyAwdl.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 3DD674479596677F4706C40E /* AirportLegacyAwdl.cpp */; };
+		3385C2EFDD74874AF21B3C4A /* AirportLegacyAwdl.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 3DD674479596677F4706C40E /* AirportLegacyAwdl.cpp */; };
+		AFA0FD68EC07D2B0370546AD /* AirportLegacyAwdl.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 3DD674479596677F4706C40E /* AirportLegacyAwdl.cpp */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -1117,6 +1123,7 @@
 		3DB821C9C38AE5197B546D71 /* ecp_internal_alt.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ecp_internal_alt.h; sourceTree = "<group>"; };
 		3DBF5C1025071514A9C822D9 /* coex.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = coex.c; sourceTree = "<group>"; };
 		3DC2432489AE95CF24243115 /* rtw8922ae.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8922ae.c; sourceTree = "<group>"; };
+		3DD674479596677F4706C40E /* AirportLegacyAwdl.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = AirportLegacyAwdl.cpp; sourceTree = "<group>"; };
 		3EB360974A45A7CACD20BE7B /* rtw8852bt_rfk_table.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = rtw8852bt_rfk_table.c; sourceTree = "<group>"; };
 		3F83AC50EEDFF0F7E9E3A65D /* efuse.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = efuse.h; sourceTree = "<group>"; };
 		400E940684AB5D1283A2DE6E /* rtw8821c_table.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rtw8821c_table.h; sourceTree = "<group>"; };
@@ -1152,6 +1159,7 @@
 		4AA5114EA2528746D0FFE0D6 /* UPSTREAM.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = UPSTREAM.md; sourceTree = "<group>"; };
 		4B9CC0ACD3032C6E1EC6FA49 /* hex.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = hex.h; sourceTree = "<group>"; };
 		4BE9F1BA7C0A562122EB1D4C /* mac_be.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = mac_be.c; path = "rtw/hal_rtw89/driver/mac_be.c"; sourceTree = SOURCE_ROOT; };
+		4C51B5E8C39CF31AAD4D6B6A /* rtw_legacy_awdl_ventura_abi_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw_legacy_awdl_ventura_abi_test.py; sourceTree = "<group>"; };
 		4CF472C9D17F09D90E10B9BA /* rtw_awdl_linux_action_tx_test.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = rtw_awdl_linux_action_tx_test.cpp; sourceTree = "<group>"; };
 		4D8A05DACF6ACDE7D6A2F7FA /* validate_rtw88_backend.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = validate_rtw88_backend.py; sourceTree = "<group>"; };
 		4D993C86777EE39A82C34298 /* sar.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = sar.c; sourceTree = "<group>"; };
@@ -1263,6 +1271,7 @@
 		7C331AC94BC6E0A0D09F9F36 /* rtw89_os_country_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw89_os_country_test.py; sourceTree = "<group>"; };
 		7CD93C7603289160BBA61831 /* sdio_func.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sdio_func.h; sourceTree = "<group>"; };
 		7CD996E6D007D059E9D12765 /* AWDL_DATA_RECEIVE.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = AWDL_DATA_RECEIVE.md; sourceTree = "<group>"; };
+		7D2D1CEAB422B18EEBBD52BF /* AirportLegacyAwdl.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = AirportLegacyAwdl.hpp; sourceTree = "<group>"; };
 		7E0BE992D9CB2A398C5BEBD9 /* RTWAwdlDataReceive.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlDataReceive.hpp; sourceTree = "<group>"; };
 		7EF80BB5E7782AA9A5CF764D /* regd.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = regd.c; sourceTree = "<group>"; };
 		7F09E19B0191F0C3207B4A31 /* .gitattributes */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = ".gitattributes"; sourceTree = "<group>"; };
@@ -1347,6 +1356,7 @@
 		A281F386EBBF0B67142AE018 /* RTW88_PORT.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = RTW88_PORT.md; sourceTree = "<group>"; };
 		A2CD7099D486FCB2914D2F7C /* RTWAwdlNativeEvents.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = RTWAwdlNativeEvents.hpp; sourceTree = "<group>"; };
 		A2FDB1A7340863F5DA3F3C7C /* iphone-v9-psf.bin */ = {isa = PBXFileReference; lastKnownFileType = archive.macbinary; path = "iphone-v9-psf.bin"; sourceTree = "<group>"; };
+		A39C9507B16FA3036AF3D4FB /* rtw88_awdl_bridge_test.py */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.python; path = rtw88_awdl_bridge_test.py; sourceTree = "<group>"; };
 		A3B0AEFC852BE8B8E4F2517B /* Rtw89LinuxBridge.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = Rtw89LinuxBridge.cpp; path = "rtw/hal_rtw89/Rtw89LinuxBridge.cpp"; sourceTree = SOURCE_ROOT; };
 		A40F48ACECABD5976AA978D7 /* collect-coex.command */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.sh; path = "collect-coex.command"; sourceTree = "<group>"; };
 		A49FD43B562B045ACA422A34 /* scan.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = scan.swift; sourceTree = "<group>"; };
@@ -2205,6 +2215,7 @@
 			children = (
 				AD778C0AB334F6AF9DBD27EE /* fixtures */,
 				478D1E0B4D626CDC2211B8FD /* host */,
+				A39C9507B16FA3036AF3D4FB /* rtw88_awdl_bridge_test.py */,
 				2EC3170E790E802475CB113C /* rtw88_bluetooth_coex_test.py */,
 				A9D302F99C748A04B84FC107 /* rtw88_connected_bgscan_test.py */,
 				8EEDCBC01A5C31B40124E5E7 /* rtw88_country_test.py */,
@@ -2272,6 +2283,7 @@
 				D65A996ED9AD53170927F334 /* rtw_he_writer_test.py */,
 				27271F3CA38EB51E365F09B8 /* rtw_identity_getter_test.py */,
 				CE9173BDFACEA1287F683CBC /* rtw_join_order_test.py */,
+				4C51B5E8C39CF31AAD4D6B6A /* rtw_legacy_awdl_ventura_abi_test.py */,
 				360E4B61D10DE0454B044505 /* rtw_legacy_rsn_pmf_test.py */,
 				9C6B9CF54359F06AF69EAA24 /* rtw_locale_cache_test.py */,
 				65FFF7A9220C6982A6A5B698 /* rtw_locale_test.py */,
@@ -2945,6 +2957,8 @@
 			children = (
 				88C66034D32F8048BB0558F3 /* WCL */,
 				F89B6BE025022FC7000F77FF /* AirportAWDL.cpp */,
+				3DD674479596677F4706C40E /* AirportLegacyAwdl.cpp */,
+				7D2D1CEAB422B18EEBBD52BF /* AirportLegacyAwdl.hpp */,
 				F883EC1F266F43F200EA018C /* AirportRTW-Monterey-Info.plist */,
 				7597E10A81D4D51FA52DBDE9 /* AirportRTW-Sonoma-Info.plist */,
 				F89B6BBD25021C9C000F77FF /* AirportRTW.cpp */,
@@ -4074,6 +4088,7 @@
 				35CBE6B1251CB89700435CBC /* AirportSTAIOCTL.cpp in Sources */,
 				35CBE6B2251CB89700435CBC /* AirportRTW.cpp in Sources */,
 				35CBE6B3251CB89700435CBC /* AirportVirtualIOCTL.cpp in Sources */,
+				28D9C843CF30434A400DAC16 /* AirportLegacyAwdl.cpp in Sources */,
 				35CBE6B4251CB89700435CBC /* AirportAWDL.cpp in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -4143,6 +4158,7 @@
 				35CBE71B251CB8BF00435CBC /* AirportSTAIOCTL.cpp in Sources */,
 				35CBE71C251CB8BF00435CBC /* AirportRTW.cpp in Sources */,
 				35CBE71D251CB8BF00435CBC /* AirportVirtualIOCTL.cpp in Sources */,
+				093941063047F97730F8AADA /* AirportLegacyAwdl.cpp in Sources */,
 				35CBE71E251CB8BF00435CBC /* AirportAWDL.cpp in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -4212,6 +4228,7 @@
 				35CBE786251CB8CA00435CBC /* AirportSTAIOCTL.cpp in Sources */,
 				35CBE787251CB8CA00435CBC /* AirportRTW.cpp in Sources */,
 				35CBE788251CB8CA00435CBC /* AirportVirtualIOCTL.cpp in Sources */,
+				52CECCB526FEB265843221A5 /* AirportLegacyAwdl.cpp in Sources */,
 				35CBE789251CB8CA00435CBC /* AirportAWDL.cpp in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -4282,6 +4299,7 @@
 				F897ED0E266EFF93005EE8F7 /* AirportSTAIOCTL.cpp in Sources */,
 				F897ED0F266EFF93005EE8F7 /* AirportRTW.cpp in Sources */,
 				F897ED10266EFF93005EE8F7 /* AirportVirtualIOCTL.cpp in Sources */,
+				4D2BA68200991084BED70B63 /* AirportLegacyAwdl.cpp in Sources */,
 				F897ED11266EFF93005EE8F7 /* AirportAWDL.cpp in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -4351,6 +4369,7 @@
 				F89B6BDD25022F8C000F77FF /* AirportSTAIOCTL.cpp in Sources */,
 				F89B6BBE25021C9C000F77FF /* AirportRTW.cpp in Sources */,
 				F89B6BDF25022FB5000F77FF /* AirportVirtualIOCTL.cpp in Sources */,
+				3385C2EFDD74874AF21B3C4A /* AirportLegacyAwdl.cpp in Sources */,
 				F89B6BE125022FC7000F77FF /* AirportAWDL.cpp in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -4421,6 +4440,7 @@
 				F8AE654E285471560085B4CF /* AirportSTAIOCTL.cpp in Sources */,
 				F8AE654F285471560085B4CF /* AirportRTW.cpp in Sources */,
 				F8AE6550285471560085B4CF /* AirportVirtualIOCTL.cpp in Sources */,
+				AFA0FD68EC07D2B0370546AD /* AirportLegacyAwdl.cpp in Sources */,
 				F8AE6551285471560085B4CF /* AirportAWDL.cpp in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

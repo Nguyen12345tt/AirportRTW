@@ -7,6 +7,7 @@
 //
 
 #include "AirportRTW.hpp"
+#include "AirportLegacyAwdl.hpp"
 
 
 SInt32 AirportRTW::
@@ -137,8 +138,23 @@ apple80211VirtualRequest(UInt request_type, int request_number, IO80211VirtualIn
         case APPLE80211_IOC_P2P_GO_CONF:
             IOCTL_SET(request_type, P2P_GO_CONF, apple80211_p2p_go_conf_data);
             break;
+        case APPLE80211_IOC_PEER_CACHE_CONTROL:
+        case APPLE80211_IOC_AWDL_OOB_REQUEST:
+        case APPLE80211_IOC_AWDL_ELECTION_PARAMS:
+        case APPLE80211_IOC_AWDL_DEVICE_CAPABILITIES:
+        case APPLE80211_IOC_AWDL_AWDL_ADVERTISERS:
+            if (fLegacyAwdl && fLegacyAwdl->isOpen())
+                ret = fLegacyAwdl->handleGenericIoctl(request_number, request_type == SIOCSA80211, data);
+            break;
         default:
         unhandled:
+            if (fLegacyAwdl && fLegacyAwdl->isOpen()) {
+                IOReturn gen = fLegacyAwdl->handleGenericIoctl(request_number, request_type == SIOCSA80211, data);
+                if (gen != kIOReturnUnsupported) {
+                    ret = gen;
+                    break;
+                }
+            }
             if (!ml_at_interrupt_context())
                 XYLog("%s Unhandled IOCTL %s (%d) %s\n", __FUNCTION__, IOCTL_NAMES[request_number >= ARRAY_SIZE(IOCTL_NAMES) ? 0: request_number],
                       request_number, request_type == SIOCGA80211 ? "get" : (request_type == SIOCSA80211 ? "set" : "other"));
@@ -151,6 +167,8 @@ apple80211VirtualRequest(UInt request_type, int request_number, IO80211VirtualIn
 IOReturn AirportRTW::
 setAWDL_PEER_TRAFFIC_REGISTRATION(OSObject *object, struct apple80211_awdl_peer_traffic_registration *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->setPeerTrafficRegistration(data);
     char name[255];
     if (data->name_len > 0 && data->name_len < 255) {
         bzero(name, 255);
@@ -172,6 +190,8 @@ setAWDL_PEER_TRAFFIC_REGISTRATION(OSObject *object, struct apple80211_awdl_peer_
 IOReturn AirportRTW::
 getAWDL_PEER_TRAFFIC_REGISTRATION(OSObject *object, struct apple80211_awdl_peer_traffic_registration *)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->getPeerTrafficRegistration();
     XYLog("%s\n", __FUNCTION__);
     if (fAWDLInterface)
         return 45;
@@ -181,6 +201,8 @@ getAWDL_PEER_TRAFFIC_REGISTRATION(OSObject *object, struct apple80211_awdl_peer_
 IOReturn AirportRTW::
 setAWDL_ELECTION_METRIC(OSObject *object, struct apple80211_awdl_election_metric *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->setElectionMetric(data);
     XYLog("%s metric=%d\n", __FUNCTION__, data->metric);
     return kIOReturnSuccess;
 }
@@ -188,6 +210,8 @@ setAWDL_ELECTION_METRIC(OSObject *object, struct apple80211_awdl_election_metric
 IOReturn AirportRTW::
 getAWDL_ELECTION_METRIC(OSObject *object, struct apple80211_awdl_election_metric *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->getElectionMetric(data);
     XYLog("%s\n", __FUNCTION__);
     return kIOReturnError;
 }
@@ -195,6 +219,8 @@ getAWDL_ELECTION_METRIC(OSObject *object, struct apple80211_awdl_election_metric
 IOReturn AirportRTW::
 getSYNC_ENABLED(OSObject *object, struct apple80211_awdl_sync_enabled *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->getSyncEnabled(data);
     XYLog("%s\n", __FUNCTION__);
     data->version = APPLE80211_VERSION;
     data->enabled = this->awdlSyncEnable;
@@ -205,6 +231,8 @@ getSYNC_ENABLED(OSObject *object, struct apple80211_awdl_sync_enabled *data)
 IOReturn AirportRTW::
 setSYNC_ENABLED(OSObject *object, struct apple80211_awdl_sync_enabled *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->setSyncEnabled(data);
     XYLog("%s sync_enabled=%d\n", __FUNCTION__, data->enabled);
     this->awdlSyncEnable = data->enabled;
     return kIOReturnSuccess;
@@ -213,6 +241,8 @@ setSYNC_ENABLED(OSObject *object, struct apple80211_awdl_sync_enabled *data)
 IOReturn AirportRTW::
 getSYNC_FRAME_TEMPLATE(OSObject *object, struct apple80211_awdl_sync_frame_template *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->getSyncFrameTemplate(data);
     XYLog("%s\n", __FUNCTION__);
     if (syncFrameTemplate == NULL || syncFrameTemplateLength == 0)
         return kIOReturnError;
@@ -225,6 +255,8 @@ getSYNC_FRAME_TEMPLATE(OSObject *object, struct apple80211_awdl_sync_frame_templ
 IOReturn AirportRTW::
 setSYNC_FRAME_TEMPLATE(OSObject *object, struct apple80211_awdl_sync_frame_template *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->setSyncFrameTemplate(data);
     XYLog("%s payload_len=%d\n", __FUNCTION__, data->payload_len);
     if (data->payload_len <= 0)
         return kIOReturnError;
@@ -263,6 +295,8 @@ getAWDL_VHT_CAPABILITY(OSObject *object, struct apple80211_vht_capability *data)
 IOReturn AirportRTW::
 getAWDL_BSSID(OSObject *object, struct apple80211_awdl_bssid *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->getBssid(data);
     XYLog("%s\n", __FUNCTION__);
     data->version = APPLE80211_VERSION;
     memcpy(data->bssid, awdlBSSID, 6);
@@ -272,6 +306,8 @@ getAWDL_BSSID(OSObject *object, struct apple80211_awdl_bssid *data)
 IOReturn AirportRTW::
 setAWDL_BSSID(OSObject *object, struct apple80211_awdl_bssid *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->setBssid(data);
     XYLog("%s bssid=%s unk_mac=%s\n", __FUNCTION__, ether_sprintf(data->bssid), ether_sprintf(data->unk_mac));
     memcpy(awdlBSSID, data->bssid, 6);
     return kIOReturnSuccess;
@@ -302,6 +338,8 @@ getCHANNELS_INFO(OSObject *object, struct apple80211_channels_info *data)
 IOReturn AirportRTW::
 getAWDL_ELECTION_ID(OSObject *object, struct apple80211_awdl_election_id *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->getElectionId(data);
     XYLog("%s\n", __FUNCTION__);
     data->version = APPLE80211_VERSION;
     data->election_id = awdlElectionId;
@@ -311,6 +349,8 @@ getAWDL_ELECTION_ID(OSObject *object, struct apple80211_awdl_election_id *data)
 IOReturn AirportRTW::
 setAWDL_ELECTION_ID(OSObject *object, struct apple80211_awdl_election_id *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->setElectionId(data);
     XYLog("%s election_id=%d\n", __FUNCTION__, data->election_id);
     awdlElectionId = data->election_id;
     return kIOReturnSuccess;
@@ -319,6 +359,8 @@ setAWDL_ELECTION_ID(OSObject *object, struct apple80211_awdl_election_id *data)
 IOReturn AirportRTW::
 getPEER_CACHE_MAXIMUM_SIZE(OSObject *object, struct apple80211_peer_cache_maximum_size *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->getPeerCacheMaxSize(data);
     XYLog("%s\n", __FUNCTION__);
     data->version = APPLE80211_VERSION;
     data->max_peers = 255;
@@ -336,6 +378,8 @@ setPEER_CACHE_MAXIMUM_SIZE(OSObject *object, struct apple80211_peer_cache_maximu
 IOReturn AirportRTW::
 getAWDL_MASTER_CHANNEL(OSObject *object, struct apple80211_awdl_master_channel *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->getMasterChannel(data);
     data->version = APPLE80211_VERSION;
     data->master_channel = awdlMasterChannel;
     return kIOReturnSuccess;
@@ -344,6 +388,8 @@ getAWDL_MASTER_CHANNEL(OSObject *object, struct apple80211_awdl_master_channel *
 IOReturn AirportRTW::
 setAWDL_MASTER_CHANNEL(OSObject *object, struct apple80211_awdl_master_channel *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->setMasterChannel(data);
     XYLog("%s master_channel=%d\n", __FUNCTION__, data->master_channel);
     awdlMasterChannel = data->master_channel;
     return kIOReturnSuccess;
@@ -352,6 +398,8 @@ setAWDL_MASTER_CHANNEL(OSObject *object, struct apple80211_awdl_master_channel *
 IOReturn AirportRTW::
 getAWDL_SECONDARY_MASTER_CHANNEL(OSObject *object, struct apple80211_awdl_secondary_master_channel *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->getSecondaryMasterChannel(data);
     XYLog("%s temporary return channel 0\n", __FUNCTION__);
     data->version = APPLE80211_VERSION;
     data->secondary_master_channel = awdlSecondaryMasterChannel;
@@ -361,6 +409,8 @@ getAWDL_SECONDARY_MASTER_CHANNEL(OSObject *object, struct apple80211_awdl_second
 IOReturn AirportRTW::
 setAWDL_SECONDARY_MASTER_CHANNEL(OSObject *object, struct apple80211_awdl_secondary_master_channel *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->setSecondaryMasterChannel(data);
     XYLog("%s secondary_master_channel=%d\n", __FUNCTION__, data->secondary_master_channel);
     awdlSecondaryMasterChannel = data->secondary_master_channel;
     return kIOReturnSuccess;
@@ -369,6 +419,8 @@ setAWDL_SECONDARY_MASTER_CHANNEL(OSObject *object, struct apple80211_awdl_second
 IOReturn AirportRTW::
 setAWDL_MIN_RATE(OSObject *object, struct apple80211_awdl_min_rate *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->setMinRate(data);
     XYLog("%s min_rate=%d plus=%d\n", __FUNCTION__, data->min_rate, 2 *data->min_rate);
     
     return kIOReturnSuccess;
@@ -377,6 +429,8 @@ setAWDL_MIN_RATE(OSObject *object, struct apple80211_awdl_min_rate *data)
 IOReturn AirportRTW::
 getAWDL_MIN_RATE(OSObject *object, struct apple80211_awdl_min_rate *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->getMinRate(data);
     XYLog("%s\n", __FUNCTION__);
     data->version = APPLE80211_VERSION;
     
@@ -386,6 +440,8 @@ getAWDL_MIN_RATE(OSObject *object, struct apple80211_awdl_min_rate *data)
 IOReturn AirportRTW::
 getAWDL_ELECTION_RSSI_THRESHOLDS(OSObject *object, struct apple80211_awdl_election_rssi_thresholds *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->getRssiThresholds(data);
     XYLog("%s\n", __FUNCTION__);
     return kIOReturnError;
 }
@@ -393,6 +449,8 @@ getAWDL_ELECTION_RSSI_THRESHOLDS(OSObject *object, struct apple80211_awdl_electi
 IOReturn AirportRTW::
 setAWDL_ELECTION_RSSI_THRESHOLDS(OSObject *object, struct apple80211_awdl_election_rssi_thresholds *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->setRssiThresholds(data);
     XYLog("%s unk1=%d unk2=%d unk3=%d\n", __FUNCTION__, data->unk1, data->unk2, data->unk3);
     
     return kIOReturnSuccess;
@@ -401,6 +459,8 @@ setAWDL_ELECTION_RSSI_THRESHOLDS(OSObject *object, struct apple80211_awdl_electi
 IOReturn AirportRTW::
 getAWDL_SYNCHRONIZATION_CHANNEL_SEQUENCE(OSObject *object, struct apple80211_awdl_sync_channel_sequence *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->getChannelSequence(data);
     XYLog("%s\n", __FUNCTION__);
     data->version = APPLE80211_VERSION;
     
@@ -426,6 +486,8 @@ static void dumpAWDLChannelSeqs(struct apple80211_awdl_sync_channel_sequence *da
 IOReturn AirportRTW::
 setAWDL_SYNCHRONIZATION_CHANNEL_SEQUENCE(OSObject *object, struct apple80211_awdl_sync_channel_sequence *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->setChannelSequence(data);
     XYLog("%s\n", __FUNCTION__);
 #if 0
     dumpAWDLChannelSeqs(data);
@@ -436,6 +498,8 @@ setAWDL_SYNCHRONIZATION_CHANNEL_SEQUENCE(OSObject *object, struct apple80211_awd
 IOReturn AirportRTW::
 getAWDL_PRESENCE_MODE(OSObject *object, struct apple80211_awdl_presence_mode *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->getPresenceMode(data);
     XYLog("%s\n", __FUNCTION__);
     data->version = APPLE80211_VERSION;
     data->mode = awdlPresenceMode;
@@ -445,6 +509,8 @@ getAWDL_PRESENCE_MODE(OSObject *object, struct apple80211_awdl_presence_mode *da
 IOReturn AirportRTW::
 setAWDL_PRESENCE_MODE(OSObject *object, struct apple80211_awdl_presence_mode *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->setPresenceMode(data);
     XYLog("%s mode=%d\n", __FUNCTION__, data->mode);
     awdlPresenceMode = data->mode;
     return kIOReturnSuccess;
@@ -453,6 +519,8 @@ setAWDL_PRESENCE_MODE(OSObject *object, struct apple80211_awdl_presence_mode *da
 IOReturn AirportRTW::
 getAWDL_EXTENSION_STATE_MACHINE_PARAMETERS(OSObject *object, struct apple80211_awdl_extension_state_machine_parameter *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->getExtensionParams(data);
     XYLog("%s\n", __FUNCTION__);
     data->version = APPLE80211_VERSION;
     
@@ -462,6 +530,8 @@ getAWDL_EXTENSION_STATE_MACHINE_PARAMETERS(OSObject *object, struct apple80211_a
 IOReturn AirportRTW::
 setAWDL_EXTENSION_STATE_MACHINE_PARAMETERS(OSObject *object, struct apple80211_awdl_extension_state_machine_parameter *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->setExtensionParams(data);
     XYLog("%s unk1=%d unk2=%d unk3=%d unk4=%d\n", __FUNCTION__, data->unk1, data->unk2, data->unk3, data->unk4);
     
     return kIOReturnSuccess;
@@ -470,6 +540,8 @@ setAWDL_EXTENSION_STATE_MACHINE_PARAMETERS(OSObject *object, struct apple80211_a
 IOReturn AirportRTW::
 getAWDL_SYNC_STATE(OSObject *object, struct apple80211_awdl_sync_state *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->getSyncState(data);
     XYLog("%s\n", __FUNCTION__);
     data->version = APPLE80211_VERSION;
     data->state = awdlSyncState;
@@ -479,6 +551,8 @@ getAWDL_SYNC_STATE(OSObject *object, struct apple80211_awdl_sync_state *data)
 IOReturn AirportRTW::
 setAWDL_SYNC_STATE(OSObject *object, struct apple80211_awdl_sync_state *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->setSyncState(data);
     XYLog("%s state=%d\n", __FUNCTION__, data->state);
     awdlSyncState = data->state;
     return kIOReturnSuccess;
@@ -487,6 +561,8 @@ setAWDL_SYNC_STATE(OSObject *object, struct apple80211_awdl_sync_state *data)
 IOReturn AirportRTW::
 getAWDL_SYNC_PARAMS(OSObject *object, struct apple80211_awdl_sync_params *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->getSyncParams(data);
     XYLog("%s\n", __FUNCTION__);
     data->version = APPLE80211_VERSION;
 
@@ -496,6 +572,8 @@ getAWDL_SYNC_PARAMS(OSObject *object, struct apple80211_awdl_sync_params *data)
 IOReturn AirportRTW::
 setAWDL_SYNC_PARAMS(OSObject *object, struct apple80211_awdl_sync_params *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->setSyncParams(data);
     XYLog("%s availability_window_length=%d availability_window_period=%d extension_length=%d synchronization_frame_period=%d\n", __FUNCTION__, data->availability_window_length, data->availability_window_period, data->extension_length, data->synchronization_frame_period);
     return kIOReturnSuccess;
 }
@@ -503,6 +581,8 @@ setAWDL_SYNC_PARAMS(OSObject *object, struct apple80211_awdl_sync_params *data)
 IOReturn AirportRTW::
 getAWDL_CAPABILITIES(OSObject *object, struct apple80211_awdl_cap *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->getCapabilities(data);
     XYLog("%s\n", __FUNCTION__);
     data->version = APPLE80211_VERSION;
     data->cap = APPLE80211_AWDL_CAP_CCA_STATS;
@@ -512,6 +592,8 @@ getAWDL_CAPABILITIES(OSObject *object, struct apple80211_awdl_cap *data)
 IOReturn AirportRTW::
 getAWDL_AF_TX_MODE(OSObject *object, struct apple80211_awdl_af_tx_mode *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->getAfTxMode(data);
     XYLog("%s\n", __FUNCTION__);
     data->version = APPLE80211_VERSION;
 
@@ -521,6 +603,8 @@ getAWDL_AF_TX_MODE(OSObject *object, struct apple80211_awdl_af_tx_mode *data)
 IOReturn AirportRTW::
 setAWDL_AF_TX_MODE(OSObject *object, struct apple80211_awdl_af_tx_mode *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->setAfTxMode(data);
     XYLog("%s mode=%llu\n", __FUNCTION__, data->mode);
 
     return kIOReturnSuccess;
@@ -529,6 +613,8 @@ setAWDL_AF_TX_MODE(OSObject *object, struct apple80211_awdl_af_tx_mode *data)
 IOReturn AirportRTW::
 setAWDL_OOB_AUTO_REQUEST(OSObject *object, struct apple80211_awdl_oob_request *data)
 {
+    if (fLegacyAwdl && fLegacyAwdl->isOpen())
+        return fLegacyAwdl->setOobRequest(data, true);
     XYLog("%s data_len=%d unk1=%d unk2=%d unk3=%d unk4=%d unk5=%d unk6=%d unk7=%d unk9=%d\n", __FUNCTION__, data->data_len, data->unk1, data->unk2, data->unk3, data->unk4, data->unk5, data->unk6, data->unk7, data->unk9);
     return kIOReturnSuccess;
 }
